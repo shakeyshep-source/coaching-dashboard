@@ -360,7 +360,7 @@
     "sleep_score": 43,
     "sleep_duration_hrs": 6.05,
     "body_battery_high": 30,
-    "achilles_score": 8,
+    "achilles_score": 0,
     "rpe": 1.0,
     "session_type_logged": "easy",
     "session_notes": "Sweating out the alcohol",
@@ -377,10 +377,8 @@
     "recovery_confounders": [
       "alcohol"
     ],
-    "today_summary": "Achilles flagged. Consider an easy day or rest.",
+    "today_summary": "Recovery down on both HRV and RHR, but you noted alcohol \u2014 read it as that, not training load. Keep today easy; no reason to change the week.",
     "readiness_level": "flag",
-    "plan_flag_reasons": [
-      "Achilles scored 8 \u2014 worth keeping an eye on regardless of today's plan."
-    ]
+    "plan_flag_reasons": []
   }
 ]
