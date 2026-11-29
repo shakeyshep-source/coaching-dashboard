@@ -705,5 +705,13 @@
     "action_taken": "amendment_requested",
     "athlete_thoughts": "I may do a small run on Friday.. I'll see how it's all going, I may just gym, we will see",
     "changes_count": 21
+  },
+  {
+    "logged_at": "2026-11-29T15:52:51",
+    "proposal_id": "2026-11-29",
+    "decision": "approve",
+    "action_taken": "plan_updated",
+    "athlete_thoughts": "Wokingham half booked",
+    "changes_count": 21
   }
 ]
