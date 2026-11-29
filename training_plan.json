@@ -1217,63 +1217,63 @@
     "session_type": "rest",
     "target_distance_km": null,
     "target_pace": null,
-    "notes": "Provisional \u2014 Rest; leg gym.",
+    "notes": "Rest; leg gym (calf straight/bent-knee, single-leg, RDL; heavy calf holds submaximal until the physio says otherwise).",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-08",
     "session_type": "easy",
-    "target_distance_km": 11,
+    "target_distance_km": 10,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 11 km, Tuesday medium run extended. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills.",
+    "notes": "Easy 10 km. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No hills yet.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-09",
-    "session_type": "easy",
-    "target_distance_km": 8,
-    "target_pace": null,
-    "notes": "Provisional \u2014 Easy 8 km, then leg gym. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills.",
+    "session_type": "threshold",
+    "target_distance_km": 12,
+    "target_pace": "3:55",
+    "notes": "Threshold, the first since the calf: 3 km warm-up (below 8 \u00b0C: tights, buff over the mouth until you start, and 3\u20134 relaxed 20 s pickups in the last km \u2014 they blunt the cold-air chest reaction), then 3\u00d78 min at 3:55/km (3:52\u20133:58 is fine; start at the slow end), 2 min easy jog between, 3 km cool-down. ~12 km all in. Endorphin Speed 5, flat route. Keep moving through the 2 min recoveries \u2014 no standing about in the cold between reps. PURPOSE: lactate threshold \u2014 the pace you can hold for about an hour, and the engine a 5-miler runs on. FEEL: comfortably hard, talk in short phrases, never a race; if the 3rd rep needs a push to hold 3:58, it is a fitness signal, not a reason to push. COST: small \u2014 24 min at threshold, a normal next day. GATE: only if this week's 44 km goes clean (calf 0, nothing the next mornings). Any calf note = this becomes easy 8 km and threshold waits a week. Stop if the calf goes above 3/10 (physio's rule). Leg gym after, same day.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-10",
     "session_type": "easy",
-    "target_distance_km": 10,
+    "target_distance_km": 7,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 10 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills.",
+    "notes": "Easy 7 km, the day after threshold \u2014 genuinely easy. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No hills yet.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-11",
     "session_type": "rest",
     "target_distance_km": null,
     "target_pace": null,
-    "notes": "Provisional \u2014 Rest.",
+    "notes": "Rest.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-12",
     "session_type": "easy",
-    "target_distance_km": 9,
+    "target_distance_km": 7,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 9 km. Calf silent 3 weeks by now: up to 4 relaxed strides (slower than 3:15/km, after a 15 min warm-up, stop if any feels like effort) may return, not before.",
+    "notes": "Easy 7 km + 4 relaxed strides in the last km (three weeks clean by now): after at least 15 min running, tights below 8 \u00b0C, no quicker than 3:15/km, walk-back recoveries but keep moving rather than standing in the cold, stop any that feels like effort. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No hills yet.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-13",
-    "session_type": "easy",
-    "target_distance_km": 14,
+    "session_type": "long",
+    "target_distance_km": 12,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 14 km long run, HR ~135. 75\u2013100 min: one gel for practice. XC today skipped by default. Volume 52 km, below the 55 cap on purpose: 44 is a new level and has been held one week.",
+    "notes": "Easy 12 km long run, HR ~135\u2013140. Under 75 min, so no fuelling needed. XC today skipped by default. Week ~48 km: volume holds near 44 while threshold returns (winter rule: volume and intensity do not rise in the same week); the climb resumes next week.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-14",
@@ -1282,34 +1282,34 @@
     "target_pace": null,
     "notes": "Provisional \u2014 Rest; leg gym.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-15",
     "session_type": "easy",
     "target_distance_km": 12,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 12 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills.",
+    "notes": "Provisional \u2014 Easy 12 km, Tuesday medium run. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No hills yet.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-16",
-    "session_type": "easy",
-    "target_distance_km": 9,
-    "target_pace": null,
-    "notes": "Provisional \u2014 Easy 9 km, then leg gym. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills.",
+    "session_type": "threshold",
+    "target_distance_km": 12,
+    "target_pace": "3:55",
+    "notes": "Provisional \u2014 Threshold: same as last week, 3\u00d78 min at 3:55/km, 2 min jog, 3 km either side \u2014 ~12 km. The dose stays the same because volume rises this week; it progresses (3\u00d710 min) in a week when volume holds. Speed 5, flat; same cold-weather routine. Leg gym after.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-17",
     "session_type": "easy",
-    "target_distance_km": 10,
+    "target_distance_km": 9,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 10 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills.",
+    "notes": "Provisional \u2014 Easy 9 km. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No hills yet.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-18",
@@ -1318,24 +1318,24 @@
     "target_pace": null,
     "notes": "Provisional \u2014 Rest.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-19",
     "session_type": "easy",
-    "target_distance_km": 10,
+    "target_distance_km": 9,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 10 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills.",
+    "notes": "Provisional \u2014 Easy 9 km. 4\u20136 relaxed strides after a 15 min warm-up (tights below 8 \u00b0C), no quicker than 3:15/km, stop any that feels like effort.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   },
   {
     "date": "2026-12-20",
-    "session_type": "easy",
+    "session_type": "long",
     "target_distance_km": 16,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 16 km long run, HR ~135, first gel at ~20 min for gut practice (30\u201360 g/h range over 100 min). Only if the previous two weeks were calf 0\u20131 and HRV baseline steady. Total ~57 km.",
+    "notes": "Provisional \u2014 Easy 16 km long run, HR ~135\u2013140 (~80 min): one gel at ~40 min, for practice. Week ~58 km.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-29T18:44:24"
   }
 ]

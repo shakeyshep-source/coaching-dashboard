@@ -489,7 +489,7 @@
     "response_timestamp": "27/10/2026 14:54:32",
     "decision": "amend",
     "action_taken": "review_query_logged",
-    "athlete_thoughts": "Tomorrow's session, about 8 km all in (the same as the planned easy run):\nWarm-up: 3 km easy, with a buff if it's cold, finishing with 3–4 pickups.\nMain set: 6–8 × 200 m at 3:30–3:35/km, which is 42–43 s per rep.\nRecovery: 200 m slow jog, or about 90 s–2 min. Full recovery is the point: each rep should feel as easy as the first.\nCool-down: 2–3 km easy.",
+    "athlete_thoughts": "Tomorrow's session, about 8 km all in (the same as the planned easy run):\nWarm-up: 3 km easy, with a buff if it's cold, finishing with 3\u20134 pickups.\nMain set: 6\u20138 \u00d7 200 m at 3:30\u20133:35/km, which is 42\u201343 s per rep.\nRecovery: 200 m slow jog, or about 90 s\u20132 min. Full recovery is the point: each rep should feel as easy as the first.\nCool-down: 2\u20133 km easy.",
     "changes_count": 0
   },
   {
@@ -698,7 +698,7 @@
     "proposal_id": "2026-11-22",
     "decision": "amend",
     "action_taken": "amendment_requested",
-    "athlete_thoughts": "Your distances for each day are overly cautious and my physio agrees.  I will run veey easy all week and judge on feel and how it reacts.  Also note, Friday is Xmas party so HRV will be through the floor sat😂",
+    "athlete_thoughts": "Your distances for each day are overly cautious and my physio agrees.  I will run veey easy all week and judge on feel and how it reacts.  Also note, Friday is Xmas party so HRV will be through the floor sat\ud83d\ude02",
     "changes_count": 21
   },
   {
@@ -726,5 +726,14 @@
     "athlete_thoughts": "Wokingham half booked",
     "changes_count": 21,
     "response_timestamp": "29/11/2026 15:52:26"
+  },
+  {
+    "logged_at": "2026-11-29T18:44:24",
+    "proposal_id": "2026-11-29",
+    "response_timestamp": "29/11/2026 18:44:06",
+    "decision": "approve",
+    "action_taken": "plan_updated",
+    "athlete_thoughts": null,
+    "changes_count": 14
   }
 ]
