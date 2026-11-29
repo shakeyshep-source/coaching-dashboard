@@ -697,5 +697,13 @@
     "action_taken": "plan_updated",
     "athlete_thoughts": null,
     "changes_count": 21
+  },
+  {
+    "logged_at": "2026-11-29T15:41:49",
+    "proposal_id": "2026-11-29",
+    "decision": "amend",
+    "action_taken": "amendment_requested",
+    "athlete_thoughts": "I may do a small run on Friday.. I'll see how it's all going, I may just gym, we will see",
+    "changes_count": 21
   }
 ]
