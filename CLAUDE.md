@@ -519,6 +519,21 @@ preventer itself is a prescribing decision for his GP or asthma nurse.
     10, inside the January base: a short ease-off, not a full taper.
     If he wants to try bicarb, trial it in a hard session in December
     first, never new on race day.
+    **Readiness read, 29 Nov** (he asked if he will have the fitness):
+    the model has him at ~29:40 for 5 mi (5K 17:54 / 10K 37:20, and
+    Garmin VO2 max down 2.4 over 6 weeks, so if anything optimistic) —
+    the record needs ~1.5% on that. A good run, yes; the record is
+    possible but needs Dec–Jan to go cleanly. **How it gets sharpened
+    without breaking the winter rules:** December stays easy volume
+    (44 → ~52 → ~57). Quality returns once the ~57 level is held, from
+    about w/c 21 Dec, and volume holds rather than rises in those weeks:
+    a threshold session (~3:50–3:55/km) in the weeks of 21 and 28 Dec,
+    one session at record pace (3:38/km, e.g. 5×1 km or 3×2 km) in the
+    week of 4 Jan, then a short ease-off week of 11 Jan. Record pace is
+    well slower than the 3:15 cap, so the calf rules allow all of it.
+    Decide record attempt or not off that 4 Jan session, not before:
+    if 3:38 reps feel controlled, go even at 5:50/mile; if not, race it
+    for a good time and let Boddington be the next record shot.
   - **Fission 20, Sun 14 March 2027, 9:00 — possible, a
     rehearsal.** Flat 20 miles at Berkeley, 5 weeks before
     Manchester: the 32 km long run with a race around it. Run as 10
