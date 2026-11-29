@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "rhr": 48,
-    "hrv_last_night": 32,
-    "hrv_status": "LOW",
-    "hrv_weekly_avg": 32,
-    "sleep_score": 86,
-    "sleep_duration_hrs": 9.83,
-    "body_battery_high": 83,
-    "body_battery_low": 35,
-    "training_load_acute": 517,
-    "training_load_chronic": 556,
-    "vo2max": 57.0,
-    "vo2max_date": "2026-11-14",
-    "training_status_feedback": "STRAINED_1",
-    "acwr_estimate": 0.91,
-    "acwr_garmin": 0.9,
-    "acwr_status": "OPTIMAL"
-  },
-  {
     "date": "2026-11-16",
     "rhr": 50,
     "hrv_last_night": 36,
@@ -255,7 +236,7 @@
     "sleep_score": 43,
     "sleep_duration_hrs": 6.05,
     "body_battery_high": 30,
-    "body_battery_low": 14,
+    "body_battery_low": 5,
     "training_load_acute": 415,
     "training_load_chronic": 409,
     "vo2max": 57.0,
@@ -263,6 +244,25 @@
     "training_status_feedback": "STRAINED_1",
     "acwr_estimate": 1.14,
     "acwr_garmin": 1.0,
+    "acwr_status": "OPTIMAL"
+  },
+  {
+    "date": "2026-11-29",
+    "rhr": 50,
+    "hrv_last_night": 32,
+    "hrv_status": "LOW",
+    "hrv_weekly_avg": 28,
+    "sleep_score": 82,
+    "sleep_duration_hrs": 8.98,
+    "body_battery_high": 59,
+    "body_battery_low": 13,
+    "training_load_acute": 528,
+    "training_load_chronic": 421,
+    "vo2max": 57.0,
+    "vo2max_date": "2026-11-29",
+    "training_status_feedback": "STRAINED_1",
+    "acwr_estimate": 1.1,
+    "acwr_garmin": 1.2,
     "acwr_status": "OPTIMAL"
   }
 ]

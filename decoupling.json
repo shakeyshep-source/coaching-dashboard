@@ -3310,11 +3310,32 @@
       "gradient_m_per_km": 5.6,
       "pace_delta_pct": 0.5,
       "unreliable_reasons": []
+    },
+    {
+      "date": "2026-11-29",
+      "activity_id": 25233462038,
+      "decoupling_pct": 1.81,
+      "within_threshold": true,
+      "analysed_min": 39.5,
+      "first_half": {
+        "pace": "4:50",
+        "avg_hr": 141.6,
+        "ef": 0.02432
+      },
+      "second_half": {
+        "pace": "4:48",
+        "avg_hr": 145.3,
+        "ef": 0.02388
+      },
+      "distance_km": 10.01,
+      "gradient_m_per_km": 4.3,
+      "pace_delta_pct": -0.7,
+      "unreliable_reasons": []
     }
   ],
   "trend": {
-    "comparable_runs": 62,
-    "recent_avg_pct": -0.27,
+    "comparable_runs": 63,
+    "recent_avg_pct": -0.2,
     "prior_avg_pct": -0.34,
     "direction": "stable"
   }

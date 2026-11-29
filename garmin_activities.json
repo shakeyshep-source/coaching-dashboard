@@ -8260,5 +8260,37 @@
     "aerobic_te": 3.200000047683716,
     "anaerobic_te": 0.0,
     "training_load": 85.51332092285156
+  },
+  {
+    "date": "2026-11-29",
+    "activity_id": 25233462038,
+    "name": "Gloucester Running",
+    "type": "running",
+    "distance_km": 10.01,
+    "duration_min": 49.7,
+    "avg_pace_min_per_km": 4.96,
+    "avg_hr": 141.0,
+    "max_hr": 155.0,
+    "elevation_gain_m": 26.0,
+    "cadence": 168.828125,
+    "aerobic_te": 3.700000047683716,
+    "anaerobic_te": 0.0,
+    "training_load": 130.4600067138672
+  },
+  {
+    "date": "2026-11-29",
+    "activity_id": 25234446437,
+    "name": "SPA retreat",
+    "type": "other",
+    "distance_km": null,
+    "duration_min": 35.2,
+    "avg_pace_min_per_km": null,
+    "avg_hr": 92.0,
+    "max_hr": 129.0,
+    "elevation_gain_m": 0.0,
+    "cadence": 1.75,
+    "aerobic_te": 0.800000011920929,
+    "anaerobic_te": 0.0,
+    "training_load": 9.960128784179688
   }
 ]
