@@ -977,10 +977,10 @@
   },
   {
     "date": "2026-11-29",
-    "temp_max_c": 10.3,
-    "temp_min_c": 5.0,
+    "temp_max_c": 10.4,
+    "temp_min_c": 4.8,
     "humidity_pct": 89,
-    "wind_speed_kmh": 16.9,
+    "wind_speed_kmh": 18.7,
     "heat_risk": "low"
   },
   {
