@@ -79,6 +79,9 @@ def log_decision(proposal, response, action):
     log.append({
         "logged_at": datetime.now().isoformat(timespec="seconds"),
         "proposal_id": proposal.get("id"),
+        # The key handled_timestamps() uses: once a response has decided
+        # one proposal it can never decide another.
+        "response_timestamp": response.get("timestamp"),
         "decision": response.get("decision"),
         "action_taken": action,
         "athlete_thoughts": response.get("thoughts"),
@@ -106,10 +109,21 @@ def parse_timestamp(ts):
     return None
 
 
-def handled_timestamps(latest, proposal):
+def handled_timestamps(latest, proposal, log=None):
     """Every response already dealt with, by submission timestamp - the
-    only field the athlete cannot mistype."""
+    only field the athlete cannot mistype.
+
+    Includes every response the decisions log has recorded. Without that,
+    a second proposal written on the same day as one he approved (a
+    mid-week reply after a Sunday review, 29 Nov 2026) would be matched
+    to that earlier "approve" by its review date and applied without him
+    ever seeing it."""
     seen = set()
+    if log is None:
+        log = load(DECISIONS_LOG_FILE, default=[]) or []
+    for entry in log:
+        if entry.get("response_timestamp"):
+            seen.add(entry["response_timestamp"])
     for src in (latest.get("athlete_response"), (proposal or {}).get("athlete_response")):
         if src and src.get("timestamp"):
             seen.add(src["timestamp"])

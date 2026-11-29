@@ -5,7 +5,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": "thanks",
-    "changes_count": 40
+    "changes_count": 40,
+    "response_timestamp": "03/08/2026 08:03:53"
   },
   {
     "logged_at": "2026-08-09T20:48:16",
@@ -13,7 +14,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": "Happy with plan as HRV falling and RHR rising, this week will be hot too",
-    "changes_count": 27
+    "changes_count": 27,
+    "response_timestamp": "09/08/2026 21:34:55"
   },
   {
     "logged_at": "2026-08-16T19:21:39",
@@ -78,7 +80,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": "thanks",
-    "changes_count": 2
+    "changes_count": 2,
+    "response_timestamp": "21/08/2026 15:41:28"
   },
   {
     "logged_at": "2026-08-22T12:00:16",
@@ -156,7 +159,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": null,
-    "changes_count": 4
+    "changes_count": 4,
+    "response_timestamp": "30/08/2026 20:00:26"
   },
   {
     "logged_at": "2026-09-03T09:50:26",
@@ -360,7 +364,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": null,
-    "changes_count": 7
+    "changes_count": 7,
+    "response_timestamp": "20/09/2026 19:14:54"
   },
   {
     "logged_at": "2026-09-28T10:43:45",
@@ -428,7 +433,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": null,
-    "changes_count": 7
+    "changes_count": 7,
+    "response_timestamp": "06/10/2026 20:43:25"
   },
   {
     "logged_at": "2026-10-06T21:25:19",
@@ -456,7 +462,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": "All fine, the only note is I did a slow 3k Warm down on sat, 5:30-5:40 pace but forgot to start the watch,",
-    "changes_count": 21
+    "changes_count": 21,
+    "response_timestamp": "11/10/2026 17:40:29"
   },
   {
     "logged_at": "2026-10-18T13:06:19",
@@ -464,7 +471,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": null,
-    "changes_count": 14
+    "changes_count": 14,
+    "response_timestamp": "18/10/2026 14:06:06"
   },
   {
     "logged_at": "2026-10-25T18:09:53",
@@ -481,7 +489,7 @@
     "response_timestamp": "27/10/2026 14:54:32",
     "decision": "amend",
     "action_taken": "review_query_logged",
-    "athlete_thoughts": "Tomorrow's session, about 8 km all in (the same as the planned easy run):\nWarm-up: 3 km easy, with a buff if it's cold, finishing with 3\u20134 pickups.\nMain set: 6\u20138 \u00d7 200 m at 3:30\u20133:35/km, which is 42\u201343 s per rep.\nRecovery: 200 m slow jog, or about 90 s\u20132 min. Full recovery is the point: each rep should feel as easy as the first.\nCool-down: 2\u20133 km easy.",
+    "athlete_thoughts": "Tomorrow's session, about 8 km all in (the same as the planned easy run):\nWarm-up: 3 km easy, with a buff if it's cold, finishing with 3–4 pickups.\nMain set: 6–8 × 200 m at 3:30–3:35/km, which is 42–43 s per rep.\nRecovery: 200 m slow jog, or about 90 s–2 min. Full recovery is the point: each rep should feel as easy as the first.\nCool-down: 2–3 km easy.",
     "changes_count": 0
   },
   {
@@ -490,7 +498,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": "Super",
-    "changes_count": 2
+    "changes_count": 2,
+    "response_timestamp": "27/10/2026 22:58:02"
   },
   {
     "logged_at": "2026-10-28T09:53:40",
@@ -516,7 +525,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": "Ok",
-    "changes_count": 21
+    "changes_count": 21,
+    "response_timestamp": "01/11/2026 20:08:21"
   },
   {
     "logged_at": "2026-11-05T21:55:02",
@@ -670,7 +680,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": null,
-    "changes_count": 2
+    "changes_count": 2,
+    "response_timestamp": "19/11/2026 21:57:44"
   },
   {
     "logged_at": "2026-11-19T22:36:04",
@@ -687,7 +698,7 @@
     "proposal_id": "2026-11-22",
     "decision": "amend",
     "action_taken": "amendment_requested",
-    "athlete_thoughts": "Your distances for each day are overly cautious and my physio agrees.  I will run veey easy all week and judge on feel and how it reacts.  Also note, Friday is Xmas party so HRV will be through the floor sat\ud83d\ude02",
+    "athlete_thoughts": "Your distances for each day are overly cautious and my physio agrees.  I will run veey easy all week and judge on feel and how it reacts.  Also note, Friday is Xmas party so HRV will be through the floor sat😂",
     "changes_count": 21
   },
   {
@@ -696,7 +707,8 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": null,
-    "changes_count": 21
+    "changes_count": 21,
+    "response_timestamp": "22/11/2026 20:29:35"
   },
   {
     "logged_at": "2026-11-29T15:41:49",
@@ -712,6 +724,7 @@
     "decision": "approve",
     "action_taken": "plan_updated",
     "athlete_thoughts": "Wokingham half booked",
-    "changes_count": 21
+    "changes_count": 21,
+    "response_timestamp": "29/11/2026 15:52:26"
   }
 ]

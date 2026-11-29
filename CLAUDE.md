@@ -524,12 +524,17 @@ preventer itself is a prescribing decision for his GP or asthma nurse.
     Garmin VO2 max down 2.4 over 6 weeks, so if anything optimistic) —
     the record needs ~1.5% on that. A good run, yes; the record is
     possible but needs Dec–Jan to go cleanly. **How it gets sharpened
-    without breaking the winter rules:** December stays easy volume
-    (44 → ~52 → ~57). Quality returns once the ~57 level is held, from
-    about w/c 21 Dec, and volume holds rather than rises in those weeks:
-    a threshold session (~3:50–3:55/km) in the weeks of 21 and 28 Dec,
-    one session at record pace (3:38/km, e.g. 5×1 km or 3×2 km) in the
-    week of 4 Jan, then a short ease-off week of 11 Jan. Record pace is
+    without breaking the winter rules:** first written as threshold
+    from w/c 21 Dec; **he pushed back the same evening and was right** —
+    that stacked two cautions, and 9 Dec is already 2½ weeks after his
+    first clean run, with 3:55/km nowhere near the 3:15 cap. So
+    (proposal 29 Nov, second of the day): threshold 3×8 min at 3:55
+    from **Wed 9 Dec**, with that week's volume held at ~48 instead of
+    52 (intensity arrives, volume holds); w/c 14 Dec volume to ~58 with
+    the threshold dose unchanged; it progresses (3×10, then 2×15) only
+    in weeks volume holds. Then one session at record pace (3:38/km,
+    e.g. 5×1 km or 3×2 km) in the week of 4 Jan, and a short ease-off
+    week of 11 Jan. Gate on 9 Dec: the 44 km week clean. Record pace is
     well slower than the 3:15 cap, so the calf rules allow all of it.
     Decide record attempt or not off that 4 Jan session, not before:
     if 3:38 reps feel controlled, go even at 5:50/mile; if not, race it
