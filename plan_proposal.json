@@ -1,8 +1,8 @@
 {
   "id": "2026-11-29",
   "created": "2026-11-29T13:47:16",
-  "status": "amend_requested",
-  "rationale": "Hold \u2014 the plan stands and the horizon moves on a week. Week of 23 Nov was at 32.8 km against a curve of ~68 (held by the calf gate, now lifted by a clean week). 7 Dec was `under` (49 km vs a 55 cap); raised to 52 through the Tuesday run and the 14 km long run, not the full 55: the 44 km level has not yet been held a week, the calf has one full week behind it, and Sunday's 10 km at 4:58 broke the 5:15 ceiling. 14 Dec (previously blank) is written at ~57 km, provisional, long run 16. Week of 30 Nov is unchanged at 44 (cap 45). Saturday's HRV 17 was the Xmas-party alcohol and resolved by Sunday, so nothing is cut. No intensity returns; strides are possible from 12 Dec only if the calf stays silent.",
+  "status": "pending",
+  "rationale": "Amend: Friday 4 Dec is now an optional easy 4 km (gym or rest equally fine), as you asked, with Saturday dropping to 5 km if you do run it so the week stays at 44\u201345 rather than climbing past the 45 cap. 44 is a new level, so the extra run is not free volume; it replaces Saturday's km. Nothing else changed. Original: Hold \u2014 the plan stands and the horizon moves on a week. Week of 23 Nov was at 32.8 km against a curve of ~68 (held by the calf gate, now lifted by a clean week). 7 Dec was `under` (49 km vs a 55 cap); raised to 52 through the Tuesday run and the 14 km long run, not the full 55: the 44 km level has not yet been held a week, the calf has one full week behind it, and Sunday's 10 km at 4:58 broke the 5:15 ceiling. 14 Dec (previously blank) is written at ~57 km, provisional, long run 16. Week of 30 Nov is unchanged at 44 (cap 45). Saturday's HRV 17 was the Xmas-party alcohol and resolved by Sunday, so nothing is cut. No intensity returns; strides are possible from 12 Dec only if the calf stays silent.",
   "changes": [
     {
       "date": "2026-11-30",
@@ -34,17 +34,17 @@
     },
     {
       "date": "2026-12-04",
-      "session_type": "rest",
-      "target_distance_km": null,
+      "session_type": "easy",
+      "target_distance_km": 4,
       "target_pace": null,
-      "notes": "Rest."
+      "notes": "OPTIONAL \u2014 your call on the day: easy 4 km, 5:15/km or slower, HR ~135, flat, Vomeros, no strides. Gym only or rest is equally fine; neither is a missed session. Skip it if the calf is not completely silent that morning."
     },
     {
       "date": "2026-12-05",
       "session_type": "easy",
       "target_distance_km": 8,
       "target_pace": null,
-      "notes": "Easy 8 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
+      "notes": "Easy 8 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills. If you ran Friday, make it 5 km instead of 8, so the week stays at ~45 (the cap), not 49."
     },
     {
       "date": "2026-12-06",
