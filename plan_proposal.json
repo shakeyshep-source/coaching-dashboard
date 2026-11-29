@@ -1,162 +1,155 @@
 {
-  "id": "2026-11-22",
-  "created": "2026-11-22T14:30:00",
-  "status": "applied",
-  "rationale": "Amended: raised the distances (week 1 30\u219236 km, week 2 37\u219244, week 3 42\u219249) and noted Friday's party. You said the distances were too cautious and your physio agrees. Her rule (run, stop above 3/10) already replaced my 0/10 gate, and she has seen the calf \u2014 I haven't \u2014 so her view outranks my cap. What I have not done: chase the curve. Two clean runs is a thin base, and the 14 Nov pattern (added 4 km, felt three days later) is why the steps stay modest: week 1 is ~14% over the 31.5 km ramp cap, not far beyond it, and the long run stays at 8 until the calf has had a normal week. Running very easy and judging on feel is the right method; keep paces 5:15/km or slower, no strides. Xmas party: Friday is rest, and a Saturday HRV dip after alcohol is an explained confounder that resolves in a day or two \u2014 it does not cut Saturday's easy run. Weeks 2 and 3 are provisional and rise only if this week is calf 0\u20131.",
+  "id": "2026-11-29",
+  "created": "2026-11-29T13:47:16",
+  "status": "pending",
+  "rationale": "Hold — the plan stands and the horizon moves on a week. Week of 23 Nov was at 32.8 km against a curve of ~68 (held by the calf gate, now lifted by a clean week). 7 Dec was `under` (49 km vs a 55 cap); raised to 52 through the Tuesday run and the 14 km long run, not the full 55: the 44 km level has not yet been held a week, the calf has one full week behind it, and Sunday's 10 km at 4:58 broke the 5:15 ceiling. 14 Dec (previously blank) is written at ~57 km, provisional, long run 16. Week of 30 Nov is unchanged at 44 (cap 45). Saturday's HRV 17 was the Xmas-party alcohol and resolved by Sunday, so nothing is cut. No intensity returns; strides are possible from 12 Dec only if the calf stays silent.",
   "changes": [
-    {
-      "date": "2026-11-23",
-      "session_type": "rest",
-      "target_distance_km": null,
-      "target_pace": null,
-      "notes": "Rest. Leg gym (calf straight/bent-knee, single-leg, RDL) as per physio, kept under 2/10."
-    },
-    {
-      "date": "2026-11-24",
-      "session_type": "easy",
-      "target_distance_km": 8,
-      "target_pace": null,
-      "notes": "Easy 8 km (~42 min), flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills. Physio rule: stop if the calf goes above 3/10; mine on top: stop if it climbs steadily even below 3. Very easy, judged on feel."
-    },
-    {
-      "date": "2026-11-25",
-      "session_type": "easy",
-      "target_distance_km": 6,
-      "target_pace": null,
-      "notes": "Easy 6 km, same rules. Leg gym after, calf work per physio."
-    },
-    {
-      "date": "2026-11-26",
-      "session_type": "easy",
-      "target_distance_km": 7,
-      "target_pace": null,
-      "notes": "Easy 7 km, same rules."
-    },
-    {
-      "date": "2026-11-27",
-      "session_type": "rest",
-      "target_distance_km": null,
-      "target_pace": null,
-      "notes": "Rest \u2014 Xmas party. No run; no gym."
-    },
-    {
-      "date": "2026-11-28",
-      "session_type": "easy",
-      "target_distance_km": 7,
-      "target_pace": null,
-      "notes": "Easy 7 km, same rules. Day after the Xmas party: HRV/RHR dip is explained and not a reason to cut; run it on feel, and drop it only if you feel ill (neck check)."
-    },
-    {
-      "date": "2026-11-29",
-      "session_type": "easy",
-      "target_distance_km": 8,
-      "target_pace": null,
-      "notes": "Easy 8 km (~42 min), the longest of the week. Same rules. No long run yet."
-    },
     {
       "date": "2026-11-30",
       "session_type": "rest",
       "target_distance_km": null,
       "target_pace": null,
-      "notes": "Provisional \u2014 Rest; leg gym."
+      "notes": "Rest; leg gym (calf straight/bent-knee, single-leg, RDL)."
     },
     {
       "date": "2026-12-01",
       "session_type": "easy",
       "target_distance_km": 9,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 9 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
+      "notes": "Easy 9 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills. Hold the pace ceiling: Sunday's 4:58 was too quick."
     },
     {
       "date": "2026-12-02",
       "session_type": "easy",
       "target_distance_km": 7,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 7 km, then leg gym."
+      "notes": "Easy 7 km, then leg gym. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
     },
     {
       "date": "2026-12-03",
       "session_type": "easy",
       "target_distance_km": 8,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 8 km."
+      "notes": "Easy 8 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
     },
     {
       "date": "2026-12-04",
       "session_type": "rest",
       "target_distance_km": null,
       "target_pace": null,
-      "notes": "Provisional \u2014 Rest."
+      "notes": "Rest."
     },
     {
       "date": "2026-12-05",
       "session_type": "easy",
       "target_distance_km": 8,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 8 km."
+      "notes": "Easy 8 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
     },
     {
       "date": "2026-12-06",
       "session_type": "easy",
       "target_distance_km": 12,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 12 km, the long run returns, only if the prior week was calf 0\u20131. No strides yet."
+      "notes": "Easy 12 km, the long run returns (no run over 14 km). 5:15/km or slower, HR ~135. Under 75 min so no fuelling needed. Cut short if the calf is not gone in the first minutes or climbs above 3/10."
     },
     {
       "date": "2026-12-07",
       "session_type": "rest",
       "target_distance_km": null,
       "target_pace": null,
-      "notes": "Provisional \u2014 Rest; leg gym."
+      "notes": "Provisional — Rest; leg gym."
     },
     {
       "date": "2026-12-08",
       "session_type": "easy",
-      "target_distance_km": 10,
+      "target_distance_km": 11,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 10 km, flat, Vomeros. Alphafly introduction not yet; one change at a time."
+      "notes": "Provisional — Easy 11 km, Tuesday medium run extended. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
     },
     {
       "date": "2026-12-09",
       "session_type": "easy",
-      "target_distance_km": 7,
+      "target_distance_km": 8,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 7 km, then leg gym."
+      "notes": "Provisional — Easy 8 km, then leg gym. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
     },
     {
       "date": "2026-12-10",
       "session_type": "easy",
-      "target_distance_km": 9,
+      "target_distance_km": 10,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 9 km."
+      "notes": "Provisional — Easy 10 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
     },
     {
       "date": "2026-12-11",
       "session_type": "rest",
       "target_distance_km": null,
       "target_pace": null,
-      "notes": "Provisional \u2014 Rest."
+      "notes": "Provisional — Rest."
     },
     {
       "date": "2026-12-12",
       "session_type": "easy",
       "target_distance_km": 9,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 9 km. If calf has been silent 2+ weeks, 4 relaxed strides (slower than 3:15/km, after a 15 min warm-up) may return from here, not before."
+      "notes": "Provisional — Easy 9 km. Calf silent 3 weeks by now: up to 4 relaxed strides (slower than 3:15/km, after a 15 min warm-up, stop if any feels like effort) may return, not before."
     },
     {
       "date": "2026-12-13",
       "session_type": "easy",
       "target_distance_km": 14,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 14 km long run, HR ~135. XC today is skipped by default."
+      "notes": "Provisional — Easy 14 km long run, HR ~135. 75–100 min: one gel for practice. XC today skipped by default. Volume 52 km, below the 55 cap on purpose: 44 is a new level and has been held one week."
+    },
+    {
+      "date": "2026-12-14",
+      "session_type": "rest",
+      "target_distance_km": null,
+      "target_pace": null,
+      "notes": "Provisional — Rest; leg gym."
+    },
+    {
+      "date": "2026-12-15",
+      "session_type": "easy",
+      "target_distance_km": 12,
+      "target_pace": null,
+      "notes": "Provisional — Easy 12 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
+    },
+    {
+      "date": "2026-12-16",
+      "session_type": "easy",
+      "target_distance_km": 9,
+      "target_pace": null,
+      "notes": "Provisional — Easy 9 km, then leg gym. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
+    },
+    {
+      "date": "2026-12-17",
+      "session_type": "easy",
+      "target_distance_km": 10,
+      "target_pace": null,
+      "notes": "Provisional — Easy 10 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
+    },
+    {
+      "date": "2026-12-18",
+      "session_type": "rest",
+      "target_distance_km": null,
+      "target_pace": null,
+      "notes": "Provisional — Rest."
+    },
+    {
+      "date": "2026-12-19",
+      "session_type": "easy",
+      "target_distance_km": 10,
+      "target_pace": null,
+      "notes": "Provisional — Easy 10 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills."
+    },
+    {
+      "date": "2026-12-20",
+      "session_type": "easy",
+      "target_distance_km": 16,
+      "target_pace": null,
+      "notes": "Provisional — Easy 16 km long run, HR ~135, first gel at ~20 min for gut practice (30–60 g/h range over 100 min). Only if the previous two weeks were calf 0–1 and HRV baseline steady. Total ~57 km."
     }
-  ],
-  "athlete_response": {
-    "timestamp": "22/11/2026 20:29:35",
-    "review_date": "2026-11-22",
-    "decision": "approve",
-    "thoughts": null
-  },
-  "applied_at": "2026-11-22T20:29:58"
+  ]
 }
