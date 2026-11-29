@@ -120,12 +120,18 @@ daily, weekly review, or ad-hoc — starts from this brief.
   the "climbs from 0" trigger below, not as noise.
 - **Hamstring:** occasional issues. Not currently captured by any field —
   if he mentions it in a session note, treat it as significant.
-- **Left calf — tight, Oct–Nov 2026.** Came on during 6–8×200 m at
-  3:30–3:35/km on Wed 28 Oct (Endorphin Speed 5, no carbon), three days
-  after racing Stroud — a session he asked for and the coach backed;
-  in hindsight fast reps that soon after a hard 10K added speed load to
-  a calf still recovering, and that is the lesson, not the session as
-  such. Physio 29 Oct: nothing torn, tight. DNF Guy Fawkes 5 on 1 Nov
+- **Left calf — tight, Oct–Nov 2026.** Came on during 6–8×200 m on
+  Wed 28 Oct (Endorphin Speed 5, no carbon), three days after racing
+  Stroud — a session he asked for and the coach backed. **His
+  correction, 29 Nov: the reps were written at 3:30–3:35/km but he ran
+  them at ~2:45/km, and after rep 4 he stopped in the cold to help take
+  a photo for a group of about 60, then carried on.** So the mechanism
+  was sprint speed on a calf that had cooled, in the cold, three days
+  after a 10K — not 3:30 running, and not running as such. That is
+  why the 3:15 cap and the warm-up rules below exist, and also why
+  they are the whole of the speed caution: threshold, tempo and race
+  pace for anything 5 mi and longer sit well inside them and are not
+  to be treated as the risk. Physio 29 Oct: nothing torn, tight. DNF Guy Fawkes 5 on 1 Nov
   at 0.8 km — fine in the warm-up, felt it in the strides, tightened as
   he ran, and he stopped: the right call. Achilles 0 throughout. Same
   calf–achilles complex as the old injury, so treat any calf tightness
@@ -175,6 +181,16 @@ daily, weekly review, or ad-hoc — starts from this brief.
   first few minutes of the next run means that run is cut short, and
   above 3/10 he stops (her rule). Her view on the calf outranks the
   coach's; his "play it by ear" is honoured within those limits.
+  **29 Nov, "stop the over-cautious nature" (his words):** two calls
+  loosened on the evidence. Easy runs are governed by heart rate
+  (~135–140), not a 5:15/km ceiling — his normal easy is 4:45–5:00/km,
+  so 4:58 at HR 141 is a normal easy run, not a breach; only a run that
+  drifts well above ~140 is worth a word. And strides return from Sat
+  12 Dec (three weeks clean) in the same week as the first threshold —
+  relaxed, ≥3:15/km, after a proper warm-up. What stays, because it is
+  what actually hurt the calf: nothing quicker than ~3:15, no stopping
+  to cool mid-session in the cold before more fast running, and the
+  winter rule that volume holds in a week intensity arrives.
 - Never prescribe a session without weighing injury risk. **Keeping him
   training consistently beats any one perfect workout** — that is his
   stated preference and it matches the evidence for masters athletes.
