@@ -1,7 +1,7 @@
 {
   "as_of": "2026-11-30",
-  "status": "under",
-  "headline": "Week of 2026-12-07: plan 48 km is under the agreed curve \u2014 the next proposal raises it towards 51.2 km.",
+  "status": "held",
+  "headline": null,
   "gates": [],
   "weeks": [
     {
@@ -13,8 +13,8 @@
       "ramp_cap_km": 41.0,
       "recommended_km": 41.0,
       "actual_km": 0,
-      "status": "over",
-      "reason": "plan 48 km climbs too fast from 32.8 \u2014 about 41 km is a safe step"
+      "status": "held",
+      "reason": "Agreed 26 Nov: ~44 km (45 if the optional Friday run happens), above the generic ramp cap because it is a return to a level he held in October, all easy. Not to be cut."
     },
     {
       "week_start": "2026-12-07",
@@ -22,11 +22,11 @@
       "planned_long_km": 12,
       "curve_km": 73.0,
       "long_curve_km": 23.2,
-      "ramp_cap_km": 51.2,
-      "recommended_km": 51.2,
+      "ramp_cap_km": 60.0,
+      "recommended_km": 60.0,
       "actual_km": null,
-      "status": "under",
-      "reason": "plan 48 km, curve 73, safe climb allows 51.2 \u2014 raise towards 51.2 km; long run 12 km against 23.2"
+      "status": "held",
+      "reason": "Threshold returns on 9 Dec, so volume holds near the 44 level (~48 km) that week \u2014 the winter rule that volume and intensity do not rise in the same week. Agreed 29 Nov (proposal approved). The climb resumes w/c 14 Dec."
     },
     {
       "week_start": "2026-12-14",
@@ -34,11 +34,11 @@
       "planned_long_km": 16,
       "curve_km": 75.3,
       "long_curve_km": 24.1,
-      "ramp_cap_km": 63.2,
-      "recommended_km": 63.2,
+      "ramp_cap_km": 60.0,
+      "recommended_km": 60.0,
       "actual_km": null,
-      "status": "under",
-      "reason": "plan 58 km, curve 75.3, safe climb allows 63.2 \u2014 raise towards 63.2 km; long run 16 km against 24.1"
+      "status": "on",
+      "reason": ""
     }
   ]
 }
