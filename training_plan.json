@@ -1163,54 +1163,54 @@
     "session_type": "easy",
     "target_distance_km": 9,
     "target_pace": null,
-    "notes": "Easy 9 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills. Hold the pace ceiling: Sunday's 4:58 was too quick.",
+    "notes": "Easy 9 km. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No strides or hills this week.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-30T15:46:24"
   },
   {
     "date": "2026-12-02",
     "session_type": "easy",
     "target_distance_km": 7,
     "target_pace": null,
-    "notes": "Easy 7 km, then leg gym. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills.",
+    "notes": "Easy 7 km, then leg gym. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No strides or hills this week.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-30T15:46:24"
   },
   {
     "date": "2026-12-03",
     "session_type": "easy",
     "target_distance_km": 8,
     "target_pace": null,
-    "notes": "Easy 8 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills.",
+    "notes": "Easy 8 km. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No strides or hills this week.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-30T15:46:24"
   },
   {
     "date": "2026-12-04",
     "session_type": "easy",
     "target_distance_km": 4,
     "target_pace": null,
-    "notes": "OPTIONAL \u2014 your call on the day: easy 4 km, 5:15/km or slower, HR ~135, flat, Vomeros, no strides. Gym only or rest is equally fine; neither is a missed session. Skip it if the calf is not completely silent that morning.",
+    "notes": "OPTIONAL \u2014 your call on the day: easy 4 km, HR ~135\u2013140, flat, Vomeros. Gym only or rest is equally fine; neither is a missed session. Skip it if the calf is not completely silent that morning.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-30T15:46:24"
   },
   {
     "date": "2026-12-05",
     "session_type": "easy",
     "target_distance_km": 8,
     "target_pace": null,
-    "notes": "Easy 8 km. Easy, flat, Vomeros, 5:15/km or slower, HR ~135, no strides or hills. If you ran Friday, make it 5 km instead of 8, so the week stays at ~45 (the cap), not 49.",
+    "notes": "Easy 8 km. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No strides or hills this week. If you ran Friday, make it 5 km instead of 8, so the week stays at ~45.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-30T15:46:24"
   },
   {
     "date": "2026-12-06",
-    "session_type": "easy",
+    "session_type": "long",
     "target_distance_km": 12,
     "target_pace": null,
-    "notes": "Easy 12 km, the long run returns (no run over 14 km). 5:15/km or slower, HR ~135. Under 75 min so no fuelling needed. Cut short if the calf is not gone in the first minutes or climbs above 3/10.",
+    "notes": "Easy 12 km, the long run returns (no run over 14 km this week). HR ~135\u2013140, your normal easy pace. Under 75 min, so no fuelling needed. Cut short if the calf is not gone in the first minutes or climbs above 3/10.",
     "source": "coach",
-    "updated_at": "2026-11-29T15:52:51"
+    "updated_at": "2026-11-30T15:46:24"
   },
   {
     "date": "2026-12-07",

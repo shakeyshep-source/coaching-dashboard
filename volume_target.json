@@ -7,7 +7,7 @@
     {
       "week_start": "2026-11-30",
       "planned_km": 48,
-      "planned_long_km": null,
+      "planned_long_km": 12,
       "curve_km": 70.7,
       "long_curve_km": 22.3,
       "ramp_cap_km": 41.0,
