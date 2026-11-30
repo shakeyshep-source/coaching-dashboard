@@ -1,177 +1,8 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "next_race": null,
   "race_readiness": null,
   "weeks": [
-    {
-      "week_start": "2026-10-05",
-      "week_end": "2026-10-11",
-      "in_progress": false,
-      "km": 60.1,
-      "runs": 8,
-      "time_min": 307.0,
-      "elevation_m": 268.0,
-      "planned_sessions": 6,
-      "logged_sessions": 7,
-      "hard_sessions_planned": 3,
-      "quality_time_min": 139,
-      "easy_pct": 55,
-      "long_run_min": 85,
-      "long_run_km": 15.81,
-      "on_target_pct": 100,
-      "avg_rpe": 2.7,
-      "max_achilles": 0,
-      "avg_hrv": null,
-      "avg_rhr": null,
-      "avg_sleep_score": null,
-      "avg_sleep_hrs": null,
-      "easy_pace_min_km": 5.04,
-      "easy_avg_hr": 134.2,
-      "efficiency": 1.481,
-      "session_log": [
-        {
-          "date": "2026-10-05",
-          "temp_max_c": 18.8,
-          "heat_risk": "moderate",
-          "session_type": "rest",
-          "rpe": 0.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "rest",
-          "km": null,
-          "pace": null,
-          "avg_hr": null,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-06",
-          "temp_max_c": 21.0,
-          "heat_risk": "high",
-          "session_type": "easy",
-          "rpe": 2.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Easy plod",
-          "km": 7.2,
-          "pace": 4.69,
-          "avg_hr": 142,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-07",
-          "temp_max_c": 15.7,
-          "heat_risk": "low",
-          "session_type": "intervals",
-          "rpe": 7.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Tough\nEfforts were mainly into the wind and still felt like they were tired from sunday",
-          "km": 15.8,
-          "pace": 5.38,
-          "avg_hr": 136,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-08",
-          "temp_max_c": 15.5,
-          "heat_risk": "low",
-          "session_type": "easy",
-          "rpe": 1.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "two easy runs split due to MOT",
-          "km": 5.7,
-          "pace": 5.18,
-          "avg_hr": 133,
-          "segments": [
-            {
-              "km": 3.57,
-              "min": 18.5,
-              "pace": 5.18,
-              "avg_hr": 134.0
-            },
-            {
-              "km": 2.16,
-              "min": 11.0,
-              "pace": 5.09,
-              "avg_hr": 130.0
-            }
-          ],
-          "fastest_segment": {
-            "km": 2.16,
-            "min": 11.0,
-            "pace": 5.09,
-            "avg_hr": 130.0
-          }
-        },
-        {
-          "date": "2026-10-09",
-          "temp_max_c": 18.5,
-          "heat_risk": "moderate",
-          "session_type": "easy",
-          "rpe": 2.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Easy, fine although hammy a little tight",
-          "km": 5.3,
-          "pace": 5.0,
-          "avg_hr": 134,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-10",
-          "temp_max_c": 14.5,
-          "heat_risk": "low",
-          "session_type": "tempo",
-          "rpe": 6.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Felt fine. Couldnt remember the exact paces so aimed for around 3:50s.",
-          "km": 11.1,
-          "pace": 4.86,
-          "avg_hr": 145,
-          "segments": [
-            {
-              "km": 0.28,
-              "min": 1.5,
-              "pace": 5.41,
-              "avg_hr": 125.0
-            },
-            {
-              "km": 10.81,
-              "min": 52.5,
-              "pace": 4.85,
-              "avg_hr": 146.0
-            }
-          ],
-          "fastest_segment": {
-            "km": 10.81,
-            "min": 52.5,
-            "pace": 4.85,
-            "avg_hr": 146.0
-          }
-        },
-        {
-          "date": "2026-10-11",
-          "temp_max_c": 15.2,
-          "heat_risk": "low",
-          "session_type": "long",
-          "rpe": 1.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "One note from yesterday, I forgot to restart my watch for the 3k Warm down",
-          "km": 15.0,
-          "pace": 5.23,
-          "avg_hr": 131,
-          "segments": null,
-          "fastest_segment": null
-        }
-      ]
-    },
     {
       "week_start": "2026-10-12",
       "week_end": "2026-10-18",
@@ -906,10 +737,10 @@
       "on_target_pct": 86,
       "avg_rpe": 0.6,
       "max_achilles": 0,
-      "avg_hrv": 33.1,
-      "avg_rhr": 49,
-      "avg_sleep_score": 85.1,
-      "avg_sleep_hrs": 7.9,
+      "avg_hrv": 32.7,
+      "avg_rhr": 48.8,
+      "avg_sleep_score": 84.8,
+      "avg_sleep_hrs": 8.0,
       "easy_pace_min_km": 5.21,
       "easy_avg_hr": 135.0,
       "efficiency": 1.421,
@@ -1024,7 +855,7 @@
     {
       "week_start": "2026-11-23",
       "week_end": "2026-11-29",
-      "in_progress": true,
+      "in_progress": false,
       "km": 32.8,
       "runs": 5,
       "time_min": 172.0,
@@ -1040,7 +871,7 @@
       "avg_rpe": 0.6,
       "max_achilles": 0,
       "avg_hrv": 29,
-      "avg_rhr": 50,
+      "avg_rhr": 49.7,
       "avg_sleep_score": 77.4,
       "avg_sleep_hrs": 7.8,
       "easy_pace_min_km": 5.36,
@@ -1171,6 +1002,33 @@
           "fastest_segment": null
         }
       ]
+    },
+    {
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "in_progress": true,
+      "km": 0,
+      "runs": 0,
+      "time_min": 0,
+      "elevation_m": 0,
+      "planned_sessions": 6,
+      "logged_sessions": 0,
+      "hard_sessions_planned": 0,
+      "quality_time_min": 0,
+      "easy_pct": null,
+      "long_run_min": null,
+      "long_run_km": null,
+      "on_target_pct": null,
+      "avg_rpe": null,
+      "max_achilles": null,
+      "avg_hrv": 38,
+      "avg_rhr": 48,
+      "avg_sleep_score": 83,
+      "avg_sleep_hrs": 8.1,
+      "easy_pace_min_km": null,
+      "easy_avg_hr": null,
+      "efficiency": null,
+      "session_log": []
     }
   ]
 }
