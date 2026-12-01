@@ -12,7 +12,7 @@
       "long_curve_km": 22.3,
       "ramp_cap_km": 41.0,
       "recommended_km": 41.0,
-      "actual_km": 0,
+      "actual_km": 10.0,
       "status": "held",
       "reason": "Agreed 26 Nov: ~44 km (45 if the optional Friday run happens), above the generic ramp cap because it is a return to a level he held in October, all easy. Not to be cut."
     },
