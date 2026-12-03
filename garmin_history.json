@@ -2265,12 +2265,12 @@
     "sleep_duration_hrs": 7.87,
     "body_battery_high": 66,
     "body_battery_low": 32,
-    "training_load_acute": 498.1,
-    "training_load_chronic": 431.9,
+    "training_load_acute": 599.9,
+    "training_load_chronic": 457.3,
     "vo2max": null,
     "vo2max_date": null,
     "training_status_feedback": null,
-    "acwr_estimate": 1.15
+    "acwr_estimate": 1.31
   },
   {
     "date": "2026-12-03",
@@ -2282,11 +2282,11 @@
     "sleep_duration_hrs": null,
     "body_battery_high": null,
     "body_battery_low": null,
-    "training_load_acute": 415.4,
-    "training_load_chronic": 431.9,
+    "training_load_acute": 517.2,
+    "training_load_chronic": 457.3,
     "vo2max": null,
     "vo2max_date": null,
     "training_status_feedback": null,
-    "acwr_estimate": 0.96
+    "acwr_estimate": 1.13
   }
 ]
