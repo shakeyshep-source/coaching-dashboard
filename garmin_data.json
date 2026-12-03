@@ -1,22 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "rhr": 48,
-    "hrv_last_night": 34,
-    "hrv_status": "LOW",
-    "hrv_weekly_avg": 33,
-    "sleep_score": 88,
-    "sleep_duration_hrs": 7.52,
-    "body_battery_high": 86,
-    "body_battery_low": 42,
-    "training_load_acute": 380.6,
-    "training_load_chronic": 498.5,
-    "vo2max": null,
-    "vo2max_date": null,
-    "training_status_feedback": null,
-    "acwr_estimate": 0.76
-  },
-  {
     "date": "2026-11-20",
     "rhr": 49,
     "hrv_last_night": 31,
@@ -236,5 +219,22 @@
     "vo2max_date": null,
     "training_status_feedback": null,
     "acwr_estimate": 1.15
+  },
+  {
+    "date": "2026-12-03",
+    "rhr": null,
+    "hrv_last_night": null,
+    "hrv_status": null,
+    "hrv_weekly_avg": null,
+    "sleep_score": null,
+    "sleep_duration_hrs": null,
+    "body_battery_high": null,
+    "body_battery_low": null,
+    "training_load_acute": 415.4,
+    "training_load_chronic": 431.9,
+    "vo2max": null,
+    "vo2max_date": null,
+    "training_status_feedback": null,
+    "acwr_estimate": 0.96
   }
 ]

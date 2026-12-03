@@ -2271,5 +2271,22 @@
     "vo2max_date": null,
     "training_status_feedback": null,
     "acwr_estimate": 1.15
+  },
+  {
+    "date": "2026-12-03",
+    "rhr": null,
+    "hrv_last_night": null,
+    "hrv_status": null,
+    "hrv_weekly_avg": null,
+    "sleep_score": null,
+    "sleep_duration_hrs": null,
+    "body_battery_high": null,
+    "body_battery_low": null,
+    "training_load_acute": 415.4,
+    "training_load_chronic": 431.9,
+    "vo2max": null,
+    "vo2max_date": null,
+    "training_status_feedback": null,
+    "acwr_estimate": 0.96
   }
 ]
