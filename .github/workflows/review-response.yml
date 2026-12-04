@@ -50,6 +50,11 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Sync forms and apply any decision
+        # GARMIN_API_KEY is only used when run_all.py finds last night's
+        # HRV/sleep missing in the morning window (the official API alone
+        # covers wellness); otherwise this stays the forms-only fast lane.
+        env:
+          GARMIN_API_KEY: ${{ secrets.GARMIN_API_KEY }}
         run: |
           python run_all.py --forms-only || echo "::warning::One or more steps failed - check the log above"
 

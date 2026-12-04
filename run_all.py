@@ -12,9 +12,11 @@ files already exist on disk (stale weather is better than no dashboard
 update at all).
 """
 
+import json
 import subprocess
 import sys
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 STEPS = [
     ("garmin_pull.py", "Garmin data pull"),
@@ -47,6 +49,38 @@ FORMS_ONLY_STEPS = [
 ]
 
 
+# The morning wellness catch-up. The early full pull often runs before
+# the watch has synced the night (4 Dec 2026: the only pull ran at 04:38,
+# HRV and sleep missing, and GitHub dropped both later slots). The hourly
+# forms-only run is the most frequent thing that fires, so between these
+# hours it checks whether last night has landed and, if not, does the
+# Garmin pull and the builds that read it. Once the night is in, the
+# check is false and the fast lane stays fast.
+WELLNESS_WINDOW = (6, 13)   # London hours, start inclusive, end exclusive
+WELLNESS_STEPS = [
+    ("garmin_pull.py", "Garmin data pull (last night missing)"),
+]
+WELLNESS_BUILDS = [
+    ("build_session_detail.py", "Session detail build"),
+    ("build_decoupling.py", "Aerobic decoupling build"),
+    ("build_efficiency.py", "Easy-run efficiency build"),
+]
+
+
+def last_night_missing(now=None, history_path="garmin_history.json"):
+    now = now or datetime.now(ZoneInfo("Europe/London"))
+    if not (WELLNESS_WINDOW[0] <= now.hour < WELLNESS_WINDOW[1]):
+        return False
+    today = now.date().isoformat()
+    try:
+        with open(history_path) as f:
+            rows = json.load(f)
+    except (FileNotFoundError, ValueError):
+        return True
+    row = next((r for r in rows if r.get("date") == today), None)
+    return not row or row.get("hrv_last_night") is None or row.get("sleep_score") is None
+
+
 def run_step(script, label):
     print(f"\n--- {label} ({script}) ---")
     result = subprocess.run(
@@ -65,6 +99,10 @@ def main():
     forms_only = "--forms-only" in sys.argv
     steps = FORMS_ONLY_STEPS if forms_only else STEPS
     mode = " (forms only)" if forms_only else ""
+    if forms_only and last_night_missing():
+        # Garmin first; its builds slot in before the computed layer.
+        steps = WELLNESS_STEPS + steps[:-1] + WELLNESS_BUILDS + steps[-1:]
+        mode = " (forms only + last night's Garmin data, which was missing)"
     print(f"=== run_all.py started {datetime.now().isoformat()}{mode} ===")
     results = {}
     for script, label in steps:

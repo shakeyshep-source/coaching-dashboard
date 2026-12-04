@@ -277,6 +277,20 @@ In the **weekly review response** spreadsheet's Apps Script editor:
 GitHub's three daily slots stay as backstops. Runs share one queue, so
 a late cron arriving while a pull is running waits its turn.
 
+**Status, 4 Dec 2026: this trigger was never firing** — no pull that
+week came from it, and on 4 Dec the only morning pull ran at 04:38,
+before the watch had synced, so HRV and sleep were missing until a
+manual run. Two things now cover it:
+
+- **Self-healing (in the repo, nothing to set up):** the hourly
+  Form response run checks between 06:00 and 13:00 UK whether last
+  night's HRV and sleep have landed, and if not it does the Garmin pull
+  itself. So the dashboard fills in within about an hour of the watch
+  syncing, whatever GitHub's crons do.
+- **This step is still worth doing**, but set the Day timer to
+  **7am to 8am**, not 6–7: after you are up and the watch has synced,
+  so the first pull of the day gets the whole night.
+
 ## 9. Garmin official Personal API key (done 30 Oct 2026)
 
 `GARMIN_API_KEY` (Actions secret) is the personal key from Garmin
@@ -307,7 +321,8 @@ writers is pointless noise.
 |---|---|
 | Within ~1 min of any form submission | Forms sync, decision applied, and any query on the review answered |
 | Hourly, 06:00–22:00 | Backstop for the above, in case the Apps Script trigger fails |
-| ~06:15 daily | Full data pull (Garmin + weather) → dashboard fresh before 8am. Fired by the Apps Script day timer (step 8); GitHub's slots are backstops |
+| ~07:15 daily | Full data pull (Garmin + weather). Fired by the Apps Script day timer (step 8, 7–8am); GitHub's slots are backstops |
+| hourly 06–13 | If last night's HRV/sleep is still missing, the Form response run pulls Garmin itself |
 | ~11:30 daily | Catch-up pull (late watch sync, morning form entries) |
 | Sunday ~13:40 | Claude coach session: weekly review + plan proposal. Fired by the Apps Script timer (step 7); GitHub's own slots are late backstops |
 
