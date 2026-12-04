@@ -35897,5 +35897,112 @@
         "elevation_gain_m": 1
       }
     ]
+  },
+  {
+    "activity_id": 25281559318,
+    "date": "2026-12-03",
+    "type": "running",
+    "name": "Gloucester Running",
+    "laps": [
+      {
+        "index": 1,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 304.3,
+        "pace_min_per_km": 5.07,
+        "avg_hr": 135,
+        "max_hr": 157,
+        "cadence": 172.9,
+        "elevation_gain_m": 7
+      },
+      {
+        "index": 2,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 292.2,
+        "pace_min_per_km": 4.87,
+        "avg_hr": 138,
+        "max_hr": 146,
+        "cadence": 171.6,
+        "elevation_gain_m": 9
+      },
+      {
+        "index": 3,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 292.4,
+        "pace_min_per_km": 4.87,
+        "avg_hr": 143,
+        "max_hr": 148,
+        "cadence": 173.8,
+        "elevation_gain_m": 13
+      },
+      {
+        "index": 4,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 287.6,
+        "pace_min_per_km": 4.79,
+        "avg_hr": 146,
+        "max_hr": 149,
+        "cadence": 174.0,
+        "elevation_gain_m": 17
+      },
+      {
+        "index": 5,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 273.1,
+        "pace_min_per_km": 4.55,
+        "avg_hr": 141,
+        "max_hr": 146,
+        "cadence": 170.3,
+        "elevation_gain_m": 0
+      },
+      {
+        "index": 6,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 282.1,
+        "pace_min_per_km": 4.7,
+        "avg_hr": 145,
+        "max_hr": 150,
+        "cadence": 170.5,
+        "elevation_gain_m": 4
+      },
+      {
+        "index": 7,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 278.7,
+        "pace_min_per_km": 4.65,
+        "avg_hr": 145,
+        "max_hr": 149,
+        "cadence": 169.5,
+        "elevation_gain_m": 0
+      },
+      {
+        "index": 8,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 285.8,
+        "pace_min_per_km": 4.76,
+        "avg_hr": 147,
+        "max_hr": 152,
+        "cadence": 169.9,
+        "elevation_gain_m": 7
+      },
+      {
+        "index": 9,
+        "intensity_type": "INTERVAL",
+        "distance_km": 0.008,
+        "duration_sec": 2.7,
+        "pace_min_per_km": 5.31,
+        "avg_hr": 151,
+        "max_hr": 151,
+        "cadence": 171.0,
+        "elevation_gain_m": 0
+      }
+    ]
   }
 ]
