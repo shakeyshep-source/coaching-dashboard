@@ -966,5 +966,13 @@
     "rpe": 2.0,
     "on_target": true,
     "session_notes": "All good"
+  },
+  {
+    "date": "2026-12-04",
+    "achilles_score": 0,
+    "session_type": "rest",
+    "rpe": 0.0,
+    "on_target": true,
+    "session_notes": null
   }
 ]
