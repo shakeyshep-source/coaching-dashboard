@@ -1106,7 +1106,7 @@
         },
         {
           "date": "2026-12-05",
-          "temp_max_c": 12.0,
+          "temp_max_c": 12.2,
           "heat_risk": "low",
           "session_type": "easy",
           "rpe": 1.0,
