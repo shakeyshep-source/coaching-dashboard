@@ -772,5 +772,15 @@
     "action_taken": "review_query_logged",
     "athlete_thoughts": "Why is this coming Saturday only 7k??",
     "changes_count": 0
+  },
+  {
+    "logged_at": "2026-12-06T19:30:09",
+    "proposal_id": null,
+    "review_date": "2026-12-06",
+    "response_timestamp": "06/12/2026 19:29:53",
+    "decision": "amend",
+    "action_taken": "review_query_logged",
+    "athlete_thoughts": "Note, on the 17th, 18th, 21st, 22nd, 28th, 29th, 30th I have the days off so can do more",
+    "changes_count": 0
   }
 ]
