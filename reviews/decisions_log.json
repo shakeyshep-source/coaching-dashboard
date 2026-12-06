@@ -762,5 +762,15 @@
     "action_taken": "plan_updated",
     "athlete_thoughts": null,
     "changes_count": 9
+  },
+  {
+    "logged_at": "2026-12-06T18:02:35",
+    "proposal_id": null,
+    "review_date": "2026-12-06",
+    "response_timestamp": "06/12/2026 18:02:07",
+    "decision": "amend",
+    "action_taken": "review_query_logged",
+    "athlete_thoughts": "Why is this coming Saturday only 7k??",
+    "changes_count": 0
   }
 ]
