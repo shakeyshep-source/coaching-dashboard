@@ -982,5 +982,13 @@
     "rpe": 1.0,
     "on_target": true,
     "session_notes": "With Meg and Alice"
+  },
+  {
+    "date": "2026-12-06",
+    "achilles_score": 0,
+    "session_type": "long",
+    "rpe": 1.0,
+    "on_target": true,
+    "session_notes": null
   }
 ]
