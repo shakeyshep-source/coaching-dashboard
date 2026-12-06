@@ -2315,12 +2315,29 @@
     "sleep_score": 86,
     "sleep_duration_hrs": 8.5,
     "body_battery_high": 84,
-    "body_battery_low": 41,
+    "body_battery_low": 33,
     "training_load_acute": 682.6,
     "training_load_chronic": 483.5,
     "vo2max": null,
     "vo2max_date": null,
     "training_status_feedback": null,
     "acwr_estimate": 1.41
+  },
+  {
+    "date": "2026-12-06",
+    "rhr": 49,
+    "hrv_last_night": 35,
+    "hrv_status": "BALANCED",
+    "hrv_weekly_avg": 33,
+    "sleep_score": 91,
+    "sleep_duration_hrs": 8.93,
+    "body_battery_high": 88,
+    "body_battery_low": 36,
+    "training_load_acute": 542.2,
+    "training_load_chronic": 462.7,
+    "vo2max": null,
+    "vo2max_date": null,
+    "training_status_feedback": null,
+    "acwr_estimate": 1.17
   }
 ]
