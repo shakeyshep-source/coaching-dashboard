@@ -1,77 +1,78 @@
 {
   "id": "2026-12-06",
   "created": "2026-12-06T13:47:11+00:00",
-  "status": "pending",
-  "rationale": "Shep — what I changed: Friday 11 Dec goes from rest to an easy 5 km, conditional, taking the week from ~48 to ~53. Not the 55 you floated, and not unconditional. Why yes: you are right that this threshold is far milder than what you used to run (3:55 vs the 3:15 cap, 24 min of work), the calf has been silent for 16 days, HRV is back to BALANCED, and the gap is real. The curve says ~73 km for w/c 7 Dec against 48, so we are about 25 km behind, which is the calf's cost, and the check already reads 60 as the ramp cap. Why not more: the winter rule is that volume does not rise in the week intensity returns, and this week also carries your first strides in a month (Sat 12 Dec). Three things arriving at once is the pattern that hurt you before, even at gentle doses. 53 is about +10% on the week just done and is a size of step the calf can read cleanly. Conditions for Friday: threshold on Wed done at 3:52–3:58 with no calf note, calf 0 on Thursday and Friday morning, HRV not sliding. Any of those fails and Friday stays rest. If it goes clean, w/c 14 Dec at 58 stands and the next review can go to the cap. I have not changed the 21 Dec week (64). Today's long run is logged (RPE 1, achilles 0, no note) but Garmin has not synced it yet, so I have not checked the distance.",
+  "status": "applied",
+  "rationale": "Shep \u2014 what I changed: Friday 11 Dec goes from rest to an easy 5 km, conditional, taking the week from ~48 to ~53. Not the 55 you floated, and not unconditional. Why yes: you are right that this threshold is far milder than what you used to run (3:55 vs the 3:15 cap, 24 min of work), the calf has been silent for 16 days, HRV is back to BALANCED, and the gap is real. The curve says ~73 km for w/c 7 Dec against 48, so we are about 25 km behind, which is the calf's cost, and the check already reads 60 as the ramp cap. Why not more: the winter rule is that volume does not rise in the week intensity returns, and this week also carries your first strides in a month (Sat 12 Dec). Three things arriving at once is the pattern that hurt you before, even at gentle doses. 53 is about +10% on the week just done and is a size of step the calf can read cleanly. Conditions for Friday: threshold on Wed done at 3:52\u20133:58 with no calf note, calf 0 on Thursday and Friday morning, HRV not sliding. Any of those fails and Friday stays rest. If it goes clean, w/c 14 Dec at 58 stands and the next review can go to the cap. I have not changed the 21 Dec week (64). Today's long run is logged (RPE 1, achilles 0, no note) but Garmin has not synced it yet, so I have not checked the distance.",
   "changes": [
     {
       "date": "2026-12-11",
       "session_type": "easy",
       "target_distance_km": 5,
       "target_pace": null,
-      "notes": "CONDITIONAL — easy 5 km, HR ~135–140, flat, Vomeros, only if Wed's threshold was clean (no calf note) and calf is 0 on Thu and Fri morning and HRV is not sliding. Otherwise rest, and that is not a missed session. Takes the week to ~53 km."
+      "notes": "CONDITIONAL \u2014 easy 5 km, HR ~135\u2013140, flat, Vomeros, only if Wed's threshold was clean (no calf note) and calf is 0 on Thu and Fri morning and HRV is not sliding. Otherwise rest, and that is not a missed session. Takes the week to ~53 km."
     },
     {
       "date": "2026-12-13",
       "session_type": "long",
       "target_distance_km": 12,
       "target_pace": null,
-      "notes": "Easy 12 km long run, HR ~135–140. Under 75 min, so no fuelling needed. XC skipped by default. Week ~48 km, or ~53 if Friday's conditional 5 km happened: volume rises only a little while threshold returns; the climb resumes next week."
+      "notes": "Easy 12 km long run, HR ~135\u2013140. Under 75 min, so no fuelling needed. XC skipped by default. Week ~48 km, or ~53 if Friday's conditional 5 km happened: volume rises only a little while threshold returns; the climb resumes next week."
     },
     {
       "date": "2026-12-21",
       "session_type": "rest",
       "target_distance_km": null,
       "target_pace": null,
-      "notes": "Provisional — Rest; leg gym (calf straight/bent-knee, single-leg, RDL)."
+      "notes": "Provisional \u2014 Rest; leg gym (calf straight/bent-knee, single-leg, RDL)."
     },
     {
       "date": "2026-12-22",
       "session_type": "easy",
       "target_distance_km": 14,
       "target_pace": null,
-      "notes": "Provisional — Easy 14 km, Tuesday medium run. Easy, flat, Vomeros, run by heart rate (~135–140) — your normal easy pace, around 4:45–5:00/km. No hills yet."
+      "notes": "Provisional \u2014 Easy 14 km, Tuesday medium run. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No hills yet."
     },
     {
       "date": "2026-12-23",
       "session_type": "threshold",
       "target_distance_km": 12,
       "target_pace": "3:55",
-      "notes": "Provisional — Threshold, same dose as the last two weeks: 3×8 min at 3:55/km, 2 min jog, 3 km either side, ~12 km. Volume rises this week so the dose does not. Speed 5, flat, tights and buff below 8 °C, 3–4 relaxed pickups in the last km of the warm-up. Leg gym after."
+      "notes": "Provisional \u2014 Threshold, same dose as the last two weeks: 3\u00d78 min at 3:55/km, 2 min jog, 3 km either side, ~12 km. Volume rises this week so the dose does not. Speed 5, flat, tights and buff below 8 \u00b0C, 3\u20134 relaxed pickups in the last km of the warm-up. Leg gym after."
     },
     {
       "date": "2026-12-24",
       "session_type": "easy",
       "target_distance_km": 10,
       "target_pace": null,
-      "notes": "Provisional — Easy 10 km. Easy, flat, Vomeros, run by heart rate (~135–140) — your normal easy pace, around 4:45–5:00/km. No hills yet."
+      "notes": "Provisional \u2014 Easy 10 km. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No hills yet."
     },
     {
       "date": "2026-12-25",
       "session_type": "rest",
       "target_distance_km": null,
       "target_pace": null,
-      "notes": "Provisional — Rest (Christmas Day). Swap with Friday's slot if you would rather run; keep it easy."
+      "notes": "Provisional \u2014 Rest (Christmas Day). Swap with Friday's slot if you would rather run; keep it easy."
     },
     {
       "date": "2026-12-26",
       "session_type": "easy",
       "target_distance_km": 10,
       "target_pace": null,
-      "notes": "Provisional — Easy 10 km + 4–6 relaxed strides after at least 15 min running, tights below 8 °C, no quicker than 3:15/km, stop any that feels like effort."
+      "notes": "Provisional \u2014 Easy 10 km + 4\u20136 relaxed strides after at least 15 min running, tights below 8 \u00b0C, no quicker than 3:15/km, stop any that feels like effort."
     },
     {
       "date": "2026-12-27",
       "session_type": "long",
       "target_distance_km": 18,
       "target_pace": null,
-      "notes": "Provisional — Easy 18 km long run, HR ~135–140 (~90 min): gels at ~20, 50 and 80 min (~45 g/h), gut practice at easy pace. Week ~64 km: below the 70 cap and the ~78 curve on purpose, because 58 will have been held one week only; the next review steps to the cap if 14 Dec is clean."
+      "notes": "Provisional \u2014 Easy 18 km long run, HR ~135\u2013140 (~90 min): gels at ~20, 50 and 80 min (~45 g/h), gut practice at easy pace. Week ~64 km: below the 70 cap and the ~78 curve on purpose, because 58 will have been held one week only; the next review steps to the cap if 14 Dec is clean."
     }
   ],
   "athlete_response": {
-    "timestamp": "06/12/2026 14:15:38",
+    "timestamp": "06/12/2026 14:23:29",
     "review_date": "2026-12-06",
-    "decision": "amend",
-    "thoughts": "Sunday run in so pls check.\nHow far behind are we on the actual plan.. The threshold is an easy one compared to what I was doing and that's due to the calf.. But if ok maybe put in another easy run on Friday which may mean mileage up from 48 to 53 - 55 for week but only if all ok?"
-  }
+    "decision": "approve",
+    "thoughts": null
+  },
+  "applied_at": "2026-12-06T14:23:53"
 }

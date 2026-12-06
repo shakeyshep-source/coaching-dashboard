@@ -1,12 +1,12 @@
 {
   "as_of": "2026-12-06",
-  "status": "held",
-  "headline": null,
+  "status": "under",
+  "headline": "Week of 2026-12-14: plan 58 km is under the agreed curve \u2014 the next proposal raises it towards 65 km.",
   "gates": [],
   "weeks": [
     {
       "week_start": "2026-12-07",
-      "planned_km": 48,
+      "planned_km": 53,
       "planned_long_km": 12,
       "curve_km": 73.0,
       "long_curve_km": 23.2,
@@ -22,23 +22,23 @@
       "planned_long_km": 16,
       "curve_km": 75.3,
       "long_curve_km": 24.1,
-      "ramp_cap_km": 60.0,
-      "recommended_km": 60.0,
+      "ramp_cap_km": 65,
+      "recommended_km": 65,
       "actual_km": null,
-      "status": "on",
-      "reason": ""
+      "status": "under",
+      "reason": "plan 58 km, curve 75.3, safe climb allows 65 \u2014 raise towards 65 km; long run 16 km against 24.1"
     },
     {
       "week_start": "2026-12-21",
-      "planned_km": 0,
-      "planned_long_km": null,
+      "planned_km": 64,
+      "planned_long_km": 18,
       "curve_km": 77.7,
       "long_curve_km": 25.1,
-      "ramp_cap_km": 70,
-      "recommended_km": 70,
+      "ramp_cap_km": 77,
+      "recommended_km": 77,
       "actual_km": null,
-      "status": "unplanned",
-      "reason": "nothing planned yet"
+      "status": "under",
+      "reason": "plan 64 km, curve 77.7, safe climb allows 77 \u2014 raise towards 77 km; long run 18 km against 25.1"
     }
   ]
 }

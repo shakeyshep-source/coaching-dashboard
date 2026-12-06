@@ -1250,12 +1250,12 @@
   },
   {
     "date": "2026-12-11",
-    "session_type": "rest",
-    "target_distance_km": null,
+    "session_type": "easy",
+    "target_distance_km": 5,
     "target_pace": null,
-    "notes": "Rest.",
+    "notes": "CONDITIONAL \u2014 easy 5 km, HR ~135\u2013140, flat, Vomeros, only if Wed's threshold was clean (no calf note) and calf is 0 on Thu and Fri morning and HRV is not sliding. Otherwise rest, and that is not a missed session. Takes the week to ~53 km.",
     "source": "coach",
-    "updated_at": "2026-11-29T18:44:24"
+    "updated_at": "2026-12-06T14:23:53"
   },
   {
     "date": "2026-12-12",
@@ -1271,9 +1271,9 @@
     "session_type": "long",
     "target_distance_km": 12,
     "target_pace": null,
-    "notes": "Easy 12 km long run, HR ~135\u2013140. Under 75 min, so no fuelling needed. XC today skipped by default. Week ~48 km: volume holds near 44 while threshold returns (winter rule: volume and intensity do not rise in the same week); the climb resumes next week.",
+    "notes": "Easy 12 km long run, HR ~135\u2013140. Under 75 min, so no fuelling needed. XC skipped by default. Week ~48 km, or ~53 if Friday's conditional 5 km happened: volume rises only a little while threshold returns; the climb resumes next week.",
     "source": "coach",
-    "updated_at": "2026-11-29T18:44:24"
+    "updated_at": "2026-12-06T14:23:53"
   },
   {
     "date": "2026-12-14",
@@ -1337,5 +1337,68 @@
     "notes": "Provisional \u2014 Easy 16 km long run, HR ~135\u2013140 (~80 min): one gel at ~40 min, for practice. Week ~58 km.",
     "source": "coach",
     "updated_at": "2026-11-29T18:44:24"
+  },
+  {
+    "date": "2026-12-21",
+    "session_type": "rest",
+    "target_distance_km": null,
+    "target_pace": null,
+    "notes": "Provisional \u2014 Rest; leg gym (calf straight/bent-knee, single-leg, RDL).",
+    "source": "coach",
+    "updated_at": "2026-12-06T14:23:53"
+  },
+  {
+    "date": "2026-12-22",
+    "session_type": "easy",
+    "target_distance_km": 14,
+    "target_pace": null,
+    "notes": "Provisional \u2014 Easy 14 km, Tuesday medium run. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No hills yet.",
+    "source": "coach",
+    "updated_at": "2026-12-06T14:23:53"
+  },
+  {
+    "date": "2026-12-23",
+    "session_type": "threshold",
+    "target_distance_km": 12,
+    "target_pace": "3:55",
+    "notes": "Provisional \u2014 Threshold, same dose as the last two weeks: 3\u00d78 min at 3:55/km, 2 min jog, 3 km either side, ~12 km. Volume rises this week so the dose does not. Speed 5, flat, tights and buff below 8 \u00b0C, 3\u20134 relaxed pickups in the last km of the warm-up. Leg gym after.",
+    "source": "coach",
+    "updated_at": "2026-12-06T14:23:53"
+  },
+  {
+    "date": "2026-12-24",
+    "session_type": "easy",
+    "target_distance_km": 10,
+    "target_pace": null,
+    "notes": "Provisional \u2014 Easy 10 km. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No hills yet.",
+    "source": "coach",
+    "updated_at": "2026-12-06T14:23:53"
+  },
+  {
+    "date": "2026-12-25",
+    "session_type": "rest",
+    "target_distance_km": null,
+    "target_pace": null,
+    "notes": "Provisional \u2014 Rest (Christmas Day). Swap with Friday's slot if you would rather run; keep it easy.",
+    "source": "coach",
+    "updated_at": "2026-12-06T14:23:53"
+  },
+  {
+    "date": "2026-12-26",
+    "session_type": "easy",
+    "target_distance_km": 10,
+    "target_pace": null,
+    "notes": "Provisional \u2014 Easy 10 km + 4\u20136 relaxed strides after at least 15 min running, tights below 8 \u00b0C, no quicker than 3:15/km, stop any that feels like effort.",
+    "source": "coach",
+    "updated_at": "2026-12-06T14:23:53"
+  },
+  {
+    "date": "2026-12-27",
+    "session_type": "long",
+    "target_distance_km": 18,
+    "target_pace": null,
+    "notes": "Provisional \u2014 Easy 18 km long run, HR ~135\u2013140 (~90 min): gels at ~20, 50 and 80 min (~45 g/h), gut practice at easy pace. Week ~64 km: below the 70 cap and the ~78 curve on purpose, because 58 will have been held one week only; the next review steps to the cap if 14 Dec is clean.",
+    "source": "coach",
+    "updated_at": "2026-12-06T14:23:53"
   }
 ]

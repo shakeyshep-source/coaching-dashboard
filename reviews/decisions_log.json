@@ -753,5 +753,14 @@
     "action_taken": "amendment_requested",
     "athlete_thoughts": "Sunday run in so pls check.\nHow far behind are we on the actual plan.. The threshold is an easy one compared to what I was doing and that's due to the calf.. But if ok maybe put in another easy run on Friday which may mean mileage up from 48 to 53 - 55 for week but only if all ok?",
     "changes_count": 7
+  },
+  {
+    "logged_at": "2026-12-06T14:23:53",
+    "proposal_id": "2026-12-06",
+    "response_timestamp": "06/12/2026 14:23:29",
+    "decision": "approve",
+    "action_taken": "plan_updated",
+    "athlete_thoughts": null,
+    "changes_count": 9
   }
 ]
