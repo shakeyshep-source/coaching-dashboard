@@ -782,5 +782,14 @@
     "action_taken": "review_query_logged",
     "athlete_thoughts": "Note, on the 17th, 18th, 21st, 22nd, 28th, 29th, 30th I have the days off so can do more",
     "changes_count": 0
+  },
+  {
+    "logged_at": "2026-12-06T19:36:10",
+    "proposal_id": "2026-12-06",
+    "response_timestamp": "06/12/2026 19:35:54",
+    "decision": "approve",
+    "action_taken": "plan_updated",
+    "athlete_thoughts": null,
+    "changes_count": 10
   }
 ]
