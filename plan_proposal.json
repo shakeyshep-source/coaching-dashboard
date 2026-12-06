@@ -1,57 +1,57 @@
 {
-  "id": "2026-11-30",
-  "created": "2026-11-30T15:44:02+00:00",
-  "status": "applied",
-  "rationale": "Wording only \u2014 this week's easy runs now go by heart rate (~135\u2013140) at your normal 4:45\u20135:00/km, with the 5:15/km ceiling and the note calling Sunday's 4:58 too quick removed. I changed this on 29 Nov but only for the weeks from 7 Dec, and missed this one. Distances, rest days and the optional Friday are exactly as they were. Sunday is now marked as the long run so the dashboard counts it as one.",
+  "id": "2026-12-06",
+  "created": "2026-12-06T13:47:11+00:00",
+  "status": "pending",
+  "rationale": "Hold — nothing already planned changes; this extends the horizon by the week of 21 Dec. Load check: 7 Dec is held at 48 on purpose (threshold returns 9 Dec), 14 Dec is on the curve at 58, and 21 Dec was unplanned so it is written at 64 (long run 18). That is under the curve (~78) and the ramp cap (70) deliberately: the 58 level will have been held one week, the week has Christmas and a threshold in it, and the gap is the calf's. If 14 Dec goes clean the next review goes to the cap. Threshold dose stays 3×8 at 3:55 in both rising-volume weeks.",
   "changes": [
     {
-      "date": "2026-12-01",
-      "session_type": "easy",
-      "target_distance_km": 9,
+      "date": "2026-12-21",
+      "session_type": "rest",
+      "target_distance_km": null,
       "target_pace": null,
-      "notes": "Easy 9 km. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No strides or hills this week."
+      "notes": "Provisional — Rest; leg gym (calf straight/bent-knee, single-leg, RDL)."
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-22",
       "session_type": "easy",
-      "target_distance_km": 7,
+      "target_distance_km": 14,
       "target_pace": null,
-      "notes": "Easy 7 km, then leg gym. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No strides or hills this week."
+      "notes": "Provisional — Easy 14 km, Tuesday medium run. Easy, flat, Vomeros, run by heart rate (~135–140) — your normal easy pace, around 4:45–5:00/km. No hills yet."
     },
     {
-      "date": "2026-12-03",
-      "session_type": "easy",
-      "target_distance_km": 8,
-      "target_pace": null,
-      "notes": "Easy 8 km. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No strides or hills this week."
-    },
-    {
-      "date": "2026-12-04",
-      "session_type": "easy",
-      "target_distance_km": 4,
-      "target_pace": null,
-      "notes": "OPTIONAL \u2014 your call on the day: easy 4 km, HR ~135\u2013140, flat, Vomeros. Gym only or rest is equally fine; neither is a missed session. Skip it if the calf is not completely silent that morning."
-    },
-    {
-      "date": "2026-12-05",
-      "session_type": "easy",
-      "target_distance_km": 8,
-      "target_pace": null,
-      "notes": "Easy 8 km. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No strides or hills this week. If you ran Friday, make it 5 km instead of 8, so the week stays at ~45."
-    },
-    {
-      "date": "2026-12-06",
-      "session_type": "long",
+      "date": "2026-12-23",
+      "session_type": "threshold",
       "target_distance_km": 12,
+      "target_pace": "3:55",
+      "notes": "Provisional — Threshold, same dose as the last two weeks: 3×8 min at 3:55/km, 2 min jog, 3 km either side, ~12 km. Volume rises this week so the dose does not. Speed 5, flat, tights and buff below 8 °C, 3–4 relaxed pickups in the last km of the warm-up. Leg gym after."
+    },
+    {
+      "date": "2026-12-24",
+      "session_type": "easy",
+      "target_distance_km": 10,
       "target_pace": null,
-      "notes": "Easy 12 km, the long run returns (no run over 14 km this week). HR ~135\u2013140, your normal easy pace. Under 75 min, so no fuelling needed. Cut short if the calf is not gone in the first minutes or climbs above 3/10."
+      "notes": "Provisional — Easy 10 km. Easy, flat, Vomeros, run by heart rate (~135–140) — your normal easy pace, around 4:45–5:00/km. No hills yet."
+    },
+    {
+      "date": "2026-12-25",
+      "session_type": "rest",
+      "target_distance_km": null,
+      "target_pace": null,
+      "notes": "Provisional — Rest (Christmas Day). Swap with Friday's slot if you would rather run; keep it easy."
+    },
+    {
+      "date": "2026-12-26",
+      "session_type": "easy",
+      "target_distance_km": 10,
+      "target_pace": null,
+      "notes": "Provisional — Easy 10 km + 4–6 relaxed strides after at least 15 min running, tights below 8 °C, no quicker than 3:15/km, stop any that feels like effort."
+    },
+    {
+      "date": "2026-12-27",
+      "session_type": "long",
+      "target_distance_km": 18,
+      "target_pace": null,
+      "notes": "Provisional — Easy 18 km long run, HR ~135–140 (~90 min): gels at ~20, 50 and 80 min (~45 g/h), gut practice at easy pace. Week ~64 km: below the 70 cap and the ~78 curve on purpose, because 58 will have been held one week only; the next review steps to the cap if 14 Dec is clean."
     }
-  ],
-  "athlete_response": {
-    "timestamp": "30/11/2026 15:45:59",
-    "review_date": "2026-11-30",
-    "decision": "approve",
-    "thoughts": null
-  },
-  "applied_at": "2026-11-30T15:46:24"
+  ]
 }
