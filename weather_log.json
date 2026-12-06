@@ -1033,15 +1033,15 @@
   },
   {
     "date": "2026-12-06",
-    "temp_max_c": 11.0,
-    "temp_min_c": 8.9,
-    "humidity_pct": 85,
-    "wind_speed_kmh": 8.6,
+    "temp_max_c": 10.9,
+    "temp_min_c": 7.5,
+    "humidity_pct": 86,
+    "wind_speed_kmh": 7.9,
     "heat_risk": "low"
   },
   {
     "date": "2026-12-07",
-    "temp_max_c": 8.9,
+    "temp_max_c": 9.0,
     "temp_min_c": 5.8,
     "humidity_pct": 75,
     "wind_speed_kmh": 8.6,
