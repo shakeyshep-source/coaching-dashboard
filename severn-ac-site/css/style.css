@@ -66,6 +66,12 @@ body:not(.is-loading) .loader { clip-path: inset(0 0 100% 0); visibility: hidden
 .cursor.is-hover span { width: 70px; height: 70px; margin: -35px 0 0 -35px; background: rgba(255,255,255,.95); }
 @media (pointer: fine) { .has-cursor .cursor { display: block; } .has-cursor, .has-cursor a, .has-cursor button { cursor: none; } }
 
+/* ---------- Concept notice ---------- */
+.concept { position: fixed; z-index: 105; left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; align-items: center; gap: 10px; width: max-content; max-width: calc(100vw - 24px); padding: 9px 10px 9px 16px; border-radius: 999px; background: rgba(3, 8, 19, .88); border: 1px solid rgba(255, 225, 0, .45); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: 12.5px; color: #dbe2f7; box-shadow: 0 10px 30px rgba(0, 0, 0, .45); }
+.concept a { color: var(--yellow); font-weight: 600; }
+.concept button { flex: none; width: 26px; height: 26px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .1); color: var(--ink); font-size: 16px; line-height: 1; }
+.concept.is-hidden { display: none; }
+
 /* ---------- Nav ---------- */
 .nav {
   position: fixed; inset: 0 0 auto 0; z-index: 100; display: flex; align-items: center; gap: 24px;

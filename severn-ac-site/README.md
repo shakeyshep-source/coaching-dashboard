@@ -5,6 +5,9 @@ particle river striped like the club kit), scroll animations, a searchable recor
 pinned photo gallery. Content was copied from the live site on 7 Dec 2026; the live site was
 not changed.
 
+It carries a "concept, not the official site" notice and a noindex tag, so it can be shown
+as an example without being mistaken for, or found in search instead of, severnac.com.
+
 ## Files
 - `index.html`, `css/`, `js/`, `assets/`, `vendor/three.min.js` (three.js r149): the site as a host would serve it
 - `js/records.js`: every club record as data. Edit it to update the record wall.

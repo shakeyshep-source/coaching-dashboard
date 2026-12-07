@@ -12,6 +12,9 @@
   $$("[data-year]").forEach(function (e) { e.textContent = new Date().getFullYear(); });
   $$("[data-years]").forEach(function (e) { e.textContent = new Date().getFullYear() - 1994; });
 
+  var concept = $(".concept");
+  if (concept) $("button", concept).addEventListener("click", function () { concept.classList.add("is-hidden"); });
+
   /* ---------- split text ---------- */
   $$("[data-split]").forEach(function (el) {
     var text = el.textContent, i = 0;
