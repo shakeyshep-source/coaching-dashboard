@@ -9,7 +9,7 @@ not changed.
 - `index.html`, `css/`, `js/`, `assets/`, `vendor/three.min.js` (three.js r149): the site as a host would serve it
 - `js/records.js`: every club record as data. Edit it to update the record wall.
 - `build.py`: `python3 build.py` bundles everything into `dist/severn-ac.html`, one file you can
-  open on a phone or email to the committee (not committed; rebuild it)
+  open on a phone or email to the committee, under 1 MB (not committed; rebuild it)
 
 To preview the folder version, serve it (for example `python3 -m http.server` in this folder).
 Opening `index.html` straight from disk blocks the 3D coin texture.
