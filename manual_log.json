@@ -990,5 +990,13 @@
     "rpe": 1.0,
     "on_target": true,
     "session_notes": null
+  },
+  {
+    "date": "2026-12-07",
+    "achilles_score": 0,
+    "session_type": "rest",
+    "rpe": 0.0,
+    "on_target": true,
+    "session_notes": "Gym"
   }
 ]
