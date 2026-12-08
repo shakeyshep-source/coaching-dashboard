@@ -8353,5 +8353,24 @@
     "avg_hr": 135.0,
     "aerobic_te": 3.5999999046325684,
     "anaerobic_te": 0.0
+  },
+  {
+    "date": "2026-12-08",
+    "activity_id": 25334925869,
+    "name": "Gloucester Running",
+    "structured": true,
+    "lap_count": 12,
+    "reps": null,
+    "recoveries": null,
+    "volume": {
+      "warmup_km": null,
+      "cooldown_km": null,
+      "work_km": null,
+      "recovery_km": null,
+      "total_km": 11.01
+    },
+    "avg_hr": 139.0,
+    "aerobic_te": 3.5,
+    "anaerobic_te": 0.0
   }
 ]
