@@ -360,7 +360,17 @@
       "note": "Calf was tight in buold up but had eased since Wednesday.. Warm up was fine but could feel it more in the strides...opted for a slow start but realised at 0.8k it was getting tighter so pulled up, for a DNF"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "date": "2026-12-09",
+      "session_type": "intervals",
+      "days_since": 0,
+      "hrv_back": null,
+      "rhr_back": null,
+      "hrv_reference": 32.9,
+      "rhr_reference": 50.6
+    }
+  ],
   "trend": {
     "recent_avg_days": 2.3,
     "prior_avg_days": 2.3,

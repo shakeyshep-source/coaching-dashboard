@@ -1006,5 +1006,13 @@
     "rpe": 2.0,
     "on_target": true,
     "session_notes": "Easy"
+  },
+  {
+    "date": "2026-12-09",
+    "achilles_score": 0,
+    "session_type": "intervals",
+    "rpe": 7.0,
+    "on_target": true,
+    "session_notes": "All good, no pains.. Just a slight loss of fitness. But I'll take that"
   }
 ]
