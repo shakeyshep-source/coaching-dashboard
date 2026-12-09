@@ -8372,5 +8372,70 @@
     "avg_hr": 139.0,
     "aerobic_te": 3.5,
     "anaerobic_te": 0.0
+  },
+  {
+    "date": "2026-12-09",
+    "activity_id": 25345650876,
+    "name": "Gloucester Running",
+    "structured": true,
+    "lap_count": 20,
+    "reps": {
+      "count": 3,
+      "even_reps": true,
+      "distance_km_each": [
+        2.051,
+        2.063,
+        2.054
+      ],
+      "pace_sec_per_km": [
+        234.1,
+        232.7,
+        233.8
+      ],
+      "pace_fmt": [
+        "3:54",
+        "3:53",
+        "3:54"
+      ],
+      "duration_sec": [
+        480.0,
+        480.0,
+        480.1
+      ],
+      "mean_pace_sec_per_km": 233.5,
+      "mean_pace_fmt": "3:54",
+      "fastest_pace_fmt": "3:53",
+      "slowest_pace_fmt": "3:54",
+      "spread_sec_per_km": 1.4,
+      "fastest_rep": 2,
+      "slowest_rep": 1,
+      "finished_fastest": false,
+      "drift_sec_per_km": -0.3,
+      "mean_hr": 161.6,
+      "max_hr": 172
+    },
+    "recoveries": {
+      "count": 2,
+      "duration_sec": [
+        120.0,
+        120.0
+      ],
+      "distance_km": [
+        0.277,
+        0.325
+      ],
+      "mean_duration_sec": 120.0,
+      "mean_pace_fmt": "6:41"
+    },
+    "volume": {
+      "warmup_km": 3.0,
+      "cooldown_km": 3.54,
+      "work_km": 6.17,
+      "recovery_km": 0.6,
+      "total_km": 13.31
+    },
+    "avg_hr": 144.0,
+    "aerobic_te": 4.400000095367432,
+    "anaerobic_te": 3.0999999046325684
   }
 ]
