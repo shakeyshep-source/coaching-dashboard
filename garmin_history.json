@@ -2401,11 +2401,11 @@
     "sleep_duration_hrs": 7.48,
     "body_battery_high": 73,
     "body_battery_low": 32,
-    "training_load_acute": 682.9,
-    "training_load_chronic": 546.4,
+    "training_load_acute": 820.9,
+    "training_load_chronic": 580.9,
     "vo2max": null,
     "vo2max_date": null,
     "training_status_feedback": null,
-    "acwr_estimate": 1.25
+    "acwr_estimate": 1.41
   }
 ]
