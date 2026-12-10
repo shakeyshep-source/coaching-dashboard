@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "next_race": null,
   "race_readiness": null,
   "weeks": [
@@ -737,9 +737,9 @@
       "on_target_pct": 100,
       "avg_rpe": 0.6,
       "max_achilles": 0,
-      "avg_hrv": 27.8,
-      "avg_rhr": 50.2,
-      "avg_sleep_score": 73,
+      "avg_hrv": 27,
+      "avg_rhr": 50.3,
+      "avg_sleep_score": 69,
       "avg_sleep_hrs": 7.8,
       "easy_pace_min_km": 5.36,
       "easy_avg_hr": 136.0,
