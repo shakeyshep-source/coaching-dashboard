@@ -529,6 +529,19 @@ preventer itself is a prescribing decision for his GP or asthma nurse.
     after Stroud. Record 29:12 against a ~29:40 projection, so it was a
     stretch fresh; the week between is genuinely easy, and it is raced
     on feel rather than as a record attempt.
+  - **Club memorial XC relay, Sat 2 Jan 2027 — 2-mile leg, very flat
+    field** (added 11 Dec, his request; a memorial to one of the club's
+    founders). **No easing off — his call, and right**: it is ~11 min of
+    racing, intent `train-through` in `fixtures.json` so the load check
+    does not treat the week as a taper. The day is ~12 km (warm-up, leg,
+    extended cool-down), and the leg **replaces that week's second
+    quality session** rather than adding a third. The real risk is the
+    relay format: waiting for the handover is the stop-and-cool-then-go-
+    fast mechanism of 28 Oct, so the warm-up ends 10–15 min before his
+    leg, tights and top stay on, 3–4 relaxed strides just before he
+    takes over, no sprint finish in the cold. Not a trail-shoe debut.
+    It is also a useful read two days before the 4 Jan record-pace
+    session, not a substitute for it.
   - **Linda Franks 5, Sun 17 Jan 2027** — the next shot at the 5-mile
     record (29:12). **Entered 8 Nov 2026** (entries opened 12:00 that
     day; it sold out in 2 h 20 min the year before). Two weeks before Boddington
