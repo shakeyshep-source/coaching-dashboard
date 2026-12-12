@@ -3462,12 +3462,33 @@
       "unreliable_reasons": [
         "not steady \u2014 second half 7% slower"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "activity_id": 25370094168,
+      "decoupling_pct": 14.7,
+      "within_threshold": false,
+      "analysed_min": 38.0,
+      "first_half": {
+        "pace": "4:42",
+        "avg_hr": 117.7,
+        "ef": 0.03013
+      },
+      "second_half": {
+        "pace": "4:42",
+        "avg_hr": 138.2,
+        "ef": 0.0257
+      },
+      "distance_km": 8.01,
+      "gradient_m_per_km": 2.9,
+      "pace_delta_pct": -0.1,
+      "unreliable_reasons": []
     }
   ],
   "trend": {
-    "comparable_runs": 67,
-    "recent_avg_pct": 0.07,
-    "prior_avg_pct": -0.6,
-    "direction": "stable"
+    "comparable_runs": 68,
+    "recent_avg_pct": 0.67,
+    "prior_avg_pct": -0.74,
+    "direction": "worsening \u2014 pace is costing more beats late in runs"
   }
 }
