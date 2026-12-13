@@ -352,12 +352,12 @@
   },
   {
     "date": "2026-12-13",
-    "rhr": 53,
+    "rhr": 48,
     "hrv_last_night": null,
     "hrv_weekly_avg": null,
     "sleep_score": null,
     "sleep_duration_hrs": null,
-    "body_battery_high": 57,
+    "body_battery_high": 94,
     "achilles_score": null,
     "rpe": null,
     "session_type_logged": null,
@@ -370,11 +370,11 @@
     "hrv_baseline_7d": 33.7,
     "hrv_delta_from_baseline": null,
     "rhr_baseline_7d": 50,
-    "rhr_delta_from_baseline": 3,
+    "rhr_delta_from_baseline": -2,
     "heat_risk": "low",
     "recovery_confounders": [],
-    "today_summary": "Recovery slightly below baseline. Fine to train but stay conservative.",
-    "readiness_level": "caution",
+    "today_summary": "Recovery looks normal. Fine for planned training.",
+    "readiness_level": "good",
     "plan_flag_reasons": []
   }
 ]
