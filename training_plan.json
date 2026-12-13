@@ -1350,11 +1350,11 @@
   {
     "date": "2026-12-22",
     "session_type": "easy",
-    "target_distance_km": 16,
+    "target_distance_km": 18,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 16 km, Tuesday medium run (you have the day off, so no time squeeze). Easy, flat, Vomeros, run by heart rate (~135\u2013140), around 4:45\u20135:00/km. Under 90 min, one gel at ~60 min for practice. No hills yet.",
+    "notes": "Provisional \u2014 Easy 18 km, Tuesday medium run (day off, no time squeeze). Easy, flat, Vomeros, run by heart rate (~135\u2013140), around 4:45\u20135:00/km. Under 90 min: one gel at ~60 min for practice. No hills yet. Raised from 16 so the week reaches ~70.",
     "source": "coach",
-    "updated_at": "2026-12-06T19:36:10"
+    "updated_at": "2026-12-13T14:42:51"
   },
   {
     "date": "2026-12-23",
@@ -1395,10 +1395,73 @@
   {
     "date": "2026-12-27",
     "session_type": "long",
+    "target_distance_km": 20,
+    "target_pace": null,
+    "notes": "Provisional \u2014 Easy 20 km long run, HR ~135\u2013140 (~100 min). Gels at ~20, 45, 70 and 95 min (~45\u201350 g/h): gut practice at easy pace. Week ~70 km, under the 75 cap and the ~78 curve on purpose (ACWR 1.44, level held one week only).",
+    "source": "coach",
+    "updated_at": "2026-12-13T14:42:51"
+  },
+  {
+    "date": "2026-12-28",
+    "session_type": "rest",
+    "target_distance_km": null,
+    "target_pace": null,
+    "notes": "Provisional \u2014 Rest; leg gym (calf straight/bent-knee, single-leg, RDL).",
+    "source": "coach",
+    "updated_at": "2026-12-13T14:42:51"
+  },
+  {
+    "date": "2026-12-29",
+    "session_type": "easy",
+    "target_distance_km": 16,
+    "target_pace": null,
+    "notes": "Provisional \u2014 Easy 16 km, Tuesday medium run (day off). Easy, flat, Vomeros, run by heart rate (~135\u2013140), around 4:45\u20135:00/km. No hills yet.",
+    "source": "coach",
+    "updated_at": "2026-12-13T14:42:51"
+  },
+  {
+    "date": "2026-12-30",
+    "session_type": "threshold",
+    "target_distance_km": 14,
+    "target_pace": "3:55",
+    "notes": "Provisional \u2014 Threshold, first progression: 3\u00d710 min at 3:55/km, 2 min jog, 3 km either side, ~14 km. It progresses now because volume holds this week (~73, same level as the week before). GATE: the 23 Dec session clean, calf 0, HRV not sliding; otherwise repeat 3\u00d78. Speed 5, flat, tights and buff below 8 \u00b0C, 3\u20134 relaxed pickups in the last km of the warm-up, keep moving in the jogs. Leg gym after. PURPOSE: lactate threshold, the engine under both the 5-miler and the marathon. COST: moderate \u2014 30 min at threshold; normal next day.",
+    "source": "coach",
+    "updated_at": "2026-12-13T14:42:51"
+  },
+  {
+    "date": "2026-12-31",
+    "session_type": "easy",
+    "target_distance_km": 8,
+    "target_pace": null,
+    "notes": "Provisional \u2014 Easy 8 km, day after threshold, genuinely easy. Easy, flat, Vomeros, run by heart rate (~135\u2013140), around 4:45\u20135:00/km. No hills yet.",
+    "source": "coach",
+    "updated_at": "2026-12-13T14:42:51"
+  },
+  {
+    "date": "2027-01-01",
+    "session_type": "easy",
+    "target_distance_km": 5,
+    "target_pace": null,
+    "notes": "Provisional \u2014 CONDITIONAL easy 5 km, only if Wed's threshold was clean and calf 0 on Thu and Fri; otherwise rest. Day before the relay, so easy. (Fission 20 entries open this morning.)",
+    "source": "coach",
+    "updated_at": "2026-12-13T14:42:51"
+  },
+  {
+    "date": "2027-01-02",
+    "session_type": "easy",
+    "target_distance_km": 12,
+    "target_pace": null,
+    "notes": "Provisional \u2014 Memorial XC relay, 2 mi leg (~12 km day). Replaces the second quality session. Warm-up ends 10\u201315 min before your leg; tights and top stay on, 3\u20134 relaxed strides just before handover (no quicker than 3:15/km), no sprint finish in the cold, easy extended cool-down. Not a trail-shoe debut. Raced on feel.",
+    "source": "coach",
+    "updated_at": "2026-12-13T14:42:51"
+  },
+  {
+    "date": "2027-01-03",
+    "session_type": "long",
     "target_distance_km": 18,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 18 km long run, HR ~135\u2013140 (~90 min): gels at ~20, 50 and 80 min (~45 g/h), gut practice at easy pace. Week ~66 km: below the 70 cap and the ~78 curve on purpose, because 58 will have been held one week only; the next review steps to the cap if 14 Dec is clean.",
+    "notes": "Provisional \u2014 Easy 18 km long run, HR ~135\u2013140, two days after the relay: hold at 18, not 20, so the week stays ~73. Gels at ~20, 50 and 80 min (~45 g/h). Record-pace session for Linda Franks follows in the week of 4 Jan.",
     "source": "coach",
-    "updated_at": "2026-12-06T19:36:10"
+    "updated_at": "2026-12-13T14:42:51"
   }
 ]
