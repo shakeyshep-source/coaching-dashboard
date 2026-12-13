@@ -1,21 +1,9 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "status": "under",
   "headline": "Week of 2026-12-21: plan 66 km is under the agreed curve \u2014 the next proposal raises it towards 75 km.",
   "gates": [],
   "weeks": [
-    {
-      "week_start": "2026-12-07",
-      "planned_km": 53,
-      "planned_long_km": 12,
-      "curve_km": 73.0,
-      "long_curve_km": 23.2,
-      "ramp_cap_km": 60.4,
-      "recommended_km": 60.4,
-      "actual_km": 49.3,
-      "status": "held",
-      "reason": "Threshold returns on 9 Dec, so volume holds near the 44 level (~48 km) that week \u2014 the winter rule that volume and intensity do not rise in the same week. Agreed 29 Nov (proposal approved). The climb resumes w/c 14 Dec."
-    },
     {
       "week_start": "2026-12-14",
       "planned_km": 63,
@@ -39,6 +27,18 @@
       "actual_km": null,
       "status": "under",
       "reason": "plan 66 km, curve 77.7, safe climb allows 75 \u2014 raise towards 75 km; long run 18 km against 25.1"
+    },
+    {
+      "week_start": "2026-12-28",
+      "planned_km": 0,
+      "planned_long_km": null,
+      "curve_km": 80.0,
+      "long_curve_km": 26.0,
+      "ramp_cap_km": 87,
+      "recommended_km": 80.0,
+      "actual_km": null,
+      "status": "unplanned",
+      "reason": "nothing planned yet"
     }
   ]
 }
