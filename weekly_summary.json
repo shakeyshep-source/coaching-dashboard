@@ -1012,7 +1012,7 @@
       "time_min": 251.0,
       "elevation_m": 175.0,
       "planned_sessions": 6,
-      "logged_sessions": 6,
+      "logged_sessions": 7,
       "hard_sessions_planned": 1,
       "quality_time_min": 66,
       "easy_pct": 73,
@@ -1116,6 +1116,21 @@
           "km": 8.0,
           "pace": 5.03,
           "avg_hr": 126,
+          "segments": null,
+          "fastest_segment": null
+        },
+        {
+          "date": "2026-12-13",
+          "temp_max_c": 10.8,
+          "heat_risk": "low",
+          "session_type": "long",
+          "rpe": 2.0,
+          "on_target": true,
+          "achilles_score": 0,
+          "note": "All good",
+          "km": null,
+          "pace": null,
+          "avg_hr": null,
           "segments": null,
           "fastest_segment": null
         }

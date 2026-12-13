@@ -1038,5 +1038,13 @@
     "rpe": 1.0,
     "on_target": true,
     "session_notes": "Easy pacing young kid at Parkrun"
+  },
+  {
+    "date": "2026-12-13",
+    "achilles_score": 0,
+    "session_type": "long",
+    "rpe": 2.0,
+    "on_target": true,
+    "session_notes": "All good"
   }
 ]
