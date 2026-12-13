@@ -8494,5 +8494,24 @@
     "avg_hr": 126.0,
     "aerobic_te": 2.799999952316284,
     "anaerobic_te": 0.800000011920929
+  },
+  {
+    "date": "2026-12-13",
+    "activity_id": 25382772138,
+    "name": "Tewkesbury Running",
+    "structured": true,
+    "lap_count": 13,
+    "reps": null,
+    "recoveries": null,
+    "volume": {
+      "warmup_km": null,
+      "cooldown_km": null,
+      "work_km": null,
+      "recovery_km": null,
+      "total_km": 12.71
+    },
+    "avg_hr": 142.0,
+    "aerobic_te": 3.799999952316284,
+    "anaerobic_te": 0.0
   }
 ]

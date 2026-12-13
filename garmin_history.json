@@ -2445,18 +2445,18 @@
   {
     "date": "2026-12-13",
     "rhr": 48,
-    "hrv_last_night": null,
-    "hrv_status": null,
-    "hrv_weekly_avg": null,
-    "sleep_score": null,
-    "sleep_duration_hrs": null,
+    "hrv_last_night": 38,
+    "hrv_status": "BALANCED",
+    "hrv_weekly_avg": 34,
+    "sleep_score": 90,
+    "sleep_duration_hrs": 9.57,
     "body_battery_high": 94,
     "body_battery_low": 45,
-    "training_load_acute": 838.2,
-    "training_load_chronic": 582.0,
+    "training_load_acute": 1017.3,
+    "training_load_chronic": 626.8,
     "vo2max": null,
     "vo2max_date": null,
     "training_status_feedback": null,
-    "acwr_estimate": 1.44
+    "acwr_estimate": 1.62
   }
 ]
