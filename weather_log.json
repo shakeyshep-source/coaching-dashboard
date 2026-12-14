@@ -1097,25 +1097,25 @@
   },
   {
     "date": "2026-12-14",
-    "temp_max_c": 12.5,
-    "temp_min_c": 8.9,
-    "humidity_pct": 86,
-    "wind_speed_kmh": 22.7,
+    "temp_max_c": 12.6,
+    "temp_min_c": 9.0,
+    "humidity_pct": 85,
+    "wind_speed_kmh": 22.0,
     "heat_risk": "low"
   },
   {
     "date": "2026-12-15",
-    "temp_max_c": 14.7,
-    "temp_min_c": 11.0,
-    "humidity_pct": 86,
-    "wind_speed_kmh": 23.0,
+    "temp_max_c": 14.6,
+    "temp_min_c": 11.3,
+    "humidity_pct": 83,
+    "wind_speed_kmh": 23.8,
     "heat_risk": "low"
   },
   {
     "date": "2026-12-16",
     "temp_max_c": 12.3,
     "temp_min_c": 5.9,
-    "humidity_pct": 87,
+    "humidity_pct": 86,
     "wind_speed_kmh": 31.3,
     "heat_risk": "low"
   },
@@ -1141,6 +1141,14 @@
     "temp_min_c": 3.9,
     "humidity_pct": 89,
     "wind_speed_kmh": 25.6,
+    "heat_risk": "low"
+  },
+  {
+    "date": "2026-12-20",
+    "temp_max_c": 8.8,
+    "temp_min_c": 5.1,
+    "humidity_pct": 82,
+    "wind_speed_kmh": 23.8,
     "heat_risk": "low"
   }
 ]
