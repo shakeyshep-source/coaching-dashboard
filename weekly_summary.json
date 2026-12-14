@@ -1,150 +1,8 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "next_race": null,
   "race_readiness": null,
   "weeks": [
-    {
-      "week_start": "2026-10-19",
-      "week_end": "2026-10-25",
-      "in_progress": false,
-      "km": 46.8,
-      "runs": 7,
-      "time_min": 215.0,
-      "elevation_m": 222.0,
-      "planned_sessions": 5,
-      "logged_sessions": 5,
-      "hard_sessions_planned": 2,
-      "quality_time_min": 113,
-      "easy_pct": 47,
-      "long_run_min": 60,
-      "long_run_km": 12.41,
-      "on_target_pct": 100,
-      "avg_rpe": 2.4,
-      "max_achilles": 0,
-      "avg_hrv": null,
-      "avg_rhr": null,
-      "avg_sleep_score": null,
-      "avg_sleep_hrs": null,
-      "easy_pace_min_km": 4.76,
-      "easy_avg_hr": 139.0,
-      "efficiency": 1.512,
-      "session_log": [
-        {
-          "date": "2026-10-20",
-          "temp_max_c": 11.8,
-          "heat_risk": "low",
-          "session_type": "easy",
-          "rpe": 2.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Ran in alphaflys",
-          "km": 8.0,
-          "pace": 4.78,
-          "avg_hr": 140,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-21",
-          "temp_max_c": 11.7,
-          "heat_risk": "low",
-          "session_type": "intervals",
-          "rpe": 6.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Felt good\nGot colder as the night went on but only 10c\nMessed up the first three but recalled the right paces for the last three",
-          "km": 12.4,
-          "pace": 4.84,
-          "avg_hr": 138,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-22",
-          "temp_max_c": 14.3,
-          "heat_risk": "low",
-          "session_type": "easy",
-          "rpe": 2.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Easy",
-          "km": 7.0,
-          "pace": 4.9,
-          "avg_hr": 136,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-23",
-          "temp_max_c": 12.0,
-          "heat_risk": "low",
-          "session_type": "easy",
-          "rpe": 2.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Windy easy",
-          "km": 6.3,
-          "pace": 4.63,
-          "avg_hr": 141,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-24",
-          "temp_max_c": 16.0,
-          "heat_risk": "low",
-          "session_type": "rest",
-          "rpe": 0.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Rest",
-          "km": null,
-          "pace": null,
-          "avg_hr": null,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-25",
-          "temp_max_c": 13.0,
-          "heat_risk": "low",
-          "session_type": null,
-          "rpe": null,
-          "on_target": null,
-          "achilles_score": null,
-          "note": null,
-          "km": 13.0,
-          "pace": 4.11,
-          "avg_hr": 159,
-          "segments": [
-            {
-              "km": 1.47,
-              "min": 8.9,
-              "pace": 6.06,
-              "avg_hr": 135.0
-            },
-            {
-              "km": 1.54,
-              "min": 7.1,
-              "pace": 4.59,
-              "avg_hr": 149.0
-            },
-            {
-              "km": 10.03,
-              "min": 37.4,
-              "pace": 3.73,
-              "avg_hr": 167.0
-            }
-          ],
-          "fastest_segment": {
-            "km": 10.03,
-            "min": 37.4,
-            "pace": 3.73,
-            "avg_hr": 167.0
-          }
-        }
-      ]
-    },
     {
       "week_start": "2026-10-26",
       "week_end": "2026-11-01",
@@ -1006,7 +864,7 @@
     {
       "week_start": "2026-12-07",
       "week_end": "2026-12-13",
-      "in_progress": true,
+      "in_progress": false,
       "km": 62.0,
       "runs": 6,
       "time_min": 311.0,
@@ -1135,6 +993,33 @@
           "fastest_segment": null
         }
       ]
+    },
+    {
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "in_progress": true,
+      "km": 0,
+      "runs": 0,
+      "time_min": 0,
+      "elevation_m": 0,
+      "planned_sessions": 6,
+      "logged_sessions": 0,
+      "hard_sessions_planned": 1,
+      "quality_time_min": 0,
+      "easy_pct": null,
+      "long_run_min": null,
+      "long_run_km": null,
+      "on_target_pct": null,
+      "avg_rpe": null,
+      "max_achilles": null,
+      "avg_hrv": null,
+      "avg_rhr": null,
+      "avg_sleep_score": null,
+      "avg_sleep_hrs": null,
+      "easy_pace_min_km": null,
+      "easy_avg_hr": null,
+      "efficiency": null,
+      "session_log": []
     }
   ]
 }
