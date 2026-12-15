@@ -8676,5 +8676,21 @@
     "aerobic_te": 1.2999999523162842,
     "anaerobic_te": 0.0,
     "training_load": 18.252288818359375
+  },
+  {
+    "date": "2026-12-15",
+    "activity_id": 25406752656,
+    "name": "Gloucester Running",
+    "type": "running",
+    "distance_km": 12.02,
+    "duration_min": 57.0,
+    "avg_pace_min_per_km": 4.74,
+    "avg_hr": 146.0,
+    "max_hr": 176.0,
+    "elevation_gain_m": 46.0,
+    "cadence": 172.96875,
+    "aerobic_te": 3.9000000953674316,
+    "anaerobic_te": 2.4000000953674316,
+    "training_load": 222.73988342285156
   }
 ]
