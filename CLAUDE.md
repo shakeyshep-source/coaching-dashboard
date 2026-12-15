@@ -288,6 +288,20 @@ a marathon; 8 mm drop, so not lower than anything in the rotation.
 Introduce from mid-November once the Alphafly is settled (one new shoe
 at a time), then MP blocks in February and Fission 20 as the dress
 rehearsal; proven before the last three weeks.
+**Training-shoe set, his reminder (15 Dec 2026):** besides the Speed 5,
+he has Alphafly, **Vaporfly** (not previously recorded here) and the
+Deviate Elite 4 to mix into training. The calf put the mid-November
+Deviate introduction back, so the order now: **Deviate first** — it is
+the one with a deadline (MP long runs in Feb, Fission 20, proven before
+the last three weeks) — on an easy run, then a threshold, then
+progressively longer runs from January. Vaporfly waits until the
+Deviate is settled (one new shoe at a time, achilles and calf checked
+next morning). Speed 5 stays the default threshold shoe for now; carbon
+shoes go on selected quality sessions and MP work, never easy runs
+(they make quick feel easy — 13 Oct, Alphafly 4:35/km at HR 141). The
+calf link to super-shoes is weakly evidenced (small case series, mostly
+bone stress), so it is a reason to introduce them gradually, not to
+avoid them. Not a debut shoe on the relay's grass.
 
 ## Bloods (GP panel, 21 Sep 2026 — baseline, and one action)
 
