@@ -296,7 +296,12 @@ the one with a deadline (MP long runs in Feb, Fission 20, proven before
 the last three weeks) — on an easy run, then a threshold, then
 progressively longer runs from January. Vaporfly waits until the
 Deviate is settled (one new shoe at a time, achilles and calf checked
-next morning). Speed 5 stays the default threshold shoe for now; carbon
+next morning). **Mileage, his figures (15 Dec):** Deviate brand new,
+0 km — the only genuinely new shoe; Vaporfly old but ~350 km, a shoe
+his legs know, so a re-introduction (one shortened quality session
+first) rather than a debut, and well inside a racer's useful life;
+Alphafly old, ~55 km (supersedes the ~40 above), already trialled
+without incident. Speed 5 stays the default threshold shoe for now; carbon
 shoes go on selected quality sessions and MP work, never easy runs
 (they make quick feel easy — 13 Oct, Alphafly 4:35/km at HR 141). The
 calf link to super-shoes is weakly evidenced (small case series, mostly
