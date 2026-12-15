@@ -301,7 +301,11 @@ next morning). **Mileage, his figures (15 Dec):** Deviate brand new,
 his legs know, so a re-introduction (one shortened quality session
 first) rather than a debut, and well inside a racer's useful life;
 Alphafly old, ~55 km (supersedes the ~40 above), already trialled
-without incident. Speed 5 stays the default threshold shoe for now; carbon
+without incident. **Speed 5 ~455 km** — the threshold workhorse, nearing
+the usual ~500–650 km for that foam. Advice given: buy a second pair of
+the *same* model now (Speed 3 was a trigger, so a newer version is not
+automatically safe), rotate it in on threshold sessions, retire the old
+pair around 600 km or when it feels flat. Speed 5 stays the default threshold shoe for now; carbon
 shoes go on selected quality sessions and MP work, never easy runs
 (they make quick feel easy — 13 Oct, Alphafly 4:35/km at HR 141). The
 calf link to super-shoes is weakly evidenced (small case series, mostly
