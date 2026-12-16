@@ -1114,7 +1114,7 @@
   {
     "date": "2026-12-16",
     "temp_max_c": 13.2,
-    "temp_min_c": 6.2,
+    "temp_min_c": 6.3,
     "humidity_pct": 86,
     "wind_speed_kmh": 28.4,
     "heat_risk": "low"

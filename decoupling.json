@@ -3529,6 +3529,30 @@
       "unreliable_reasons": [
         "not steady \u2014 second half 7% slower"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "activity_id": 25417212929,
+      "decoupling_pct": 12.78,
+      "within_threshold": false,
+      "analysed_min": 52.7,
+      "first_half": {
+        "pace": "4:14",
+        "avg_hr": 155.1,
+        "ef": 0.02543
+      },
+      "second_half": {
+        "pace": "5:15",
+        "avg_hr": 143.4,
+        "ef": 0.02218
+      },
+      "distance_km": 12.51,
+      "gradient_m_per_km": 3.1,
+      "pace_delta_pct": 24.1,
+      "unreliable_reasons": [
+        "quality session \u2014 halves are not comparable",
+        "not steady \u2014 second half 24% slower"
+      ]
     }
   ],
   "trend": {
