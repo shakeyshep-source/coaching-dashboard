@@ -1,7 +1,7 @@
 {
   "id": "2026-12-16",
   "created": "2026-12-16T08:15:48",
-  "status": "pending",
+  "status": "applied",
   "rationale": "Shoes added to every running day, as you asked \u2014 no session, distance or pace changes. Vomero for all easy runs and long runs. Deviate Elite 4 (new, 0 km) goes in first: easy 9 km Thu 17 Dec, then the threshold on Wed 23 Dec if the calf and achilles are 0 the morning after. Speed 5 stays on today's threshold and on 30 Dec, because that is the week the dose steps up to 3\u00d710 \u2014 one change at a time. Vaporfly (~350 km, a shoe your legs know) is re-introduced at the next review, on a shorter quality session. Alphafly has no slot in these three weeks; it is not needed yet. Relay on 2 Jan: run-in trail shoes or the Speed 5 \u2014 no carbon on grass. Speed 5 is at ~455 km, so buy the second pair now and rotate it in on the threshold days. This week's rows are now firm (the 'Provisional' tag is dropped); the next two weeks stay provisional.",
   "changes": [
     {
@@ -132,5 +132,12 @@
       "notes": "Provisional \u2014 Easy 18 km long run, HR ~135\u2013140, two days after the relay: hold at 18, not 20, so the week stays ~73. Gels at ~20, 50 and 80 min (~45 g/h). Record-pace session for Linda Franks follows in the week of 4 Jan.",
       "shoe": "Vomero"
     }
-  ]
+  ],
+  "athlete_response": {
+    "timestamp": "16/12/2026 08:18:14",
+    "review_date": "2026-12-16",
+    "decision": "approve",
+    "thoughts": null
+  },
+  "applied_at": "2026-12-16T08:18:48"
 }

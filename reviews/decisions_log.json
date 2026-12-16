@@ -800,5 +800,14 @@
     "action_taken": "plan_updated",
     "athlete_thoughts": null,
     "changes_count": 9
+  },
+  {
+    "logged_at": "2026-12-16T08:18:48",
+    "proposal_id": "2026-12-16",
+    "response_timestamp": "16/12/2026 08:18:14",
+    "decision": "approve",
+    "action_taken": "plan_updated",
+    "athlete_thoughts": null,
+    "changes_count": 16
   }
 ]
