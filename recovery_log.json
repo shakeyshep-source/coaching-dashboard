@@ -374,7 +374,17 @@
       "note": "All good, no pains.. Just a slight loss of fitness. But I'll take that"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "date": "2026-12-16",
+      "session_type": "intervals",
+      "days_since": 0,
+      "hrv_back": null,
+      "rhr_back": null,
+      "hrv_reference": 33.7,
+      "rhr_reference": 50
+    }
+  ],
   "trend": {
     "recent_avg_days": 3,
     "prior_avg_days": 2.7,
