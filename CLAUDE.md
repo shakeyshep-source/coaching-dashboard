@@ -989,9 +989,13 @@ Write `plan_proposal.json`:
   "rationale": "why, in plain language",
   "changes": [ { "date": "...", "session_type": "...",
                  "target_distance_km": ..., "target_pace": ...,
-                 "notes": "..." } ]
+                 "notes": "...", "shoe": "Vomero" } ]
 }
 ```
+`shoe` (optional, added 16 Dec 2026 at his request) names the shoe each
+running day is written for and shows as a chip on the dashboard. Fill it
+on every running day from the rotation in the shoe section above; leave
+it out on rest days.
 A change with `"session_type": "remove"` deletes that date.
 **Never edit `training_plan.json` yourself** — only `apply_review.py`
 does, after he approves.

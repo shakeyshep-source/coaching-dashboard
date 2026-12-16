@@ -68,6 +68,10 @@ def merge_plan(plan_rows, changes, applied_at):
                 "target_distance_km": change.get("target_distance_km"),
                 "target_pace": change.get("target_pace"),
                 "notes": change.get("notes"),
+                # Optional, added 16 Dec 2026: which shoe the session is
+                # written for. Absent on older rows; the dashboard shows
+                # nothing when it is missing.
+                "shoe": change.get("shoe"),
                 "source": "coach",
                 "updated_at": applied_at,
             }

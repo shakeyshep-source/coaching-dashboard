@@ -109,6 +109,7 @@
     padding: 2px 10px; margin: 8px 6px 0 0;
     background: var(--bg); border: 1px solid var(--border); color: var(--text-secondary);
   }
+  .chip.shoe { text-transform: none; font-size: 11px; padding: 1px 8px; margin: 0 0 0 6px; vertical-align: middle; }
   .chip.warn { background: var(--warn-bg); border-color: transparent; color: var(--warn); }
   .chip.bad  { background: var(--bad-bg);  border-color: transparent; color: var(--bad); }
 
@@ -748,7 +749,7 @@ async function loadDashboard() {
     <div class="session-card">
       <div>
         <p class="lab">Today's session</p>
-        <p class="big">${todayPlan ? esc(todayPlan.session_type) : 'Nothing planned'}${todayPlan && todayPlan.target_distance_km ? ` · ${fmtKm(todayPlan.target_distance_km)} km` : ''}</p>
+        <p class="big">${todayPlan ? esc(todayPlan.session_type) : 'Nothing planned'}${todayPlan && todayPlan.target_distance_km ? ` · ${fmtKm(todayPlan.target_distance_km)} km` : ''}${shoeChip(todayPlan)}</p>
         ${todayPlan && todayPlan.target_pace ? `<p class="sub">${esc(todayPlan.target_pace)}</p>` : ''}
         ${todayPlan && todayPlan.notes ? `<p class="sub">${esc(noteLead(todayPlan.notes))}</p>` : ''}
         ${nextSessionLine(planAll, todayStr)}
@@ -1239,6 +1240,9 @@ function setupTabs(data) {
 const esc = s => String(s == null ? '' : s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
+// Optional plan field (16 Dec 2026): the shoe a session is written for.
+const shoeChip = s => (s && s.shoe) ? ` <span class="chip shoe" title="Shoe for this session">${esc(s.shoe)}</span>` : '';
+
 // Minimal markdown renderer for the weekly review — headings, bold,
 // bullets, paragraphs. Content is coach-authored, but escape anyway.
 function renderMd(md) {
@@ -1417,7 +1421,7 @@ async function buildCoachTab() {
             ${(proposal.changes || []).map(c => `
               <tr style="border-top:1px solid var(--border);">
                 <td style="padding:5px 8px; white-space:nowrap;">${fmtDayMonth(c.date)}</td>
-                <td style="padding:5px 8px; text-transform:capitalize;">${c.session_type === 'remove' ? '— remove —' : c.session_type}</td>
+                <td style="padding:5px 8px; text-transform:capitalize;">${c.session_type === 'remove' ? '— remove —' : c.session_type}${shoeChip(c)}</td>
                 <td style="padding:5px 8px;">${c.target_distance_km ? c.target_distance_km + ' km' : '--'}</td>
                 <td style="padding:5px 8px; color:var(--text-secondary);">${c.notes || ''}</td>
               </tr>
@@ -1869,7 +1873,7 @@ async function buildPlanTab(computedData) {
                         ${isPast ? 'opacity:0.55;' : ''}">
               <div style="display:flex; align-items:baseline; justify-content:space-between; gap:10px;">
                 <span style="font-family:var(--mono); font-size:11px; color:var(--text-muted); min-width:66px;">${dayName} ${d.getDate()}${isToday ? ' ·today' : ''}</span>
-                <span style="flex:1; font-size:14px; ${s ? 'text-transform:capitalize;' : 'color:var(--text-muted);'}">${s ? esc(s.session_type) : 'Nothing planned'}</span>
+                <span style="flex:1; font-size:14px; ${s ? 'text-transform:capitalize;' : 'color:var(--text-muted);'}">${s ? esc(s.session_type) : 'Nothing planned'}${shoeChip(s)}</span>
                 <span style="font-family:var(--mono); font-size:14px; font-weight:600; white-space:nowrap;">${s && s.target_distance_km ? fmtKm(s.target_distance_km) + ' km' : ''}</span>
               </div>
               ${s && s.target_pace ? `<p style="margin:4px 0 0 66px; font-family:var(--mono); font-size:11px; color:var(--club-blue);">${esc(s.target_pace)}</p>` : ''}
