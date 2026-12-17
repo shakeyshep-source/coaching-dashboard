@@ -1121,18 +1121,18 @@
   },
   {
     "date": "2026-12-17",
-    "temp_max_c": 10.6,
-    "temp_min_c": 5.2,
-    "humidity_pct": 83,
-    "wind_speed_kmh": 30.6,
+    "temp_max_c": 10.5,
+    "temp_min_c": 5.3,
+    "humidity_pct": 85,
+    "wind_speed_kmh": 34.9,
     "heat_risk": "low"
   },
   {
     "date": "2026-12-18",
-    "temp_max_c": 10.5,
-    "temp_min_c": 7.2,
+    "temp_max_c": 10.3,
+    "temp_min_c": 7.4,
     "humidity_pct": 87,
-    "wind_speed_kmh": 29.5,
+    "wind_speed_kmh": 27.4,
     "heat_risk": "low"
   },
   {
@@ -1140,7 +1140,7 @@
     "temp_max_c": 9.5,
     "temp_min_c": 6.9,
     "humidity_pct": 87,
-    "wind_speed_kmh": 31.0,
+    "wind_speed_kmh": 31.7,
     "heat_risk": "low"
   },
   {
