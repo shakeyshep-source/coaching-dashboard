@@ -1070,5 +1070,13 @@
     "rpe": 7.0,
     "on_target": true,
     "session_notes": "Felt better than last weeks (effort wise)"
+  },
+  {
+    "date": "2026-12-17",
+    "achilles_score": 0,
+    "session_type": "easy",
+    "rpe": 1.0,
+    "on_target": true,
+    "session_notes": "Deviates are lush"
   }
 ]

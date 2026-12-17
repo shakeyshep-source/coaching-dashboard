@@ -3553,11 +3553,32 @@
         "quality session \u2014 halves are not comparable",
         "not steady \u2014 second half 24% slower"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "activity_id": 25425608591,
+      "decoupling_pct": 3.4,
+      "within_threshold": true,
+      "analysed_min": 34.3,
+      "first_half": {
+        "pace": "4:54",
+        "avg_hr": 138,
+        "ef": 0.02468
+      },
+      "second_half": {
+        "pace": "4:52",
+        "avg_hr": 143.5,
+        "ef": 0.02384
+      },
+      "distance_km": 9.01,
+      "gradient_m_per_km": 6.7,
+      "pace_delta_pct": -0.4,
+      "unreliable_reasons": []
     }
   ],
   "trend": {
-    "comparable_runs": 68,
-    "recent_avg_pct": 0.67,
+    "comparable_runs": 69,
+    "recent_avg_pct": 0.74,
     "prior_avg_pct": -0.74,
     "direction": "worsening \u2014 pace is costing more beats late in runs"
   }

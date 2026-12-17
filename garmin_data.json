@@ -230,11 +230,11 @@
     "sleep_duration_hrs": 7.57,
     "body_battery_high": 82,
     "body_battery_low": 28,
-    "training_load_acute": 862.0,
-    "training_load_chronic": 714.8,
+    "training_load_acute": 983.5,
+    "training_load_chronic": 745.2,
     "vo2max": null,
     "vo2max_date": null,
     "training_status_feedback": null,
-    "acwr_estimate": 1.21
+    "acwr_estimate": 1.32
   }
 ]
