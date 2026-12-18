@@ -8740,5 +8740,53 @@
     "aerobic_te": 3.4000000953674316,
     "anaerobic_te": 0.0,
     "training_load": 121.53169250488281
+  },
+  {
+    "date": "2026-12-18",
+    "activity_id": 25434304029,
+    "name": "Tewkesbury Running",
+    "type": "running",
+    "distance_km": 6.01,
+    "duration_min": 29.4,
+    "avg_pace_min_per_km": 4.89,
+    "avg_hr": 134.0,
+    "max_hr": 149.0,
+    "elevation_gain_m": 16.0,
+    "cadence": 171.40625,
+    "aerobic_te": 2.9000000953674316,
+    "anaerobic_te": 0.0,
+    "training_load": 76.74378967285156
+  },
+  {
+    "date": "2026-12-18",
+    "activity_id": 25434696224,
+    "name": "Strength",
+    "type": "strength_training",
+    "distance_km": null,
+    "duration_min": 26.4,
+    "avg_pace_min_per_km": null,
+    "avg_hr": 94.0,
+    "max_hr": 127.0,
+    "elevation_gain_m": null,
+    "cadence": null,
+    "aerobic_te": 0.5,
+    "anaerobic_te": 0.0,
+    "training_load": 7.0997161865234375
+  },
+  {
+    "date": "2026-12-18",
+    "activity_id": 25434696757,
+    "name": "SPA retreat",
+    "type": "other",
+    "distance_km": null,
+    "duration_min": 41.1,
+    "avg_pace_min_per_km": null,
+    "avg_hr": 94.0,
+    "max_hr": 126.0,
+    "elevation_gain_m": 0.0,
+    "cadence": 1.359375,
+    "aerobic_te": 0.800000011920929,
+    "anaerobic_te": 0.0,
+    "training_load": 11.288467407226562
   }
 ]
