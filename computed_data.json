@@ -358,10 +358,10 @@
     "sleep_score": 72,
     "sleep_duration_hrs": 8.18,
     "body_battery_high": 67,
-    "achilles_score": null,
-    "rpe": null,
-    "session_type_logged": null,
-    "session_notes": null,
+    "achilles_score": 0,
+    "rpe": 1.0,
+    "session_type_logged": "easy",
+    "session_notes": "Lots of Guinness last night\ud83c\udf7b",
     "acwr": 1.32,
     "acwr_status": null,
     "vo2max": null,
@@ -372,8 +372,10 @@
     "rhr_baseline_7d": 49.6,
     "rhr_delta_from_baseline": 3.4,
     "heat_risk": "low",
-    "recovery_confounders": [],
-    "today_summary": "Recovery below baseline on both HRV and RHR. Keep today easy.",
+    "recovery_confounders": [
+      "alcohol"
+    ],
+    "today_summary": "Recovery down on both HRV and RHR, but you noted alcohol \u2014 read it as that, not training load. Keep today easy; no reason to change the week.",
     "readiness_level": "flag",
     "plan_flag_reasons": []
   }
