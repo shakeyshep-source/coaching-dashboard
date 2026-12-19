@@ -37695,5 +37695,35 @@
         "elevation_gain_m": 0
       }
     ]
+  },
+  {
+    "activity_id": 25438731977,
+    "date": "2026-12-19",
+    "type": "running",
+    "name": "Gloucester Running",
+    "laps": [
+      {
+        "index": 1,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 412.8,
+        "pace_min_per_km": 6.88,
+        "avg_hr": 135,
+        "max_hr": 156,
+        "cadence": 130.8,
+        "elevation_gain_m": 14
+      },
+      {
+        "index": 2,
+        "intensity_type": "INTERVAL",
+        "distance_km": 0.413,
+        "duration_sec": 132.6,
+        "pace_min_per_km": 5.34,
+        "avg_hr": 149,
+        "max_hr": 153,
+        "cadence": 172.4,
+        "elevation_gain_m": 2
+      }
+    ]
   }
 ]
