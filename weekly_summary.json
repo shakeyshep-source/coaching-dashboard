@@ -998,15 +998,15 @@
       "week_start": "2026-12-14",
       "week_end": "2026-12-20",
       "in_progress": true,
-      "km": 41.0,
-      "runs": 5,
-      "time_min": 200.0,
-      "elevation_m": 136.0,
+      "km": 50.1,
+      "runs": 6,
+      "time_min": 245.0,
+      "elevation_m": 174.0,
       "planned_sessions": 6,
       "logged_sessions": 5,
       "hard_sessions_planned": 1,
       "quality_time_min": 60,
-      "easy_pct": 70,
+      "easy_pct": 76,
       "long_run_min": 60,
       "long_run_km": 12.51,
       "on_target_pct": 100,
@@ -1016,9 +1016,9 @@
       "avg_rhr": 50.2,
       "avg_sleep_score": 84,
       "avg_sleep_hrs": 7.8,
-      "easy_pace_min_km": 5.25,
-      "easy_avg_hr": 139.5,
-      "efficiency": 1.387,
+      "easy_pace_min_km": 5.19,
+      "easy_avg_hr": 139.0,
+      "efficiency": 1.403,
       "session_log": [
         {
           "date": "2026-12-14",
@@ -1104,11 +1104,29 @@
           "on_target": null,
           "achilles_score": null,
           "note": null,
-          "km": 1.4,
-          "pace": 6.5,
-          "avg_hr": 138,
-          "segments": null,
-          "fastest_segment": null
+          "km": 10.6,
+          "pace": 5.15,
+          "avg_hr": 137,
+          "segments": [
+            {
+              "km": 1.41,
+              "min": 9.1,
+              "pace": 6.43,
+              "avg_hr": 138.0
+            },
+            {
+              "km": 9.16,
+              "min": 45.5,
+              "pace": 4.97,
+              "avg_hr": 137.0
+            }
+          ],
+          "fastest_segment": {
+            "km": 9.16,
+            "min": 45.5,
+            "pace": 4.97,
+            "avg_hr": 137.0
+          }
         }
       ]
     }

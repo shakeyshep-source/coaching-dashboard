@@ -8804,5 +8804,37 @@
     "aerobic_te": 2.0999999046325684,
     "anaerobic_te": 0.0,
     "training_load": 32.96257019042969
+  },
+  {
+    "date": "2026-12-19",
+    "activity_id": 25444427591,
+    "name": "Tewkesbury Running",
+    "type": "running",
+    "distance_km": 9.16,
+    "duration_min": 45.5,
+    "avg_pace_min_per_km": 4.97,
+    "avg_hr": 137.0,
+    "max_hr": 150.0,
+    "elevation_gain_m": 38.0,
+    "cadence": 167.734375,
+    "aerobic_te": 3.299999952316284,
+    "anaerobic_te": 0.0,
+    "training_load": 115.45100402832031
+  },
+  {
+    "date": "2026-12-19",
+    "activity_id": 25444428145,
+    "name": "Tewkesbury SPA retreat",
+    "type": "other",
+    "distance_km": 0.28,
+    "duration_min": 46.9,
+    "avg_pace_min_per_km": 168.35,
+    "avg_hr": 93.0,
+    "max_hr": 127.0,
+    "elevation_gain_m": 86.0,
+    "cadence": 4.078125,
+    "aerobic_te": 0.8999999761581421,
+    "anaerobic_te": 0.10000000149011612,
+    "training_load": 14.672149658203125
   }
 ]
