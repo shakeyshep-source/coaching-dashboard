@@ -1094,5 +1094,13 @@
     "rpe": 1.0,
     "on_target": true,
     "session_notes": "Lots of Guinness last night\ud83c\udf7b"
+  },
+  {
+    "date": "2026-12-20",
+    "achilles_score": 0,
+    "session_type": "long",
+    "rpe": 2.0,
+    "on_target": true,
+    "session_notes": null
   }
 ]
