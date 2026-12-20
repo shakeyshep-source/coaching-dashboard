@@ -1,32 +1,20 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "status": "under",
-  "headline": "Week of 2026-12-14: plan 63 km is under the agreed curve \u2014 the next proposal raises it towards 74 km.",
+  "headline": "Week of 2026-12-21: plan 70 km is under the agreed curve \u2014 the next proposal raises it towards 75 km.",
   "gates": [],
   "weeks": [
-    {
-      "week_start": "2026-12-14",
-      "planned_km": 63,
-      "planned_long_km": 16,
-      "curve_km": 75.3,
-      "long_curve_km": 24.1,
-      "ramp_cap_km": 74.0,
-      "recommended_km": 74.0,
-      "actual_km": 50.1,
-      "status": "under",
-      "reason": "plan 63 km, curve 75.3, safe climb allows 74 \u2014 raise towards 74 km; long run 16 km against 24.1"
-    },
     {
       "week_start": "2026-12-21",
       "planned_km": 70,
       "planned_long_km": 20,
       "curve_km": 77.7,
       "long_curve_km": 25.1,
-      "ramp_cap_km": 86.0,
-      "recommended_km": 77.7,
+      "ramp_cap_km": 75,
+      "recommended_km": 75,
       "actual_km": null,
       "status": "under",
-      "reason": "plan 70 km, curve 77.7, safe climb allows 86 \u2014 raise towards 77.7 km; long run 20 km against 25.1"
+      "reason": "plan 70 km, curve 77.7, safe climb allows 75 \u2014 raise towards 75 km; long run 20 km against 25.1"
     },
     {
       "week_start": "2026-12-28",
@@ -34,11 +22,23 @@
       "planned_long_km": 18,
       "curve_km": 80.0,
       "long_curve_km": 26.0,
-      "ramp_cap_km": 89.7,
+      "ramp_cap_km": 87,
       "recommended_km": 80.0,
       "actual_km": null,
       "status": "under",
-      "reason": "plan 73 km, curve 80, safe climb allows 89.7 \u2014 raise towards 80 km; long run 18 km against 26"
+      "reason": "plan 73 km, curve 80, safe climb allows 87 \u2014 raise towards 80 km; long run 18 km against 26"
+    },
+    {
+      "week_start": "2027-01-04",
+      "planned_km": 0,
+      "planned_long_km": null,
+      "curve_km": 81.0,
+      "long_curve_km": 26.6,
+      "ramp_cap_km": 92.0,
+      "recommended_km": 81.0,
+      "actual_km": null,
+      "status": "unplanned",
+      "reason": "nothing planned yet"
     }
   ]
 }
