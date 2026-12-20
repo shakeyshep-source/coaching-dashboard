@@ -809,5 +809,14 @@
     "action_taken": "plan_updated",
     "athlete_thoughts": null,
     "changes_count": 16
+  },
+  {
+    "logged_at": "2026-12-20T16:37:38",
+    "proposal_id": "2026-12-20",
+    "response_timestamp": "20/12/2026 16:37:23",
+    "decision": "approve",
+    "action_taken": "plan_updated",
+    "athlete_thoughts": "No bloods though in jan",
+    "changes_count": 21
   }
 ]
