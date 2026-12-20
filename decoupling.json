@@ -3595,11 +3595,32 @@
       "gradient_m_per_km": 5.8,
       "pace_delta_pct": -2.4,
       "unreliable_reasons": []
+    },
+    {
+      "date": "2026-12-20",
+      "activity_id": 25452440383,
+      "decoupling_pct": -2.3,
+      "within_threshold": true,
+      "analysed_min": 68.2,
+      "first_half": {
+        "pace": "4:53",
+        "avg_hr": 142.6,
+        "ef": 0.02396
+      },
+      "second_half": {
+        "pace": "4:53",
+        "avg_hr": 139.1,
+        "ef": 0.02451
+      },
+      "distance_km": 16.01,
+      "gradient_m_per_km": 6.6,
+      "pace_delta_pct": 0.2,
+      "unreliable_reasons": []
     }
   ],
   "trend": {
-    "comparable_runs": 70,
-    "recent_avg_pct": 0.7,
+    "comparable_runs": 71,
+    "recent_avg_pct": 0.61,
     "prior_avg_pct": -0.69,
     "direction": "worsening \u2014 pace is costing more beats late in runs"
   }
