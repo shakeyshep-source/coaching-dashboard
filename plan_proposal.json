@@ -1,55 +1,22 @@
 {
-  "id": "2026-12-16",
-  "created": "2026-12-16T08:15:48",
-  "status": "applied",
-  "rationale": "Shoes added to every running day, as you asked \u2014 no session, distance or pace changes. Vomero for all easy runs and long runs. Deviate Elite 4 (new, 0 km) goes in first: easy 9 km Thu 17 Dec, then the threshold on Wed 23 Dec if the calf and achilles are 0 the morning after. Speed 5 stays on today's threshold and on 30 Dec, because that is the week the dose steps up to 3\u00d710 \u2014 one change at a time. Vaporfly (~350 km, a shoe your legs know) is re-introduced at the next review, on a shorter quality session. Alphafly has no slot in these three weeks; it is not needed yet. Relay on 2 Jan: run-in trail shoes or the Speed 5 \u2014 no carbon on grass. Speed 5 is at ~455 km, so buy the second pair now and rotate it in on the threshold days. This week's rows are now firm (the 'Provisional' tag is dropped); the next two weeks stay provisional.",
+  "id": "2026-12-20",
+  "created": "2026-12-20T14:00:00",
+  "status": "pending",
+  "rationale": "Hold, horizon extended by a week. Week of 14 Dec closed at ~66 km against 63 written (+3 on the Thu/Fri/Sat runs, all easy by HR), threshold clean, achilles 0, calf silent. Load: w/c 21 Dec was written at 70 against a curve of 77.7; raised to 73 (Tue 19, Thu 11, Sat 11, long 20) \u2014 a +7 km step on 66, not the full 77.7, because the 62\u201366 level has been held one week and ACWR is ~1.3. w/c 28 Dec stays at 73 (curve 80) on purpose: the threshold progresses to 3\u00d710 that week, so volume holds. New w/c 4 Jan at ~75 (curve 81): the record-pace session is a new intensity, so volume holds again; the climb resumes after. This week's rows are firm; the next two are provisional. Bloods slotted for Sat 9 Jan.",
   "changes": [
     {
-      "date": "2026-12-16",
-      "session_type": "threshold",
-      "target_distance_km": 12,
-      "target_pace": "3:55",
-      "notes": "Threshold: same as last week, 3\u00d78 min at 3:55/km, 2 min jog, 3 km either side \u2014 ~12 km. The dose stays the same because volume rises this week; it progresses (3\u00d710 min) in a week when volume holds. Speed 5, flat; same cold-weather routine. Leg gym after.",
-      "shoe": "Speed 5"
-    },
-    {
-      "date": "2026-12-17",
-      "session_type": "easy",
-      "target_distance_km": 9,
+      "date": "2026-12-21",
+      "session_type": "rest",
+      "target_distance_km": null,
       "target_pace": null,
-      "notes": "Easy 9 km in the Deviate Elite 4 \u2014 its first run, and the only new shoe this month. Flat, run by heart rate (~135\u2013140) and keep it there: a carbon shoe makes quick feel easy, so expect it to want 4:30 and don't let it. Calf and achilles checked tomorrow morning before anything else goes in it.",
-      "shoe": "Deviate Elite 4"
-    },
-    {
-      "date": "2026-12-18",
-      "session_type": "easy",
-      "target_distance_km": 5,
-      "target_pace": null,
-      "notes": "CONDITIONAL easy 5 km, HR ~135\u2013140, flat, Vomeros, only if Wed's threshold was clean, calf 0 Thu and Fri morning and HRV not sliding. Otherwise rest. Uses your day off; midday, no early start. Week ~63 km.",
-      "shoe": "Vomero"
-    },
-    {
-      "date": "2026-12-19",
-      "session_type": "easy",
-      "target_distance_km": 9,
-      "target_pace": null,
-      "notes": "Easy 9 km. 4\u20136 relaxed strides after a 15 min warm-up (tights below 8 \u00b0C), no quicker than 3:15/km, stop any that feels like effort.",
-      "shoe": "Vomero"
-    },
-    {
-      "date": "2026-12-20",
-      "session_type": "long",
-      "target_distance_km": 16,
-      "target_pace": null,
-      "notes": "Easy 16 km long run, HR ~135\u2013140 (~80 min): one gel at ~40 min, for practice. Week ~58 km.",
-      "shoe": "Vomero"
+      "notes": "Rest; leg gym (calf straight/bent-knee, single-leg, RDL)."
     },
     {
       "date": "2026-12-22",
       "session_type": "easy",
-      "target_distance_km": 18,
+      "target_distance_km": 19,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 18 km, Tuesday medium run (day off, no time squeeze). Easy, flat, Vomeros, run by heart rate (~135\u2013140), around 4:45\u20135:00/km. Under 90 min: one gel at ~60 min for practice. No hills yet. Raised from 16 so the week reaches ~70.",
+      "notes": "Easy 19 km, Tuesday medium run (day off, no time squeeze). Flat, run by heart rate (~135\u2013140), around 4:45\u20135:00/km. Over 90 min: one gel at ~60 min for practice. No hills yet. Raised from 18 \u2014 the week was under the curve.",
       "shoe": "Vomero"
     },
     {
@@ -57,23 +24,30 @@
       "session_type": "threshold",
       "target_distance_km": 12,
       "target_pace": "3:55",
-      "notes": "Provisional \u2014 Threshold, same dose as the last two weeks: 3\u00d78 min at 3:55/km, 2 min jog, 3 km either side, ~12 km. Volume rises this week so the dose does not. Deviate Elite 4 \u2014 its second outing, if Thursday's easy run in it left the calf and achilles at 0 the next morning; otherwise Speed 5. Flat, tights and buff below 8 \u00b0C, 3\u20134 relaxed pickups in the last km of the warm-up. Leg gym after.",
+      "notes": "Threshold, same dose as the last two weeks: 3\u00d78 min at 3:55/km, 2 min jog, 3 km either side, ~12 km. Volume rises this week so the dose does not. Hold 3:55 \u2014 last week's 3:51 was 4 s inside at RPE 7. Deviate Elite 4, its second outing (Thursday's easy run left calf and achilles at 0); otherwise Speed 5. Flat, tights and buff below 8 \u00b0C, 3\u20134 relaxed pickups in the last km of the warm-up. Leg gym after.",
       "shoe": "Deviate Elite 4"
     },
     {
       "date": "2026-12-24",
       "session_type": "easy",
-      "target_distance_km": 10,
+      "target_distance_km": 11,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 10 km. Easy, flat, Vomeros, run by heart rate (~135\u2013140) \u2014 your normal easy pace, around 4:45\u20135:00/km. No hills yet.",
+      "notes": "Easy 11 km, HR ~135\u2013140, flat, Vomeros. No hills yet.",
       "shoe": "Vomero"
+    },
+    {
+      "date": "2026-12-25",
+      "session_type": "rest",
+      "target_distance_km": null,
+      "target_pace": null,
+      "notes": "Rest (Christmas Day). Swap with Friday's slot if you would rather run; keep it easy and within the week's total."
     },
     {
       "date": "2026-12-26",
       "session_type": "easy",
-      "target_distance_km": 10,
+      "target_distance_km": 11,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 10 km + 4\u20136 relaxed strides after at least 15 min running, tights below 8 \u00b0C, no quicker than 3:15/km, stop any that feels like effort.",
+      "notes": "Easy 11 km + 4\u20136 relaxed strides after at least 15 min running, tights below 8 \u00b0C, no quicker than 3:15/km, stop any that feels like effort.",
       "shoe": "Vomero"
     },
     {
@@ -81,8 +55,15 @@
       "session_type": "long",
       "target_distance_km": 20,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 20 km long run, HR ~135\u2013140 (~100 min). Gels at ~20, 45, 70 and 95 min (~45\u201350 g/h): gut practice at easy pace. Week ~70 km, under the 75 cap and the ~78 curve on purpose (ACWR 1.44, level held one week only).",
+      "notes": "Easy 20 km long run, HR ~135\u2013140 (~100 min). Gels at ~20, 45, 70 and 95 min (~45\u201350 g/h): gut practice at easy pace. Week ~73 km, a +7 km step from 66; under the ~78 curve on purpose because 70+ has not been held yet.",
       "shoe": "Vomero"
+    },
+    {
+      "date": "2026-12-28",
+      "session_type": "rest",
+      "target_distance_km": null,
+      "target_pace": null,
+      "notes": "Provisional \u2014 Rest; leg gym (calf straight/bent-knee, single-leg, RDL)."
     },
     {
       "date": "2026-12-29",
@@ -131,13 +112,60 @@
       "target_pace": null,
       "notes": "Provisional \u2014 Easy 18 km long run, HR ~135\u2013140, two days after the relay: hold at 18, not 20, so the week stays ~73. Gels at ~20, 50 and 80 min (~45 g/h). Record-pace session for Linda Franks follows in the week of 4 Jan.",
       "shoe": "Vomero"
+    },
+    {
+      "date": "2027-01-04",
+      "session_type": "rest",
+      "target_distance_km": null,
+      "target_pace": null,
+      "notes": "Provisional \u2014 Rest; leg gym (calf straight/bent-knee, single-leg, RDL)."
+    },
+    {
+      "date": "2027-01-05",
+      "session_type": "easy",
+      "target_distance_km": 16,
+      "target_pace": null,
+      "notes": "Provisional \u2014 Easy 16 km, Tuesday medium run, HR ~135\u2013140, Vomeros. Easy because Wednesday brings a new kind of intensity.",
+      "shoe": "Vomero"
+    },
+    {
+      "date": "2027-01-06",
+      "session_type": "intervals",
+      "target_distance_km": 13,
+      "target_pace": "3:38",
+      "notes": "Provisional \u2014 Record-pace session for Linda Franks 5: 5\u00d71 km at 3:38/km (5:50/mile), 90 s jog, 3 km either side, ~13 km. PURPOSE: test whether 29:12 is a controlled pace; decide record attempt or not off this. Well slower than the 3:15 cap. Replaces that week's threshold. Vaporfly (shortened re-introduction) only if the 23 Dec Deviate threshold was clean; otherwise Speed 5. 15 min warm-up with pickups, tights and buff below 8 \u00b0C. Volume holds this week because a new intensity arrives.",
+      "shoe": "Vaporfly or Speed 5"
+    },
+    {
+      "date": "2027-01-07",
+      "session_type": "easy",
+      "target_distance_km": 10,
+      "target_pace": null,
+      "notes": "Provisional \u2014 Easy 10 km, HR ~135\u2013140, Vomeros.",
+      "shoe": "Vomero"
+    },
+    {
+      "date": "2027-01-08",
+      "session_type": "rest",
+      "target_distance_km": null,
+      "target_pace": null,
+      "notes": "Provisional \u2014 Rest."
+    },
+    {
+      "date": "2027-01-09",
+      "session_type": "easy",
+      "target_distance_km": 10,
+      "target_pace": null,
+      "notes": "Provisional \u2014 BLOODS first, in the morning before the run (ferritin, B12, vitamin D, full blood count): three days after Wednesday's session, six after the long run, so rested. Then easy 10 km + 4\u20136 relaxed strides \u22653:15/km, Vomeros.",
+      "shoe": "Vomero"
+    },
+    {
+      "date": "2027-01-10",
+      "session_type": "long",
+      "target_distance_km": 20,
+      "target_pace": null,
+      "notes": "Provisional \u2014 Easy 20 km long run, HR ~135\u2013140; gels at ~20, 45, 70 and 95 min. Week ~75 km, held under the ~81 curve because record-pace work arrives; the climb resumes after.",
+      "shoe": "Vomero"
     }
-  ],
-  "athlete_response": {
-    "timestamp": "16/12/2026 08:18:14",
-    "review_date": "2026-12-16",
-    "decision": "approve",
-    "thoughts": null
-  },
-  "applied_at": "2026-12-16T08:18:48"
+  ]
 }
