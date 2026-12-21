@@ -828,5 +828,14 @@
     "action_taken": "review_query_logged",
     "athlete_thoughts": "You've mentioned bloods in notes and dropped the mileage same. Week?  I'm not having further bloods taken",
     "changes_count": 0
+  },
+  {
+    "logged_at": "2026-12-21T18:32:57",
+    "proposal_id": "2026-12-21",
+    "response_timestamp": "21/12/2026 18:32:41",
+    "decision": "approve",
+    "action_taken": "plan_updated",
+    "athlete_thoughts": null,
+    "changes_count": 3
   }
 ]

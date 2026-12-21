@@ -1496,12 +1496,12 @@
   {
     "date": "2027-01-05",
     "session_type": "easy",
-    "target_distance_km": 16,
+    "target_distance_km": 18,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 16 km, Tuesday medium run, HR ~135\u2013140, Vomeros. Easy because Wednesday brings a new kind of intensity.",
+    "notes": "Provisional \u2014 Easy 18 km, Tuesday medium run, HR ~135\u2013140, Vomeros. Raised from 16 so the week is not left under the curve; still easy because Wednesday brings a new kind of intensity.",
     "shoe": "Vomero",
     "source": "coach",
-    "updated_at": "2026-12-20T16:37:38"
+    "updated_at": "2026-12-21T18:32:57"
   },
   {
     "date": "2027-01-06",
@@ -1516,12 +1516,12 @@
   {
     "date": "2027-01-07",
     "session_type": "easy",
-    "target_distance_km": 10,
+    "target_distance_km": 11,
     "target_pace": null,
-    "notes": "Provisional \u2014 Easy 10 km, HR ~135\u2013140, Vomeros.",
+    "notes": "Provisional \u2014 Easy 11 km, HR ~135\u2013140, Vomeros. Raised from 10.",
     "shoe": "Vomero",
     "source": "coach",
-    "updated_at": "2026-12-20T16:37:38"
+    "updated_at": "2026-12-21T18:32:57"
   },
   {
     "date": "2027-01-08",
@@ -1536,12 +1536,12 @@
   {
     "date": "2027-01-09",
     "session_type": "easy",
-    "target_distance_km": 10,
+    "target_distance_km": 12,
     "target_pace": null,
-    "notes": "Provisional \u2014 BLOODS first, in the morning before the run (ferritin, B12, vitamin D, full blood count): three days after Wednesday's session, six after the long run, so rested. Then easy 10 km + 4\u20136 relaxed strides \u22653:15/km, Vomeros.",
+    "notes": "Provisional \u2014 Easy 12 km + 4\u20136 relaxed strides \u22653:15/km after at least 15 min running, Vomeros. Raised from 10; no bloods (removed at your request). Week ~74 km.",
     "shoe": "Vomero",
     "source": "coach",
-    "updated_at": "2026-12-20T16:37:38"
+    "updated_at": "2026-12-21T18:32:57"
   },
   {
     "date": "2027-01-10",

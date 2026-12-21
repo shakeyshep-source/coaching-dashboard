@@ -1,15 +1,15 @@
 {
   "id": "2026-12-21",
   "created": "2026-12-21T18:29:53",
-  "status": "pending",
-  "rationale": "Two fixes from your note. (1) Bloods removed from Sat 9 Jan — your call, no further bloods; that row is now a plain easy 10 km + strides. (2) You were right on the mileage: the 4 Jan week was written at 69 km, not the ~75 I quoted in the review, against a curve of 81 — a miss on my side. Raised to 74 (Tue 16→18, Thu 10→11, Sat 10→12), all easy; the Wednesday 5×1 km session is unchanged, so volume holds near the 73 of the week before rather than jumping while a new intensity arrives. This week (21 Dec) and the 28 Dec week are untouched. Weeks remain provisional.",
+  "status": "applied",
+  "rationale": "Two fixes from your note. (1) Bloods removed from Sat 9 Jan \u2014 your call, no further bloods; that row is now a plain easy 10 km + strides. (2) You were right on the mileage: the 4 Jan week was written at 69 km, not the ~75 I quoted in the review, against a curve of 81 \u2014 a miss on my side. Raised to 74 (Tue 16\u219218, Thu 10\u219211, Sat 10\u219212), all easy; the Wednesday 5\u00d71 km session is unchanged, so volume holds near the 73 of the week before rather than jumping while a new intensity arrives. This week (21 Dec) and the 28 Dec week are untouched. Weeks remain provisional.",
   "changes": [
     {
       "date": "2027-01-05",
       "session_type": "easy",
       "target_distance_km": 18,
       "target_pace": null,
-      "notes": "Provisional — Easy 18 km, Tuesday medium run, HR ~135–140, Vomeros. Raised from 16 so the week is not left under the curve; still easy because Wednesday brings a new kind of intensity.",
+      "notes": "Provisional \u2014 Easy 18 km, Tuesday medium run, HR ~135\u2013140, Vomeros. Raised from 16 so the week is not left under the curve; still easy because Wednesday brings a new kind of intensity.",
       "shoe": "Vomero"
     },
     {
@@ -17,7 +17,7 @@
       "session_type": "easy",
       "target_distance_km": 11,
       "target_pace": null,
-      "notes": "Provisional — Easy 11 km, HR ~135–140, Vomeros. Raised from 10.",
+      "notes": "Provisional \u2014 Easy 11 km, HR ~135\u2013140, Vomeros. Raised from 10.",
       "shoe": "Vomero"
     },
     {
@@ -25,8 +25,15 @@
       "session_type": "easy",
       "target_distance_km": 12,
       "target_pace": null,
-      "notes": "Provisional — Easy 12 km + 4–6 relaxed strides ≥3:15/km after at least 15 min running, Vomeros. Raised from 10; no bloods (removed at your request). Week ~74 km.",
+      "notes": "Provisional \u2014 Easy 12 km + 4\u20136 relaxed strides \u22653:15/km after at least 15 min running, Vomeros. Raised from 10; no bloods (removed at your request). Week ~74 km.",
       "shoe": "Vomero"
     }
-  ]
+  ],
+  "athlete_response": {
+    "timestamp": "21/12/2026 18:32:41",
+    "review_date": "2026-12-21",
+    "decision": "approve",
+    "thoughts": null
+  },
+  "applied_at": "2026-12-21T18:32:57"
 }
