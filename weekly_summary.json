@@ -998,7 +998,7 @@
       "session_log": [
         {
           "date": "2026-12-21",
-          "temp_max_c": 9.5,
+          "temp_max_c": 9.3,
           "heat_risk": "low",
           "session_type": "rest",
           "rpe": 0.0,
