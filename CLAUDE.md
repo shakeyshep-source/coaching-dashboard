@@ -516,14 +516,9 @@ preventer itself is a prescribing decision for his GP or asthma nurse.
   sauna share of a 44-minute visit is less than that, so treat it as a
   partial dose. Do not oversell it — the studies are small — and do
   not prescribe it; it is his, and it is already happening.
-  **His figure (21 Dec 2026): ~20 min sauna per visit, then the
-  hydropool.** He asked whether to go to 25. Answer given: 20 is a good
-  winter dose and 25 is fine if he wants it (hydrated, no downside for
-  him), but the extra 5 min buys little now — Manchester in April is
-  likely cool. The time it earns its keep is a 2–3 week block at 25–30
-  min before the July heat-and-asthma races (Blaisdon, Magor), since
-  the adaptation fades within a few weeks of stopping. Keep the long
-  sessions off the evening before a race.
+  (21 Dec 2026: ~20 min sauna per visit; he asked out of curiosity
+  whether 25 is better and was answered. **Do not raise sauna times in
+  reviews or replies** — his request.)
 - **Racing calendar** — the dates live in `fixtures.json` (what is
   ahead, no times, dates sometimes TBC) and render as "Coming up" on
   the Races tab; `races.json` stays results-only. Keep the two in step:
