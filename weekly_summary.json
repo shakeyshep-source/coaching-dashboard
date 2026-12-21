@@ -1,183 +1,8 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "next_race": null,
   "race_readiness": null,
   "weeks": [
-    {
-      "week_start": "2026-10-26",
-      "week_end": "2026-11-01",
-      "in_progress": false,
-      "km": 32.0,
-      "runs": 8,
-      "time_min": 169.0,
-      "elevation_m": 115.0,
-      "planned_sessions": 6,
-      "logged_sessions": 7,
-      "hard_sessions_planned": 2,
-      "quality_time_min": 76,
-      "easy_pct": 55,
-      "long_run_min": 39,
-      "long_run_km": 8.02,
-      "on_target_pct": 100,
-      "avg_rpe": 1.4,
-      "max_achilles": 0,
-      "avg_hrv": null,
-      "avg_rhr": null,
-      "avg_sleep_score": null,
-      "avg_sleep_hrs": null,
-      "easy_pace_min_km": 4.99,
-      "easy_avg_hr": 138.7,
-      "efficiency": 1.447,
-      "session_log": [
-        {
-          "date": "2026-10-26",
-          "temp_max_c": 16.4,
-          "heat_risk": "low",
-          "session_type": "rest",
-          "rpe": 0.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": null,
-          "km": null,
-          "pace": null,
-          "avg_hr": null,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-27",
-          "temp_max_c": 16.6,
-          "heat_risk": "low",
-          "session_type": "easy",
-          "rpe": 2.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "First dark run, long sleeves, so didn't bother checking watch, just ran to feel",
-          "km": 8.0,
-          "pace": 4.83,
-          "avg_hr": 143,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-28",
-          "temp_max_c": 14.5,
-          "heat_risk": "low",
-          "session_type": "intervals",
-          "rpe": 4.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Felt strong, cruising along, but on the sixth the left calf in its middle felt tight, so stopped and then just cooled down 3k. So will see how it is Thurs, Fri, sat before making a decision in GF5",
-          "km": 7.3,
-          "pace": 5.66,
-          "avg_hr": 139,
-          "segments": [
-            {
-              "km": 4.47,
-              "min": 25.0,
-              "pace": 5.59,
-              "avg_hr": 140.0
-            },
-            {
-              "km": 2.8,
-              "min": 16.3,
-              "pace": 5.83,
-              "avg_hr": 137.0
-            }
-          ],
-          "fastest_segment": {
-            "km": 4.47,
-            "min": 25.0,
-            "pace": 5.59,
-            "avg_hr": 140.0
-          }
-        },
-        {
-          "date": "2026-10-29",
-          "temp_max_c": 15.9,
-          "heat_risk": "low",
-          "session_type": "rest",
-          "rpe": 0.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "routine physio today.  calf feels ok this morning but good timing for the physio later to just check",
-          "km": null,
-          "pace": null,
-          "avg_hr": null,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-30",
-          "temp_max_c": 15.1,
-          "heat_risk": "low",
-          "session_type": "easy",
-          "rpe": 2.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Calf better, can feel it slightly. Physio confirmed not a tear",
-          "km": 6.0,
-          "pace": 5.05,
-          "avg_hr": 136,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-10-31",
-          "temp_max_c": 13.1,
-          "heat_risk": "low",
-          "session_type": "easy",
-          "rpe": 2.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Did easy and a couple of strides to check calf and seemed fine",
-          "km": 4.7,
-          "pace": 5.11,
-          "avg_hr": 137,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-11-01",
-          "temp_max_c": 10.9,
-          "heat_risk": "low",
-          "session_type": "race",
-          "rpe": 0.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Calf was tight in buold up but had eased since Wednesday.. Warm up was fine but could feel it more in the strides...opted for a slow start but realised at 0.8k it was getting tighter so pulled up, for a DNF",
-          "km": 6.0,
-          "pace": 5.78,
-          "avg_hr": 138,
-          "segments": [
-            {
-              "km": 2.87,
-              "min": 18.5,
-              "pace": 6.44,
-              "avg_hr": 134.0
-            },
-            {
-              "km": 2.28,
-              "min": 12.9,
-              "pace": 5.66,
-              "avg_hr": 140.0
-            },
-            {
-              "km": 0.87,
-              "min": 3.3,
-              "pace": 3.75,
-              "avg_hr": 153.0
-            }
-          ],
-          "fastest_segment": {
-            "km": 2.28,
-            "min": 12.9,
-            "pace": 5.66,
-            "avg_hr": 140.0
-          }
-        }
-      ]
-    },
     {
       "week_start": "2026-11-02",
       "week_end": "2026-11-08",
@@ -879,9 +704,9 @@
       "on_target_pct": 100,
       "avg_rpe": 2.0,
       "max_achilles": 0,
-      "avg_hrv": 34.1,
-      "avg_rhr": 49.9,
-      "avg_sleep_score": 86.4,
+      "avg_hrv": 33.5,
+      "avg_rhr": 50.3,
+      "avg_sleep_score": 85.2,
       "avg_sleep_hrs": 8.2,
       "easy_pace_min_km": 5.03,
       "easy_avg_hr": 136.2,
@@ -997,7 +822,7 @@
     {
       "week_start": "2026-12-14",
       "week_end": "2026-12-20",
-      "in_progress": true,
+      "in_progress": false,
       "km": 66.1,
       "runs": 7,
       "time_min": 324.0,
@@ -1144,6 +969,33 @@
           "fastest_segment": null
         }
       ]
+    },
+    {
+      "week_start": "2026-12-21",
+      "week_end": "2026-12-27",
+      "in_progress": true,
+      "km": 0,
+      "runs": 0,
+      "time_min": 0,
+      "elevation_m": 0,
+      "planned_sessions": 5,
+      "logged_sessions": 0,
+      "hard_sessions_planned": 1,
+      "quality_time_min": 0,
+      "easy_pct": null,
+      "long_run_min": null,
+      "long_run_km": null,
+      "on_target_pct": null,
+      "avg_rpe": null,
+      "max_achilles": null,
+      "avg_hrv": 38,
+      "avg_rhr": 49,
+      "avg_sleep_score": 86,
+      "avg_sleep_hrs": 8.1,
+      "easy_pace_min_km": null,
+      "easy_avg_hr": null,
+      "efficiency": null,
+      "session_log": []
     }
   ]
 }
