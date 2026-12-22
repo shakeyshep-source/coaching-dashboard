@@ -2604,12 +2604,12 @@
     "sleep_score": 90,
     "sleep_duration_hrs": 8.35,
     "body_battery_high": 100,
-    "body_battery_low": 69,
-    "training_load_acute": 827.7,
-    "training_load_chronic": 777.4,
+    "body_battery_low": 55,
+    "training_load_acute": 973.2,
+    "training_load_chronic": 813.8,
     "vo2max": null,
     "vo2max_date": null,
     "training_status_feedback": null,
-    "acwr_estimate": 1.06
+    "acwr_estimate": 1.2
   }
 ]
