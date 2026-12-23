@@ -388,7 +388,17 @@
       "note": "Felt better than last weeks (effort wise)"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "date": "2026-12-23",
+      "session_type": "intervals",
+      "days_since": 0,
+      "hrv_back": null,
+      "rhr_back": null,
+      "hrv_reference": 36.6,
+      "rhr_reference": 48.1
+    }
+  ],
   "trend": {
     "recent_avg_days": 2.3,
     "prior_avg_days": 3.3,
