@@ -12,7 +12,7 @@
       "long_curve_km": 25.1,
       "ramp_cap_km": 78.1,
       "recommended_km": 77.7,
-      "actual_km": 32.0,
+      "actual_km": 43.0,
       "status": "under",
       "reason": "plan 73 km, curve 77.7, safe climb allows 78.1 \u2014 raise towards 77.7 km; long run 20 km against 25.1"
     },

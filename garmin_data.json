@@ -228,13 +228,13 @@
     "hrv_weekly_avg": 37,
     "sleep_score": 83,
     "sleep_duration_hrs": 8.13,
-    "body_battery_high": 84,
+    "body_battery_high": 86,
     "body_battery_low": 45,
-    "training_load_acute": 804.6,
-    "training_load_chronic": 845.4,
+    "training_load_acute": 948.5,
+    "training_load_chronic": 881.4,
     "vo2max": null,
     "vo2max_date": null,
     "training_status_feedback": null,
-    "acwr_estimate": 0.95
+    "acwr_estimate": 1.08
   }
 ]

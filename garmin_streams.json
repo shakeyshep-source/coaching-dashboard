@@ -352854,5 +352854,2112 @@
         "elevation_m": 31.0
       }
     ]
+  },
+  {
+    "activity_id": 25493501224,
+    "date": "2026-12-24",
+    "type": "running",
+    "samples": [
+      {
+        "t_sec": 0.0,
+        "hr": 58,
+        "speed_mps": 1.28,
+        "distance_km": 0.0,
+        "elevation_m": 46.6
+      },
+      {
+        "t_sec": 11.0,
+        "hr": 62,
+        "speed_mps": 2.305,
+        "distance_km": 0.0215,
+        "elevation_m": 46.8
+      },
+      {
+        "t_sec": 21.0,
+        "hr": 72,
+        "speed_mps": 3.555,
+        "distance_km": 0.0577,
+        "elevation_m": 47.6
+      },
+      {
+        "t_sec": 32.0,
+        "hr": 82,
+        "speed_mps": 3.574,
+        "distance_km": 0.0942,
+        "elevation_m": 47.6
+      },
+      {
+        "t_sec": 43.0,
+        "hr": 97,
+        "speed_mps": 3.378,
+        "distance_km": 0.1303,
+        "elevation_m": 47.6
+      },
+      {
+        "t_sec": 53.0,
+        "hr": 111,
+        "speed_mps": 3.341,
+        "distance_km": 0.1641,
+        "elevation_m": 48.0
+      },
+      {
+        "t_sec": 64.0,
+        "hr": 122,
+        "speed_mps": 3.452,
+        "distance_km": 0.2038,
+        "elevation_m": 48.0
+      },
+      {
+        "t_sec": 75.0,
+        "hr": 131,
+        "speed_mps": 3.359,
+        "distance_km": 0.2364,
+        "elevation_m": 48.2
+      },
+      {
+        "t_sec": 86.0,
+        "hr": 132,
+        "speed_mps": 3.331,
+        "distance_km": 0.2744,
+        "elevation_m": 48.0
+      },
+      {
+        "t_sec": 96.0,
+        "hr": 131,
+        "speed_mps": 3.322,
+        "distance_km": 0.3073,
+        "elevation_m": 48.6
+      },
+      {
+        "t_sec": 107.0,
+        "hr": 127,
+        "speed_mps": 3.303,
+        "distance_km": 0.3433,
+        "elevation_m": 48.2
+      },
+      {
+        "t_sec": 118.0,
+        "hr": 126,
+        "speed_mps": 3.284,
+        "distance_km": 0.3785,
+        "elevation_m": 47.6
+      },
+      {
+        "t_sec": 128.0,
+        "hr": 126,
+        "speed_mps": 3.247,
+        "distance_km": 0.4107,
+        "elevation_m": 47.2
+      },
+      {
+        "t_sec": 139.0,
+        "hr": 126,
+        "speed_mps": 3.285,
+        "distance_km": 0.4496,
+        "elevation_m": 46.2
+      },
+      {
+        "t_sec": 150.0,
+        "hr": 124,
+        "speed_mps": 3.247,
+        "distance_km": 0.4835,
+        "elevation_m": 46.2
+      },
+      {
+        "t_sec": 160.0,
+        "hr": 124,
+        "speed_mps": 3.257,
+        "distance_km": 0.5186,
+        "elevation_m": 45.8
+      },
+      {
+        "t_sec": 171.0,
+        "hr": 123,
+        "speed_mps": 3.247,
+        "distance_km": 0.5543,
+        "elevation_m": 45.8
+      },
+      {
+        "t_sec": 182.0,
+        "hr": 121,
+        "speed_mps": 3.294,
+        "distance_km": 0.5919,
+        "elevation_m": 45.0
+      },
+      {
+        "t_sec": 192.0,
+        "hr": 123,
+        "speed_mps": 3.322,
+        "distance_km": 0.6268,
+        "elevation_m": 44.8
+      },
+      {
+        "t_sec": 203.0,
+        "hr": 124,
+        "speed_mps": 3.322,
+        "distance_km": 0.6629,
+        "elevation_m": 44.4
+      },
+      {
+        "t_sec": 214.0,
+        "hr": 125,
+        "speed_mps": 3.257,
+        "distance_km": 0.6965,
+        "elevation_m": 45.0
+      },
+      {
+        "t_sec": 224.0,
+        "hr": 125,
+        "speed_mps": 3.107,
+        "distance_km": 0.7233,
+        "elevation_m": 44.2
+      },
+      {
+        "t_sec": 235.0,
+        "hr": 127,
+        "speed_mps": 3.219,
+        "distance_km": 0.7616,
+        "elevation_m": 44.2
+      },
+      {
+        "t_sec": 246.0,
+        "hr": 128,
+        "speed_mps": 3.182,
+        "distance_km": 0.7977,
+        "elevation_m": 43.6
+      },
+      {
+        "t_sec": 257.0,
+        "hr": 126,
+        "speed_mps": 3.201,
+        "distance_km": 0.8327,
+        "elevation_m": 43.2
+      },
+      {
+        "t_sec": 267.0,
+        "hr": 126,
+        "speed_mps": 3.182,
+        "distance_km": 0.8639,
+        "elevation_m": 42.6
+      },
+      {
+        "t_sec": 278.0,
+        "hr": 125,
+        "speed_mps": 3.154,
+        "distance_km": 0.8995,
+        "elevation_m": 42.2
+      },
+      {
+        "t_sec": 289.0,
+        "hr": 125,
+        "speed_mps": 3.22,
+        "distance_km": 0.9364,
+        "elevation_m": 41.6
+      },
+      {
+        "t_sec": 299.0,
+        "hr": 128,
+        "speed_mps": 3.229,
+        "distance_km": 0.9694,
+        "elevation_m": 41.4
+      },
+      {
+        "t_sec": 310.0,
+        "hr": 128,
+        "speed_mps": 3.192,
+        "distance_km": 1.003,
+        "elevation_m": 41.2
+      },
+      {
+        "t_sec": 321.0,
+        "hr": 128,
+        "speed_mps": 3.256,
+        "distance_km": 1.0416,
+        "elevation_m": 41.0
+      },
+      {
+        "t_sec": 331.0,
+        "hr": 129,
+        "speed_mps": 3.322,
+        "distance_km": 1.0769,
+        "elevation_m": 41.0
+      },
+      {
+        "t_sec": 342.0,
+        "hr": 127,
+        "speed_mps": 3.34,
+        "distance_km": 1.1152,
+        "elevation_m": 40.6
+      },
+      {
+        "t_sec": 353.0,
+        "hr": 128,
+        "speed_mps": 3.35,
+        "distance_km": 1.1502,
+        "elevation_m": 40.0
+      },
+      {
+        "t_sec": 363.0,
+        "hr": 128,
+        "speed_mps": 3.378,
+        "distance_km": 1.1859,
+        "elevation_m": 39.4
+      },
+      {
+        "t_sec": 374.0,
+        "hr": 128,
+        "speed_mps": 3.415,
+        "distance_km": 1.2243,
+        "elevation_m": 39.2
+      },
+      {
+        "t_sec": 385.0,
+        "hr": 127,
+        "speed_mps": 3.387,
+        "distance_km": 1.2587,
+        "elevation_m": 39.2
+      },
+      {
+        "t_sec": 395.0,
+        "hr": 130,
+        "speed_mps": 3.359,
+        "distance_km": 1.29,
+        "elevation_m": 38.4
+      },
+      {
+        "t_sec": 406.0,
+        "hr": 131,
+        "speed_mps": 3.229,
+        "distance_km": 1.3214,
+        "elevation_m": 38.0
+      },
+      {
+        "t_sec": 417.0,
+        "hr": 132,
+        "speed_mps": 3.91,
+        "distance_km": 1.3649,
+        "elevation_m": 37.2
+      },
+      {
+        "t_sec": 428.0,
+        "hr": 130,
+        "speed_mps": 3.583,
+        "distance_km": 1.4019,
+        "elevation_m": 36.6
+      },
+      {
+        "t_sec": 438.0,
+        "hr": 120,
+        "speed_mps": 3.536,
+        "distance_km": 1.4363,
+        "elevation_m": 36.6
+      },
+      {
+        "t_sec": 449.0,
+        "hr": 117,
+        "speed_mps": 3.527,
+        "distance_km": 1.476,
+        "elevation_m": 35.8
+      },
+      {
+        "t_sec": 460.0,
+        "hr": 119,
+        "speed_mps": 3.49,
+        "distance_km": 1.5131,
+        "elevation_m": 35.6
+      },
+      {
+        "t_sec": 470.0,
+        "hr": 134,
+        "speed_mps": 3.415,
+        "distance_km": 1.5468,
+        "elevation_m": 35.2
+      },
+      {
+        "t_sec": 481.0,
+        "hr": 136,
+        "speed_mps": 3.424,
+        "distance_km": 1.5851,
+        "elevation_m": 34.6
+      },
+      {
+        "t_sec": 492.0,
+        "hr": 138,
+        "speed_mps": 3.406,
+        "distance_km": 1.6227,
+        "elevation_m": 34.0
+      },
+      {
+        "t_sec": 502.0,
+        "hr": 138,
+        "speed_mps": 3.406,
+        "distance_km": 1.6554,
+        "elevation_m": 34.0
+      },
+      {
+        "t_sec": 513.0,
+        "hr": 138,
+        "speed_mps": 3.397,
+        "distance_km": 1.695,
+        "elevation_m": 33.8
+      },
+      {
+        "t_sec": 524.0,
+        "hr": 138,
+        "speed_mps": 3.406,
+        "distance_km": 1.7322,
+        "elevation_m": 33.6
+      },
+      {
+        "t_sec": 534.0,
+        "hr": 137,
+        "speed_mps": 3.396,
+        "distance_km": 1.768,
+        "elevation_m": 33.2
+      },
+      {
+        "t_sec": 545.0,
+        "hr": 137,
+        "speed_mps": 3.452,
+        "distance_km": 1.8078,
+        "elevation_m": 32.6
+      },
+      {
+        "t_sec": 556.0,
+        "hr": 133,
+        "speed_mps": 3.481,
+        "distance_km": 1.8472,
+        "elevation_m": 31.8
+      },
+      {
+        "t_sec": 567.0,
+        "hr": 131,
+        "speed_mps": 3.481,
+        "distance_km": 1.8856,
+        "elevation_m": 32.2
+      },
+      {
+        "t_sec": 577.0,
+        "hr": 130,
+        "speed_mps": 3.453,
+        "distance_km": 1.9192,
+        "elevation_m": 32.0
+      },
+      {
+        "t_sec": 588.0,
+        "hr": 131,
+        "speed_mps": 3.49,
+        "distance_km": 1.9598,
+        "elevation_m": 32.2
+      },
+      {
+        "t_sec": 599.0,
+        "hr": 132,
+        "speed_mps": 3.518,
+        "distance_km": 1.9987,
+        "elevation_m": 32.2
+      },
+      {
+        "t_sec": 609.0,
+        "hr": 132,
+        "speed_mps": 3.546,
+        "distance_km": 2.0349,
+        "elevation_m": 31.8
+      },
+      {
+        "t_sec": 620.0,
+        "hr": 133,
+        "speed_mps": 3.499,
+        "distance_km": 2.0718,
+        "elevation_m": 31.8
+      },
+      {
+        "t_sec": 631.0,
+        "hr": 134,
+        "speed_mps": 3.518,
+        "distance_km": 2.1109,
+        "elevation_m": 30.8
+      },
+      {
+        "t_sec": 641.0,
+        "hr": 134,
+        "speed_mps": 3.48,
+        "distance_km": 2.1447,
+        "elevation_m": 30.2
+      },
+      {
+        "t_sec": 652.0,
+        "hr": 134,
+        "speed_mps": 3.471,
+        "distance_km": 2.1834,
+        "elevation_m": 30.0
+      },
+      {
+        "t_sec": 663.0,
+        "hr": 134,
+        "speed_mps": 3.509,
+        "distance_km": 2.2243,
+        "elevation_m": 30.8
+      },
+      {
+        "t_sec": 673.0,
+        "hr": 134,
+        "speed_mps": 3.49,
+        "distance_km": 2.2578,
+        "elevation_m": 30.0
+      },
+      {
+        "t_sec": 684.0,
+        "hr": 134,
+        "speed_mps": 3.48,
+        "distance_km": 2.2942,
+        "elevation_m": 29.4
+      },
+      {
+        "t_sec": 695.0,
+        "hr": 134,
+        "speed_mps": 3.452,
+        "distance_km": 2.3328,
+        "elevation_m": 29.0
+      },
+      {
+        "t_sec": 705.0,
+        "hr": 133,
+        "speed_mps": 2.613,
+        "distance_km": 2.3579,
+        "elevation_m": 29.0
+      },
+      {
+        "t_sec": 716.0,
+        "hr": 132,
+        "speed_mps": 3.648,
+        "distance_km": 2.3979,
+        "elevation_m": 29.0
+      },
+      {
+        "t_sec": 727.0,
+        "hr": 131,
+        "speed_mps": 3.639,
+        "distance_km": 2.4376,
+        "elevation_m": 28.6
+      },
+      {
+        "t_sec": 738.0,
+        "hr": 132,
+        "speed_mps": 3.555,
+        "distance_km": 2.475,
+        "elevation_m": 28.8
+      },
+      {
+        "t_sec": 748.0,
+        "hr": 133,
+        "speed_mps": 3.49,
+        "distance_km": 2.5082,
+        "elevation_m": 28.4
+      },
+      {
+        "t_sec": 759.0,
+        "hr": 133,
+        "speed_mps": 3.462,
+        "distance_km": 2.5464,
+        "elevation_m": 29.2
+      },
+      {
+        "t_sec": 770.0,
+        "hr": 133,
+        "speed_mps": 3.48,
+        "distance_km": 2.5867,
+        "elevation_m": 28.0
+      },
+      {
+        "t_sec": 780.0,
+        "hr": 133,
+        "speed_mps": 3.462,
+        "distance_km": 2.6197,
+        "elevation_m": 28.0
+      },
+      {
+        "t_sec": 791.0,
+        "hr": 133,
+        "speed_mps": 3.434,
+        "distance_km": 2.6577,
+        "elevation_m": 27.2
+      },
+      {
+        "t_sec": 802.0,
+        "hr": 134,
+        "speed_mps": 3.443,
+        "distance_km": 2.6965,
+        "elevation_m": 27.8
+      },
+      {
+        "t_sec": 812.0,
+        "hr": 136,
+        "speed_mps": 3.452,
+        "distance_km": 2.7244,
+        "elevation_m": 27.0
+      },
+      {
+        "t_sec": 823.0,
+        "hr": 135,
+        "speed_mps": 3.508,
+        "distance_km": 2.7565,
+        "elevation_m": 27.4
+      },
+      {
+        "t_sec": 834.0,
+        "hr": 137,
+        "speed_mps": 3.779,
+        "distance_km": 2.7992,
+        "elevation_m": 26.8
+      },
+      {
+        "t_sec": 844.0,
+        "hr": 136,
+        "speed_mps": 3.648,
+        "distance_km": 2.8336,
+        "elevation_m": 27.0
+      },
+      {
+        "t_sec": 855.0,
+        "hr": 136,
+        "speed_mps": 3.714,
+        "distance_km": 2.8751,
+        "elevation_m": 26.8
+      },
+      {
+        "t_sec": 866.0,
+        "hr": 136,
+        "speed_mps": 3.676,
+        "distance_km": 2.9151,
+        "elevation_m": 27.2
+      },
+      {
+        "t_sec": 876.0,
+        "hr": 135,
+        "speed_mps": 3.62,
+        "distance_km": 2.9499,
+        "elevation_m": 26.4
+      },
+      {
+        "t_sec": 887.0,
+        "hr": 136,
+        "speed_mps": 3.611,
+        "distance_km": 2.9894,
+        "elevation_m": 26.6
+      },
+      {
+        "t_sec": 898.0,
+        "hr": 137,
+        "speed_mps": 3.592,
+        "distance_km": 3.0286,
+        "elevation_m": 26.4
+      },
+      {
+        "t_sec": 909.0,
+        "hr": 138,
+        "speed_mps": 3.574,
+        "distance_km": 3.0687,
+        "elevation_m": 26.4
+      },
+      {
+        "t_sec": 919.0,
+        "hr": 138,
+        "speed_mps": 3.583,
+        "distance_km": 3.1045,
+        "elevation_m": 25.8
+      },
+      {
+        "t_sec": 930.0,
+        "hr": 138,
+        "speed_mps": 3.583,
+        "distance_km": 3.1434,
+        "elevation_m": 25.8
+      },
+      {
+        "t_sec": 941.0,
+        "hr": 137,
+        "speed_mps": 3.555,
+        "distance_km": 3.1826,
+        "elevation_m": 25.4
+      },
+      {
+        "t_sec": 951.0,
+        "hr": 138,
+        "speed_mps": 3.508,
+        "distance_km": 3.2167,
+        "elevation_m": 24.8
+      },
+      {
+        "t_sec": 962.0,
+        "hr": 137,
+        "speed_mps": 3.518,
+        "distance_km": 3.2563,
+        "elevation_m": 25.2
+      },
+      {
+        "t_sec": 973.0,
+        "hr": 137,
+        "speed_mps": 3.508,
+        "distance_km": 3.2949,
+        "elevation_m": 25.2
+      },
+      {
+        "t_sec": 983.0,
+        "hr": 137,
+        "speed_mps": 3.508,
+        "distance_km": 3.3305,
+        "elevation_m": 25.0
+      },
+      {
+        "t_sec": 994.0,
+        "hr": 136,
+        "speed_mps": 3.471,
+        "distance_km": 3.3665,
+        "elevation_m": 25.0
+      },
+      {
+        "t_sec": 1005.0,
+        "hr": 135,
+        "speed_mps": 3.527,
+        "distance_km": 3.4107,
+        "elevation_m": 25.2
+      },
+      {
+        "t_sec": 1015.0,
+        "hr": 136,
+        "speed_mps": 3.443,
+        "distance_km": 3.445,
+        "elevation_m": 24.6
+      },
+      {
+        "t_sec": 1026.0,
+        "hr": 137,
+        "speed_mps": 3.424,
+        "distance_km": 3.4828,
+        "elevation_m": 25.8
+      },
+      {
+        "t_sec": 1037.0,
+        "hr": 139,
+        "speed_mps": 3.536,
+        "distance_km": 3.5231,
+        "elevation_m": 25.2
+      },
+      {
+        "t_sec": 1048.0,
+        "hr": 139,
+        "speed_mps": 3.518,
+        "distance_km": 3.5614,
+        "elevation_m": 25.0
+      },
+      {
+        "t_sec": 1058.0,
+        "hr": 139,
+        "speed_mps": 3.48,
+        "distance_km": 3.5953,
+        "elevation_m": 24.8
+      },
+      {
+        "t_sec": 1069.0,
+        "hr": 138,
+        "speed_mps": 3.49,
+        "distance_km": 3.6356,
+        "elevation_m": 24.8
+      },
+      {
+        "t_sec": 1080.0,
+        "hr": 139,
+        "speed_mps": 3.518,
+        "distance_km": 3.6752,
+        "elevation_m": 24.2
+      },
+      {
+        "t_sec": 1090.0,
+        "hr": 140,
+        "speed_mps": 3.518,
+        "distance_km": 3.71,
+        "elevation_m": 24.0
+      },
+      {
+        "t_sec": 1101.0,
+        "hr": 140,
+        "speed_mps": 3.499,
+        "distance_km": 3.7489,
+        "elevation_m": 24.0
+      },
+      {
+        "t_sec": 1112.0,
+        "hr": 142,
+        "speed_mps": 3.527,
+        "distance_km": 3.7891,
+        "elevation_m": 24.0
+      },
+      {
+        "t_sec": 1122.0,
+        "hr": 143,
+        "speed_mps": 3.555,
+        "distance_km": 3.8253,
+        "elevation_m": 24.2
+      },
+      {
+        "t_sec": 1133.0,
+        "hr": 142,
+        "speed_mps": 3.574,
+        "distance_km": 3.8653,
+        "elevation_m": 24.2
+      },
+      {
+        "t_sec": 1144.0,
+        "hr": 141,
+        "speed_mps": 3.583,
+        "distance_km": 3.9052,
+        "elevation_m": 23.6
+      },
+      {
+        "t_sec": 1154.0,
+        "hr": 141,
+        "speed_mps": 3.546,
+        "distance_km": 3.9365,
+        "elevation_m": 24.2
+      },
+      {
+        "t_sec": 1165.0,
+        "hr": 138,
+        "speed_mps": 3.508,
+        "distance_km": 3.9757,
+        "elevation_m": 24.4
+      },
+      {
+        "t_sec": 1176.0,
+        "hr": 138,
+        "speed_mps": 3.527,
+        "distance_km": 4.0164,
+        "elevation_m": 23.6
+      },
+      {
+        "t_sec": 1186.0,
+        "hr": 137,
+        "speed_mps": 3.565,
+        "distance_km": 4.0534,
+        "elevation_m": 23.2
+      },
+      {
+        "t_sec": 1197.0,
+        "hr": 138,
+        "speed_mps": 3.574,
+        "distance_km": 4.093,
+        "elevation_m": 22.8
+      },
+      {
+        "t_sec": 1208.0,
+        "hr": 137,
+        "speed_mps": 3.593,
+        "distance_km": 4.1338,
+        "elevation_m": 22.0
+      },
+      {
+        "t_sec": 1219.0,
+        "hr": 139,
+        "speed_mps": 3.574,
+        "distance_km": 4.1704,
+        "elevation_m": 22.0
+      },
+      {
+        "t_sec": 1229.0,
+        "hr": 142,
+        "speed_mps": 3.583,
+        "distance_km": 4.2073,
+        "elevation_m": 22.0
+      },
+      {
+        "t_sec": 1240.0,
+        "hr": 140,
+        "speed_mps": 3.546,
+        "distance_km": 4.2446,
+        "elevation_m": 21.6
+      },
+      {
+        "t_sec": 1251.0,
+        "hr": 139,
+        "speed_mps": 3.518,
+        "distance_km": 4.2825,
+        "elevation_m": 21.8
+      },
+      {
+        "t_sec": 1261.0,
+        "hr": 140,
+        "speed_mps": 3.471,
+        "distance_km": 4.3144,
+        "elevation_m": 22.4
+      },
+      {
+        "t_sec": 1272.0,
+        "hr": 141,
+        "speed_mps": 3.452,
+        "distance_km": 4.3516,
+        "elevation_m": 22.0
+      },
+      {
+        "t_sec": 1289.0,
+        "hr": 135,
+        "speed_mps": 3.667,
+        "distance_km": 4.3795,
+        "elevation_m": 22.4
+      },
+      {
+        "t_sec": 1299.0,
+        "hr": 136,
+        "speed_mps": 3.639,
+        "distance_km": 4.4159,
+        "elevation_m": 22.0
+      },
+      {
+        "t_sec": 1310.0,
+        "hr": 136,
+        "speed_mps": 3.527,
+        "distance_km": 4.4546,
+        "elevation_m": 22.6
+      },
+      {
+        "t_sec": 1321.0,
+        "hr": 137,
+        "speed_mps": 3.462,
+        "distance_km": 4.4928,
+        "elevation_m": 23.2
+      },
+      {
+        "t_sec": 1331.0,
+        "hr": 138,
+        "speed_mps": 3.518,
+        "distance_km": 4.5288,
+        "elevation_m": 23.4
+      },
+      {
+        "t_sec": 1342.0,
+        "hr": 140,
+        "speed_mps": 3.527,
+        "distance_km": 4.5672,
+        "elevation_m": 24.0
+      },
+      {
+        "t_sec": 1353.0,
+        "hr": 141,
+        "speed_mps": 3.518,
+        "distance_km": 4.6053,
+        "elevation_m": 24.6
+      },
+      {
+        "t_sec": 1363.0,
+        "hr": 142,
+        "speed_mps": 3.49,
+        "distance_km": 4.6391,
+        "elevation_m": 25.0
+      },
+      {
+        "t_sec": 1374.0,
+        "hr": 142,
+        "speed_mps": 3.443,
+        "distance_km": 4.6749,
+        "elevation_m": 25.2
+      },
+      {
+        "t_sec": 1385.0,
+        "hr": 143,
+        "speed_mps": 3.425,
+        "distance_km": 4.712,
+        "elevation_m": 26.0
+      },
+      {
+        "t_sec": 1396.0,
+        "hr": 146,
+        "speed_mps": 3.471,
+        "distance_km": 4.7536,
+        "elevation_m": 27.2
+      },
+      {
+        "t_sec": 1406.0,
+        "hr": 146,
+        "speed_mps": 3.49,
+        "distance_km": 4.7887,
+        "elevation_m": 28.2
+      },
+      {
+        "t_sec": 1417.0,
+        "hr": 147,
+        "speed_mps": 3.481,
+        "distance_km": 4.8266,
+        "elevation_m": 29.6
+      },
+      {
+        "t_sec": 1428.0,
+        "hr": 148,
+        "speed_mps": 3.453,
+        "distance_km": 4.8622,
+        "elevation_m": 30.6
+      },
+      {
+        "t_sec": 1438.0,
+        "hr": 147,
+        "speed_mps": 2.465,
+        "distance_km": 4.8811,
+        "elevation_m": 31.4
+      },
+      {
+        "t_sec": 1449.0,
+        "hr": 146,
+        "speed_mps": 3.621,
+        "distance_km": 4.9223,
+        "elevation_m": 32.0
+      },
+      {
+        "t_sec": 1460.0,
+        "hr": 144,
+        "speed_mps": 3.509,
+        "distance_km": 4.9605,
+        "elevation_m": 31.8
+      },
+      {
+        "t_sec": 1470.0,
+        "hr": 144,
+        "speed_mps": 3.715,
+        "distance_km": 4.997,
+        "elevation_m": 31.6
+      },
+      {
+        "t_sec": 1481.0,
+        "hr": 146,
+        "speed_mps": 3.611,
+        "distance_km": 5.0366,
+        "elevation_m": 30.6
+      },
+      {
+        "t_sec": 1492.0,
+        "hr": 143,
+        "speed_mps": 3.602,
+        "distance_km": 5.0765,
+        "elevation_m": 29.4
+      },
+      {
+        "t_sec": 1502.0,
+        "hr": 141,
+        "speed_mps": 3.611,
+        "distance_km": 5.1129,
+        "elevation_m": 28.4
+      },
+      {
+        "t_sec": 1513.0,
+        "hr": 137,
+        "speed_mps": 3.631,
+        "distance_km": 5.1537,
+        "elevation_m": 27.6
+      },
+      {
+        "t_sec": 1524.0,
+        "hr": 137,
+        "speed_mps": 3.631,
+        "distance_km": 5.1934,
+        "elevation_m": 26.8
+      },
+      {
+        "t_sec": 1535.0,
+        "hr": 136,
+        "speed_mps": 3.658,
+        "distance_km": 5.2349,
+        "elevation_m": 26.0
+      },
+      {
+        "t_sec": 1545.0,
+        "hr": 136,
+        "speed_mps": 3.649,
+        "distance_km": 5.2706,
+        "elevation_m": 25.8
+      },
+      {
+        "t_sec": 1556.0,
+        "hr": 135,
+        "speed_mps": 3.612,
+        "distance_km": 5.3077,
+        "elevation_m": 25.6
+      },
+      {
+        "t_sec": 1567.0,
+        "hr": 136,
+        "speed_mps": 3.546,
+        "distance_km": 5.3444,
+        "elevation_m": 25.2
+      },
+      {
+        "t_sec": 1577.0,
+        "hr": 135,
+        "speed_mps": 3.555,
+        "distance_km": 5.3815,
+        "elevation_m": 24.8
+      },
+      {
+        "t_sec": 1588.0,
+        "hr": 134,
+        "speed_mps": 3.536,
+        "distance_km": 5.4194,
+        "elevation_m": 25.0
+      },
+      {
+        "t_sec": 1599.0,
+        "hr": 137,
+        "speed_mps": 3.49,
+        "distance_km": 5.456,
+        "elevation_m": 25.6
+      },
+      {
+        "t_sec": 1609.0,
+        "hr": 140,
+        "speed_mps": 3.499,
+        "distance_km": 5.4929,
+        "elevation_m": 26.0
+      },
+      {
+        "t_sec": 1620.0,
+        "hr": 141,
+        "speed_mps": 3.471,
+        "distance_km": 5.5296,
+        "elevation_m": 25.0
+      },
+      {
+        "t_sec": 1631.0,
+        "hr": 141,
+        "speed_mps": 3.462,
+        "distance_km": 5.5682,
+        "elevation_m": 26.0
+      },
+      {
+        "t_sec": 1641.0,
+        "hr": 142,
+        "speed_mps": 3.406,
+        "distance_km": 5.5992,
+        "elevation_m": 26.2
+      },
+      {
+        "t_sec": 1652.0,
+        "hr": 142,
+        "speed_mps": 3.368,
+        "distance_km": 5.6369,
+        "elevation_m": 26.6
+      },
+      {
+        "t_sec": 1663.0,
+        "hr": 142,
+        "speed_mps": 3.322,
+        "distance_km": 5.6717,
+        "elevation_m": 27.6
+      },
+      {
+        "t_sec": 1673.0,
+        "hr": 143,
+        "speed_mps": 3.276,
+        "distance_km": 5.7036,
+        "elevation_m": 29.0
+      },
+      {
+        "t_sec": 1684.0,
+        "hr": 145,
+        "speed_mps": 3.257,
+        "distance_km": 5.7392,
+        "elevation_m": 30.8
+      },
+      {
+        "t_sec": 1695.0,
+        "hr": 146,
+        "speed_mps": 3.213,
+        "distance_km": 5.7737,
+        "elevation_m": 32.2
+      },
+      {
+        "t_sec": 1706.0,
+        "hr": 147,
+        "speed_mps": 3.176,
+        "distance_km": 5.8101,
+        "elevation_m": 33.4
+      },
+      {
+        "t_sec": 1716.0,
+        "hr": 145,
+        "speed_mps": 3.194,
+        "distance_km": 5.8436,
+        "elevation_m": 34.8
+      },
+      {
+        "t_sec": 1727.0,
+        "hr": 145,
+        "speed_mps": 3.267,
+        "distance_km": 5.8832,
+        "elevation_m": 34.4
+      },
+      {
+        "t_sec": 1738.0,
+        "hr": 143,
+        "speed_mps": 3.314,
+        "distance_km": 5.9202,
+        "elevation_m": 33.8
+      },
+      {
+        "t_sec": 1748.0,
+        "hr": 142,
+        "speed_mps": 3.36,
+        "distance_km": 5.9572,
+        "elevation_m": 33.8
+      },
+      {
+        "t_sec": 1759.0,
+        "hr": 142,
+        "speed_mps": 3.396,
+        "distance_km": 5.9961,
+        "elevation_m": 33.6
+      },
+      {
+        "t_sec": 1770.0,
+        "hr": 142,
+        "speed_mps": 3.434,
+        "distance_km": 6.036,
+        "elevation_m": 33.6
+      },
+      {
+        "t_sec": 1780.0,
+        "hr": 142,
+        "speed_mps": 3.518,
+        "distance_km": 6.0734,
+        "elevation_m": 33.6
+      },
+      {
+        "t_sec": 1791.0,
+        "hr": 141,
+        "speed_mps": 3.49,
+        "distance_km": 6.1054,
+        "elevation_m": 33.4
+      },
+      {
+        "t_sec": 1802.0,
+        "hr": 137,
+        "speed_mps": 3.294,
+        "distance_km": 6.1347,
+        "elevation_m": 33.6
+      },
+      {
+        "t_sec": 1812.0,
+        "hr": 137,
+        "speed_mps": 3.536,
+        "distance_km": 6.1706,
+        "elevation_m": 34.2
+      },
+      {
+        "t_sec": 1823.0,
+        "hr": 138,
+        "speed_mps": 3.443,
+        "distance_km": 6.2083,
+        "elevation_m": 34.8
+      },
+      {
+        "t_sec": 1834.0,
+        "hr": 139,
+        "speed_mps": 3.424,
+        "distance_km": 6.2455,
+        "elevation_m": 35.6
+      },
+      {
+        "t_sec": 1845.0,
+        "hr": 142,
+        "speed_mps": 3.396,
+        "distance_km": 6.2801,
+        "elevation_m": 35.8
+      },
+      {
+        "t_sec": 1855.0,
+        "hr": 143,
+        "speed_mps": 3.35,
+        "distance_km": 6.3121,
+        "elevation_m": 36.6
+      },
+      {
+        "t_sec": 1866.0,
+        "hr": 144,
+        "speed_mps": 3.341,
+        "distance_km": 6.3501,
+        "elevation_m": 37.2
+      },
+      {
+        "t_sec": 1877.0,
+        "hr": 143,
+        "speed_mps": 3.35,
+        "distance_km": 6.3813,
+        "elevation_m": 36.6
+      },
+      {
+        "t_sec": 1887.0,
+        "hr": 142,
+        "speed_mps": 3.611,
+        "distance_km": 6.417,
+        "elevation_m": 37.4
+      },
+      {
+        "t_sec": 1898.0,
+        "hr": 142,
+        "speed_mps": 3.704,
+        "distance_km": 6.4589,
+        "elevation_m": 37.8
+      },
+      {
+        "t_sec": 1909.0,
+        "hr": 142,
+        "speed_mps": 3.639,
+        "distance_km": 6.4961,
+        "elevation_m": 38.2
+      },
+      {
+        "t_sec": 1919.0,
+        "hr": 144,
+        "speed_mps": 3.583,
+        "distance_km": 6.5315,
+        "elevation_m": 39.0
+      },
+      {
+        "t_sec": 1930.0,
+        "hr": 144,
+        "speed_mps": 3.518,
+        "distance_km": 6.5668,
+        "elevation_m": 39.6
+      },
+      {
+        "t_sec": 1941.0,
+        "hr": 145,
+        "speed_mps": 3.49,
+        "distance_km": 6.6062,
+        "elevation_m": 39.6
+      },
+      {
+        "t_sec": 1951.0,
+        "hr": 144,
+        "speed_mps": 3.471,
+        "distance_km": 6.638,
+        "elevation_m": 39.6
+      },
+      {
+        "t_sec": 1962.0,
+        "hr": 144,
+        "speed_mps": 3.443,
+        "distance_km": 6.6762,
+        "elevation_m": 39.8
+      },
+      {
+        "t_sec": 1973.0,
+        "hr": 144,
+        "speed_mps": 3.49,
+        "distance_km": 6.7159,
+        "elevation_m": 40.2
+      },
+      {
+        "t_sec": 1983.0,
+        "hr": 143,
+        "speed_mps": 3.359,
+        "distance_km": 6.7486,
+        "elevation_m": 40.2
+      },
+      {
+        "t_sec": 1994.0,
+        "hr": 143,
+        "speed_mps": 3.219,
+        "distance_km": 6.7806,
+        "elevation_m": 40.2
+      },
+      {
+        "t_sec": 2005.0,
+        "hr": 142,
+        "speed_mps": 3.219,
+        "distance_km": 6.82,
+        "elevation_m": 40.6
+      },
+      {
+        "t_sec": 2016.0,
+        "hr": 142,
+        "speed_mps": 3.182,
+        "distance_km": 6.8558,
+        "elevation_m": 41.2
+      },
+      {
+        "t_sec": 2026.0,
+        "hr": 143,
+        "speed_mps": 3.34,
+        "distance_km": 6.8913,
+        "elevation_m": 41.8
+      },
+      {
+        "t_sec": 2037.0,
+        "hr": 142,
+        "speed_mps": 3.284,
+        "distance_km": 6.9284,
+        "elevation_m": 42.2
+      },
+      {
+        "t_sec": 2048.0,
+        "hr": 145,
+        "speed_mps": 3.611,
+        "distance_km": 6.9733,
+        "elevation_m": 43.0
+      },
+      {
+        "t_sec": 2058.0,
+        "hr": 146,
+        "speed_mps": 3.677,
+        "distance_km": 7.0111,
+        "elevation_m": 44.0
+      },
+      {
+        "t_sec": 2069.0,
+        "hr": 147,
+        "speed_mps": 3.565,
+        "distance_km": 7.0505,
+        "elevation_m": 45.0
+      },
+      {
+        "t_sec": 2080.0,
+        "hr": 147,
+        "speed_mps": 3.556,
+        "distance_km": 7.0892,
+        "elevation_m": 45.2
+      },
+      {
+        "t_sec": 2090.0,
+        "hr": 147,
+        "speed_mps": 3.565,
+        "distance_km": 7.1248,
+        "elevation_m": 45.4
+      },
+      {
+        "t_sec": 2101.0,
+        "hr": 147,
+        "speed_mps": 3.509,
+        "distance_km": 7.1605,
+        "elevation_m": 45.6
+      },
+      {
+        "t_sec": 2112.0,
+        "hr": 147,
+        "speed_mps": 3.424,
+        "distance_km": 7.1956,
+        "elevation_m": 45.8
+      },
+      {
+        "t_sec": 2122.0,
+        "hr": 146,
+        "speed_mps": 3.387,
+        "distance_km": 7.2263,
+        "elevation_m": 46.2
+      },
+      {
+        "t_sec": 2133.0,
+        "hr": 145,
+        "speed_mps": 3.322,
+        "distance_km": 7.2641,
+        "elevation_m": 46.4
+      },
+      {
+        "t_sec": 2144.0,
+        "hr": 143,
+        "speed_mps": 3.452,
+        "distance_km": 7.3026,
+        "elevation_m": 46.6
+      },
+      {
+        "t_sec": 2154.0,
+        "hr": 143,
+        "speed_mps": 3.452,
+        "distance_km": 7.339,
+        "elevation_m": 46.0
+      },
+      {
+        "t_sec": 2165.0,
+        "hr": 143,
+        "speed_mps": 3.443,
+        "distance_km": 7.3769,
+        "elevation_m": 45.8
+      },
+      {
+        "t_sec": 2176.0,
+        "hr": 141,
+        "speed_mps": 3.452,
+        "distance_km": 7.4159,
+        "elevation_m": 45.4
+      },
+      {
+        "t_sec": 2187.0,
+        "hr": 140,
+        "speed_mps": 3.602,
+        "distance_km": 7.4596,
+        "elevation_m": 45.2
+      },
+      {
+        "t_sec": 2197.0,
+        "hr": 140,
+        "speed_mps": 3.536,
+        "distance_km": 7.4956,
+        "elevation_m": 45.0
+      },
+      {
+        "t_sec": 2208.0,
+        "hr": 142,
+        "speed_mps": 3.639,
+        "distance_km": 7.5357,
+        "elevation_m": 44.4
+      },
+      {
+        "t_sec": 2219.0,
+        "hr": 142,
+        "speed_mps": 3.667,
+        "distance_km": 7.5769,
+        "elevation_m": 44.2
+      },
+      {
+        "t_sec": 2229.0,
+        "hr": 142,
+        "speed_mps": 3.639,
+        "distance_km": 7.6124,
+        "elevation_m": 44.0
+      },
+      {
+        "t_sec": 2240.0,
+        "hr": 141,
+        "speed_mps": 3.63,
+        "distance_km": 7.6513,
+        "elevation_m": 43.8
+      },
+      {
+        "t_sec": 2251.0,
+        "hr": 140,
+        "speed_mps": 3.676,
+        "distance_km": 7.6944,
+        "elevation_m": 43.6
+      },
+      {
+        "t_sec": 2261.0,
+        "hr": 140,
+        "speed_mps": 3.592,
+        "distance_km": 7.7271,
+        "elevation_m": 43.2
+      },
+      {
+        "t_sec": 2272.0,
+        "hr": 141,
+        "speed_mps": 3.667,
+        "distance_km": 7.7698,
+        "elevation_m": 43.0
+      },
+      {
+        "t_sec": 2283.0,
+        "hr": 140,
+        "speed_mps": 3.648,
+        "distance_km": 7.8086,
+        "elevation_m": 42.2
+      },
+      {
+        "t_sec": 2293.0,
+        "hr": 139,
+        "speed_mps": 3.62,
+        "distance_km": 7.8454,
+        "elevation_m": 42.2
+      },
+      {
+        "t_sec": 2304.0,
+        "hr": 139,
+        "speed_mps": 3.564,
+        "distance_km": 7.8818,
+        "elevation_m": 42.0
+      },
+      {
+        "t_sec": 2315.0,
+        "hr": 139,
+        "speed_mps": 3.611,
+        "distance_km": 7.9221,
+        "elevation_m": 41.4
+      },
+      {
+        "t_sec": 2326.0,
+        "hr": 137,
+        "speed_mps": 3.602,
+        "distance_km": 7.962,
+        "elevation_m": 41.2
+      },
+      {
+        "t_sec": 2336.0,
+        "hr": 137,
+        "speed_mps": 3.63,
+        "distance_km": 7.9999,
+        "elevation_m": 41.0
+      },
+      {
+        "t_sec": 2347.0,
+        "hr": 136,
+        "speed_mps": 3.592,
+        "distance_km": 8.0378,
+        "elevation_m": 40.8
+      },
+      {
+        "t_sec": 2358.0,
+        "hr": 137,
+        "speed_mps": 3.555,
+        "distance_km": 8.0752,
+        "elevation_m": 42.0
+      },
+      {
+        "t_sec": 2368.0,
+        "hr": 139,
+        "speed_mps": 3.518,
+        "distance_km": 8.1089,
+        "elevation_m": 43.6
+      },
+      {
+        "t_sec": 2379.0,
+        "hr": 146,
+        "speed_mps": 3.452,
+        "distance_km": 8.1456,
+        "elevation_m": 45.2
+      },
+      {
+        "t_sec": 2390.0,
+        "hr": 151,
+        "speed_mps": 3.401,
+        "distance_km": 8.1823,
+        "elevation_m": 46.6
+      },
+      {
+        "t_sec": 2400.0,
+        "hr": 150,
+        "speed_mps": 3.401,
+        "distance_km": 8.2178,
+        "elevation_m": 45.4
+      },
+      {
+        "t_sec": 2411.0,
+        "hr": 147,
+        "speed_mps": 3.419,
+        "distance_km": 8.2579,
+        "elevation_m": 43.2
+      },
+      {
+        "t_sec": 2422.0,
+        "hr": 144,
+        "speed_mps": 3.613,
+        "distance_km": 8.3014,
+        "elevation_m": 40.6
+      },
+      {
+        "t_sec": 2432.0,
+        "hr": 142,
+        "speed_mps": 3.725,
+        "distance_km": 8.34,
+        "elevation_m": 39.4
+      },
+      {
+        "t_sec": 2443.0,
+        "hr": 140,
+        "speed_mps": 3.315,
+        "distance_km": 8.3744,
+        "elevation_m": 39.4
+      },
+      {
+        "t_sec": 2454.0,
+        "hr": 138,
+        "speed_mps": 3.212,
+        "distance_km": 8.409,
+        "elevation_m": 39.6
+      },
+      {
+        "t_sec": 2464.0,
+        "hr": 138,
+        "speed_mps": 3.464,
+        "distance_km": 8.4448,
+        "elevation_m": 39.8
+      },
+      {
+        "t_sec": 2475.0,
+        "hr": 137,
+        "speed_mps": 3.51,
+        "distance_km": 8.4845,
+        "elevation_m": 40.4
+      },
+      {
+        "t_sec": 2486.0,
+        "hr": 138,
+        "speed_mps": 3.452,
+        "distance_km": 8.5203,
+        "elevation_m": 40.6
+      },
+      {
+        "t_sec": 2497.0,
+        "hr": 140,
+        "speed_mps": 3.406,
+        "distance_km": 8.5582,
+        "elevation_m": 40.8
+      },
+      {
+        "t_sec": 2507.0,
+        "hr": 140,
+        "speed_mps": 3.434,
+        "distance_km": 8.5937,
+        "elevation_m": 41.2
+      },
+      {
+        "t_sec": 2518.0,
+        "hr": 141,
+        "speed_mps": 3.452,
+        "distance_km": 8.6326,
+        "elevation_m": 41.8
+      },
+      {
+        "t_sec": 2529.0,
+        "hr": 141,
+        "speed_mps": 3.443,
+        "distance_km": 8.67,
+        "elevation_m": 42.0
+      },
+      {
+        "t_sec": 2539.0,
+        "hr": 141,
+        "speed_mps": 3.424,
+        "distance_km": 8.703,
+        "elevation_m": 42.2
+      },
+      {
+        "t_sec": 2550.0,
+        "hr": 140,
+        "speed_mps": 3.387,
+        "distance_km": 8.74,
+        "elevation_m": 42.2
+      },
+      {
+        "t_sec": 2561.0,
+        "hr": 140,
+        "speed_mps": 3.434,
+        "distance_km": 8.7805,
+        "elevation_m": 41.6
+      },
+      {
+        "t_sec": 2571.0,
+        "hr": 139,
+        "speed_mps": 3.471,
+        "distance_km": 8.8168,
+        "elevation_m": 41.6
+      },
+      {
+        "t_sec": 2582.0,
+        "hr": 138,
+        "speed_mps": 3.49,
+        "distance_km": 8.8559,
+        "elevation_m": 40.8
+      },
+      {
+        "t_sec": 2593.0,
+        "hr": 136,
+        "speed_mps": 3.518,
+        "distance_km": 8.8944,
+        "elevation_m": 40.6
+      },
+      {
+        "t_sec": 2603.0,
+        "hr": 136,
+        "speed_mps": 3.378,
+        "distance_km": 8.9238,
+        "elevation_m": 41.0
+      },
+      {
+        "t_sec": 2614.0,
+        "hr": 135,
+        "speed_mps": 3.424,
+        "distance_km": 8.9623,
+        "elevation_m": 41.2
+      },
+      {
+        "t_sec": 2625.0,
+        "hr": 136,
+        "speed_mps": 3.546,
+        "distance_km": 9.002,
+        "elevation_m": 41.2
+      },
+      {
+        "t_sec": 2635.0,
+        "hr": 136,
+        "speed_mps": 3.368,
+        "distance_km": 9.0334,
+        "elevation_m": 41.4
+      },
+      {
+        "t_sec": 2646.0,
+        "hr": 137,
+        "speed_mps": 3.443,
+        "distance_km": 9.0722,
+        "elevation_m": 41.4
+      },
+      {
+        "t_sec": 2657.0,
+        "hr": 138,
+        "speed_mps": 3.667,
+        "distance_km": 9.1147,
+        "elevation_m": 41.6
+      },
+      {
+        "t_sec": 2668.0,
+        "hr": 139,
+        "speed_mps": 3.62,
+        "distance_km": 9.1533,
+        "elevation_m": 41.2
+      },
+      {
+        "t_sec": 2678.0,
+        "hr": 139,
+        "speed_mps": 3.592,
+        "distance_km": 9.1897,
+        "elevation_m": 40.8
+      },
+      {
+        "t_sec": 2689.0,
+        "hr": 139,
+        "speed_mps": 3.592,
+        "distance_km": 9.2283,
+        "elevation_m": 40.6
+      },
+      {
+        "t_sec": 2700.0,
+        "hr": 139,
+        "speed_mps": 3.564,
+        "distance_km": 9.2668,
+        "elevation_m": 40.6
+      },
+      {
+        "t_sec": 2710.0,
+        "hr": 139,
+        "speed_mps": 3.564,
+        "distance_km": 9.3023,
+        "elevation_m": 40.8
+      },
+      {
+        "t_sec": 2721.0,
+        "hr": 140,
+        "speed_mps": 3.574,
+        "distance_km": 9.3427,
+        "elevation_m": 41.2
+      },
+      {
+        "t_sec": 2732.0,
+        "hr": 144,
+        "speed_mps": 3.63,
+        "distance_km": 9.3846,
+        "elevation_m": 40.8
+      },
+      {
+        "t_sec": 2742.0,
+        "hr": 144,
+        "speed_mps": 3.611,
+        "distance_km": 9.4178,
+        "elevation_m": 40.8
+      },
+      {
+        "t_sec": 2753.0,
+        "hr": 144,
+        "speed_mps": 3.574,
+        "distance_km": 9.4551,
+        "elevation_m": 41.0
+      },
+      {
+        "t_sec": 2764.0,
+        "hr": 141,
+        "speed_mps": 3.555,
+        "distance_km": 9.495,
+        "elevation_m": 40.8
+      },
+      {
+        "t_sec": 2774.0,
+        "hr": 141,
+        "speed_mps": 3.62,
+        "distance_km": 9.5343,
+        "elevation_m": 40.8
+      },
+      {
+        "t_sec": 2785.0,
+        "hr": 141,
+        "speed_mps": 3.658,
+        "distance_km": 9.5761,
+        "elevation_m": 40.8
+      },
+      {
+        "t_sec": 2796.0,
+        "hr": 139,
+        "speed_mps": 3.611,
+        "distance_km": 9.6111,
+        "elevation_m": 41.6
+      },
+      {
+        "t_sec": 2807.0,
+        "hr": 141,
+        "speed_mps": 3.536,
+        "distance_km": 9.6504,
+        "elevation_m": 43.0
+      },
+      {
+        "t_sec": 2817.0,
+        "hr": 142,
+        "speed_mps": 3.564,
+        "distance_km": 9.6882,
+        "elevation_m": 42.6
+      },
+      {
+        "t_sec": 2828.0,
+        "hr": 143,
+        "speed_mps": 3.788,
+        "distance_km": 9.7306,
+        "elevation_m": 42.4
+      },
+      {
+        "t_sec": 2839.0,
+        "hr": 143,
+        "speed_mps": 3.564,
+        "distance_km": 9.7685,
+        "elevation_m": 43.6
+      },
+      {
+        "t_sec": 2849.0,
+        "hr": 142,
+        "speed_mps": 3.48,
+        "distance_km": 9.8006,
+        "elevation_m": 44.4
+      },
+      {
+        "t_sec": 2860.0,
+        "hr": 143,
+        "speed_mps": 3.444,
+        "distance_km": 9.8398,
+        "elevation_m": 45.4
+      },
+      {
+        "t_sec": 2871.0,
+        "hr": 145,
+        "speed_mps": 3.491,
+        "distance_km": 9.8772,
+        "elevation_m": 47.0
+      },
+      {
+        "t_sec": 2881.0,
+        "hr": 146,
+        "speed_mps": 3.454,
+        "distance_km": 9.912,
+        "elevation_m": 47.4
+      },
+      {
+        "t_sec": 2892.0,
+        "hr": 146,
+        "speed_mps": 3.49,
+        "distance_km": 9.9512,
+        "elevation_m": 47.2
+      },
+      {
+        "t_sec": 2903.0,
+        "hr": 144,
+        "speed_mps": 3.481,
+        "distance_km": 9.9906,
+        "elevation_m": 46.8
+      },
+      {
+        "t_sec": 2913.0,
+        "hr": 142,
+        "speed_mps": 3.807,
+        "distance_km": 10.0325,
+        "elevation_m": 45.2
+      },
+      {
+        "t_sec": 2924.0,
+        "hr": 142,
+        "speed_mps": 3.649,
+        "distance_km": 10.0719,
+        "elevation_m": 44.2
+      },
+      {
+        "t_sec": 2935.0,
+        "hr": 140,
+        "speed_mps": 3.593,
+        "distance_km": 10.1104,
+        "elevation_m": 44.6
+      },
+      {
+        "t_sec": 2945.0,
+        "hr": 140,
+        "speed_mps": 3.5,
+        "distance_km": 10.1451,
+        "elevation_m": 44.6
+      },
+      {
+        "t_sec": 2956.0,
+        "hr": 140,
+        "speed_mps": 3.648,
+        "distance_km": 10.1881,
+        "elevation_m": 43.6
+      },
+      {
+        "t_sec": 2967.0,
+        "hr": 139,
+        "speed_mps": 3.611,
+        "distance_km": 10.2247,
+        "elevation_m": 43.6
+      },
+      {
+        "t_sec": 2978.0,
+        "hr": 139,
+        "speed_mps": 3.583,
+        "distance_km": 10.2638,
+        "elevation_m": 43.2
+      },
+      {
+        "t_sec": 2988.0,
+        "hr": 139,
+        "speed_mps": 3.63,
+        "distance_km": 10.3016,
+        "elevation_m": 43.2
+      },
+      {
+        "t_sec": 2999.0,
+        "hr": 139,
+        "speed_mps": 3.611,
+        "distance_km": 10.3408,
+        "elevation_m": 43.0
+      },
+      {
+        "t_sec": 3010.0,
+        "hr": 133,
+        "speed_mps": 3.564,
+        "distance_km": 10.3773,
+        "elevation_m": 42.4
+      },
+      {
+        "t_sec": 3020.0,
+        "hr": 130,
+        "speed_mps": 3.564,
+        "distance_km": 10.4143,
+        "elevation_m": 42.8
+      },
+      {
+        "t_sec": 3031.0,
+        "hr": 130,
+        "speed_mps": 3.564,
+        "distance_km": 10.4541,
+        "elevation_m": 42.4
+      },
+      {
+        "t_sec": 3042.0,
+        "hr": 131,
+        "speed_mps": 3.564,
+        "distance_km": 10.4934,
+        "elevation_m": 42.6
+      },
+      {
+        "t_sec": 3052.0,
+        "hr": 132,
+        "speed_mps": 3.564,
+        "distance_km": 10.5288,
+        "elevation_m": 42.6
+      },
+      {
+        "t_sec": 3063.0,
+        "hr": 132,
+        "speed_mps": 3.546,
+        "distance_km": 10.5674,
+        "elevation_m": 42.4
+      },
+      {
+        "t_sec": 3074.0,
+        "hr": 132,
+        "speed_mps": 3.527,
+        "distance_km": 10.6056,
+        "elevation_m": 43.4
+      },
+      {
+        "t_sec": 3084.0,
+        "hr": 134,
+        "speed_mps": 3.518,
+        "distance_km": 10.6397,
+        "elevation_m": 43.6
+      },
+      {
+        "t_sec": 3095.0,
+        "hr": 136,
+        "speed_mps": 3.49,
+        "distance_km": 10.6792,
+        "elevation_m": 43.8
+      },
+      {
+        "t_sec": 3106.0,
+        "hr": 136,
+        "speed_mps": 3.527,
+        "distance_km": 10.7188,
+        "elevation_m": 44.0
+      },
+      {
+        "t_sec": 3116.0,
+        "hr": 137,
+        "speed_mps": 3.536,
+        "distance_km": 10.7539,
+        "elevation_m": 44.6
+      },
+      {
+        "t_sec": 3127.0,
+        "hr": 137,
+        "speed_mps": 3.536,
+        "distance_km": 10.7946,
+        "elevation_m": 44.8
+      },
+      {
+        "t_sec": 3138.0,
+        "hr": 138,
+        "speed_mps": 3.555,
+        "distance_km": 10.8332,
+        "elevation_m": 44.8
+      },
+      {
+        "t_sec": 3149.0,
+        "hr": 138,
+        "speed_mps": 3.518,
+        "distance_km": 10.8703,
+        "elevation_m": 44.8
+      },
+      {
+        "t_sec": 3159.0,
+        "hr": 140,
+        "speed_mps": 3.518,
+        "distance_km": 10.9068,
+        "elevation_m": 45.6
+      },
+      {
+        "t_sec": 3170.0,
+        "hr": 139,
+        "speed_mps": 3.536,
+        "distance_km": 10.9468,
+        "elevation_m": 45.2
+      },
+      {
+        "t_sec": 3181.0,
+        "hr": 140,
+        "speed_mps": 3.49,
+        "distance_km": 10.9825,
+        "elevation_m": 45.6
+      },
+      {
+        "t_sec": 3191.0,
+        "hr": 140,
+        "speed_mps": 3.508,
+        "distance_km": 11.0189,
+        "elevation_m": 45.8
+      },
+      {
+        "t_sec": 3202.0,
+        "hr": 141,
+        "speed_mps": 3.452,
+        "distance_km": 11.0543,
+        "elevation_m": 46.2
+      }
+    ]
   }
 ]
