@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "window_days": 7,
   "sessions": [
     {
@@ -392,7 +392,7 @@
     {
       "date": "2026-12-23",
       "session_type": "intervals",
-      "days_since": 1,
+      "days_since": 2,
       "hrv_back": null,
       "rhr_back": 1,
       "hrv_reference": 36.6,

@@ -1679,6 +1679,16 @@
       "avg_hr": 137.0,
       "efficiency": 1.5144,
       "gradient_m_per_km": 4.8
+    },
+    {
+      "date": "2026-12-25",
+      "activity_id": 25499388719,
+      "name": "Gloucester Running",
+      "distance_km": 8.03,
+      "pace_min_per_km": 5.7,
+      "avg_hr": 119.0,
+      "efficiency": 1.4743,
+      "gradient_m_per_km": 2.5
     }
   ],
   "excluded": [
@@ -1851,19 +1861,19 @@
     },
     {
       "month": "2026-12",
-      "runs": 17,
-      "efficiency": 1.4687,
+      "runs": 18,
+      "efficiency": 1.471,
       "pace_min_per_km": 4.9,
       "avg_hr": 137.0,
-      "avg_temp_c": 11.2
+      "avg_temp_c": 11.3
     }
   ],
   "summary": {
     "from_month": "2026-01",
     "to_month": "2026-12",
     "from_efficiency": 1.3977,
-    "to_efficiency": 1.4687,
-    "change_pct": 5.1,
+    "to_efficiency": 1.471,
+    "change_pct": 5.2,
     "from_hr_at_pace": "142 bpm at 5.01 min/km",
     "to_hr_at_pace": "137 bpm at 4.90 min/km",
     "warmer_now": false
