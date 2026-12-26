@@ -8964,5 +8964,21 @@
     "aerobic_te": 3.5,
     "anaerobic_te": 0.6000000238418579,
     "training_load": 144.1233367919922
+  },
+  {
+    "date": "2026-12-26",
+    "activity_id": 25511166423,
+    "name": "Tewkesbury SPA retreat",
+    "type": "other",
+    "distance_km": 0.28,
+    "duration_min": 46.4,
+    "avg_pace_min_per_km": 163.4,
+    "avg_hr": 94.0,
+    "max_hr": 135.0,
+    "elevation_gain_m": 83.0,
+    "cadence": 2.59375,
+    "aerobic_te": 1.7000000476837158,
+    "anaerobic_te": 0.0,
+    "training_load": 23.77001953125
   }
 ]

@@ -364,7 +364,7 @@
     "rpe": 2.0,
     "session_type_logged": "easy",
     "session_notes": "Windy. Note the HRV and sleep could be affected each day by the odd beer or wine over Christmas",
-    "acwr": 0.98,
+    "acwr": 1.0,
     "acwr_status": null,
     "vo2max": null,
     "vo2max_date": null,
