@@ -1142,5 +1142,13 @@
     "rpe": 1.0,
     "on_target": true,
     "session_notes": "Very easy social run"
+  },
+  {
+    "date": "2026-12-26",
+    "achilles_score": 0,
+    "session_type": "easy",
+    "rpe": 2.0,
+    "on_target": true,
+    "session_notes": "Windy. Note the HRV and sleep could be affected each day by the odd beer or wine over Christmas"
   }
 ]
