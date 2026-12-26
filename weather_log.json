@@ -1193,23 +1193,23 @@
   },
   {
     "date": "2026-12-26",
-    "temp_max_c": 13.4,
-    "temp_min_c": 5.7,
+    "temp_max_c": 13.2,
+    "temp_min_c": 5.8,
     "humidity_pct": 80,
-    "wind_speed_kmh": 28.1,
+    "wind_speed_kmh": 29.9,
     "heat_risk": "low"
   },
   {
     "date": "2026-12-27",
-    "temp_max_c": 11.1,
-    "temp_min_c": 5.4,
+    "temp_max_c": 11.4,
+    "temp_min_c": 5.7,
     "humidity_pct": 82,
     "wind_speed_kmh": 19.4,
     "heat_risk": "low"
   },
   {
     "date": "2026-12-28",
-    "temp_max_c": 10.7,
+    "temp_max_c": 10.9,
     "temp_min_c": 6.9,
     "humidity_pct": 75,
     "wind_speed_kmh": 19.1,
