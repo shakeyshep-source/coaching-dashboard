@@ -1150,5 +1150,13 @@
     "rpe": 2.0,
     "on_target": true,
     "session_notes": "Windy. Note the HRV and sleep could be affected each day by the odd beer or wine over Christmas"
+  },
+  {
+    "date": "2026-12-27",
+    "achilles_score": 0,
+    "session_type": "long",
+    "rpe": 1.0,
+    "on_target": true,
+    "session_notes": "Social memorial run for the founder of the club. Very easy run"
   }
 ]
