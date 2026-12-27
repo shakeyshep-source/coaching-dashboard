@@ -479,7 +479,10 @@ preventer itself is a prescribing decision for his GP or asthma nurse.
   30 km, fuelling in marathon quantity, and pacing a distance he has
   no felt sense of.
 - **Not only a runner.** He races Hyrox — doubles in Malaga, 19 Apr 2026,
-  59:59, age-group win — alongside the gym work. Garmin files these as
+  **1:05:13 after a penalty**, age-group win (and the white flag that
+  goes with it) — alongside the gym work. The 59:59 in the Garmin
+  activity name is not the result; he confirmed 1:05:13 on 27 Dec 2026.
+  Garmin files these as
   *running* activities (that one: 8.55 km at 7:47/km, HR 152, because the
   stations sit between the runs), so they distort any pace-for-HR metric
   and are easy to miss when scanning for hard efforts. `build_efficiency`
