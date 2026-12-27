@@ -12,5 +12,7 @@
     "decision": "amend",
     "thoughts": "4 gels taken today at the times noted. No issues"
   },
-  "athlete_response_status": "logged"
+  "athlete_response_status": "answered",
+  "coach_reply": "Shep \u2014 that is a good first data point, and it moves the fuelling programme forward.\n\n**What it tells us.** Four gels over a 23 km run at 5:22/km (about 2 h 03) is roughly 88 g of carbohydrate if they were 22 g each, or about 43 g/h. That sits in the 30\u201360 g/h band for a 100\u2013150 min run, and it is nearly three times the ~15 g/h you were taking. Zero stomach issues at that dose is what we wanted. If the gels were a larger size, tell me, because the g/h figure scales with it.\n\n**What it does not tell us.** This was HR 128 at 5:22, RPE 1. Gastric emptying slows as intensity rises, so easy-pace tolerance is the weakest evidence for a 4:16/km marathon. It is a pass at stage one, not proof the gut is ready. Manchester wants 60\u201390 g/h, so you are about halfway to the lower end.\n\n**What happens next.** No plan change, so no proposal. The progression is that over the next 4\u20138 weeks the long runs go to 60 g/h and above, and the first time you take it at pace is the February MP long runs. Fission 20 on 14 March is the dress rehearsal, at 60\u201390 g/h. Two things are still open: what you took (gel size, and the timing of the first one), and whether you took any fluid with them. Add both in the form on the next long run. Also note caffeine and sodium whenever you try them, one change at a time.",
+  "coach_reply_at": "2026-12-27T13:56:24"
 }
