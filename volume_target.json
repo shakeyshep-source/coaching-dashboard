@@ -30,15 +30,15 @@
     },
     {
       "week_start": "2027-01-11",
-      "planned_km": 0,
+      "planned_km": 58,
       "planned_long_km": null,
       "curve_km": 82.2,
       "long_curve_km": 27.3,
       "ramp_cap_km": 93.0,
       "recommended_km": 82.2,
       "actual_km": null,
-      "status": "unplanned",
-      "reason": "nothing planned yet"
+      "status": "race",
+      "reason": "a target race this week: lower volume is the taper"
     }
   ]
 }

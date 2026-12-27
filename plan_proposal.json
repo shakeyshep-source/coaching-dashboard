@@ -1,15 +1,15 @@
 {
   "id": "2026-12-27",
   "created": "2026-12-27T14:00:00",
-  "status": "pending",
-  "rationale": "Hold — extending the horizon one week (11 Jan, the Linda Franks race week); no change to the 28 Dec or 4 Jan weeks. Load check: w/c 21 Dec was ~85 km against 73 written and a ramp cap of ~78 — all easy, but unplanned (long run 23 not 20, a Friday social run). I have not raised w/c 28 Dec (73 vs curve 80) or w/c 4 Jan (74 vs 81): 85 has not been held or earned, and both weeks bring new intensity (3×10 threshold, then 5×1 km at 3:38), and volume holds when intensity arrives. The climb resumes after Linda Franks. The 11 Jan week is ~58, deliberately under the ~82 curve because it is a short ease-off into a record attempt.",
+  "status": "applied",
+  "rationale": "Hold \u2014 extending the horizon one week (11 Jan, the Linda Franks race week); no change to the 28 Dec or 4 Jan weeks. Load check: w/c 21 Dec was ~85 km against 73 written and a ramp cap of ~78 \u2014 all easy, but unplanned (long run 23 not 20, a Friday social run). I have not raised w/c 28 Dec (73 vs curve 80) or w/c 4 Jan (74 vs 81): 85 has not been held or earned, and both weeks bring new intensity (3\u00d710 threshold, then 5\u00d71 km at 3:38), and volume holds when intensity arrives. The climb resumes after Linda Franks. The 11 Jan week is ~58, deliberately under the ~82 curve because it is a short ease-off into a record attempt.",
   "changes": [
     {
       "date": "2027-01-11",
       "session_type": "rest",
       "target_distance_km": null,
       "target_pace": null,
-      "notes": "Provisional — Rest; leg gym (calf straight/bent-knee, single-leg, RDL).",
+      "notes": "Provisional \u2014 Rest; leg gym (calf straight/bent-knee, single-leg, RDL).",
       "shoe": null
     },
     {
@@ -17,7 +17,7 @@
       "session_type": "easy",
       "target_distance_km": 18,
       "target_pace": null,
-      "notes": "Provisional — Easy 18 km, Tuesday medium run, HR ~135–140, flat, Vomeros. Keep to 18; it is the last long-ish run before the Linda Franks ease-off.",
+      "notes": "Provisional \u2014 Easy 18 km, Tuesday medium run, HR ~135\u2013140, flat, Vomeros. Keep to 18; it is the last long-ish run before the Linda Franks ease-off.",
       "shoe": "Vomero"
     },
     {
@@ -25,7 +25,7 @@
       "session_type": "threshold",
       "target_distance_km": 11,
       "target_pace": "3:55",
-      "notes": "Provisional — Short sharpener: 3×5 min at 3:55/km, 2 min jog, 3 km either side, ~11 km. Reduced dose in the race week, so it keeps the legs sharp without cost. Speed 5 (or Deviate if it has stayed clean). 15 min warm-up with pickups, tights and buff below 8 °C. Leg gym after, light, nothing heavy after this.",
+      "notes": "Provisional \u2014 Short sharpener: 3\u00d75 min at 3:55/km, 2 min jog, 3 km either side, ~11 km. Reduced dose in the race week, so it keeps the legs sharp without cost. Speed 5 (or Deviate if it has stayed clean). 15 min warm-up with pickups, tights and buff below 8 \u00b0C. Leg gym after, light, nothing heavy after this.",
       "shoe": "Speed 5"
     },
     {
@@ -33,7 +33,7 @@
       "session_type": "easy",
       "target_distance_km": 10,
       "target_pace": null,
-      "notes": "Provisional — Easy 10 km, HR ~135–140, Vomeros.",
+      "notes": "Provisional \u2014 Easy 10 km, HR ~135\u2013140, Vomeros.",
       "shoe": "Vomero"
     },
     {
@@ -41,7 +41,7 @@
       "session_type": "rest",
       "target_distance_km": null,
       "target_pace": null,
-      "notes": "Provisional — Rest.",
+      "notes": "Provisional \u2014 Rest.",
       "shoe": null
     },
     {
@@ -49,7 +49,7 @@
       "session_type": "easy",
       "target_distance_km": 6,
       "target_pace": null,
-      "notes": "Provisional — Easy 6 km + 4 relaxed strides ≥3:15/km, the day before the race.",
+      "notes": "Provisional \u2014 Easy 6 km + 4 relaxed strides \u22653:15/km, the day before the race.",
       "shoe": "Vomero"
     },
     {
@@ -57,8 +57,15 @@
       "session_type": "race",
       "target_distance_km": 13,
       "target_pace": null,
-      "notes": "Provisional — Linda Franks 5 (club 5 mi record 29:12), ~13 km day with warm-up and cool-down. Record or good run decided off the 6 Jan session. Inhalers as per race protocol, long warm-up with pickups, buff until the start, no sprint finish in the cold. Racing shoe only if it has been proven in training.",
+      "notes": "Provisional \u2014 Linda Franks 5 (club 5 mi record 29:12), ~13 km day with warm-up and cool-down. Record or good run decided off the 6 Jan session. Inhalers as per race protocol, long warm-up with pickups, buff until the start, no sprint finish in the cold. Racing shoe only if it has been proven in training.",
       "shoe": "Puma Fast-R Nitro 3 or proven shoe"
     }
-  ]
+  ],
+  "athlete_response": {
+    "timestamp": "27/12/2026 13:54:54",
+    "review_date": "2026-12-27",
+    "decision": "approve",
+    "thoughts": null
+  },
+  "applied_at": "2026-12-27T13:55:08"
 }
