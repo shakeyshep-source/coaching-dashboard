@@ -1699,6 +1699,16 @@
       "avg_hr": 137.0,
       "efficiency": 1.505,
       "gradient_m_per_km": 5.5
+    },
+    {
+      "date": "2026-12-27",
+      "activity_id": 25520916583,
+      "name": "Stroud Running",
+      "distance_km": 23.01,
+      "pace_min_per_km": 5.22,
+      "avg_hr": 128.0,
+      "efficiency": 1.4966,
+      "gradient_m_per_km": 7.3
     }
   ],
   "excluded": [
@@ -1871,8 +1881,8 @@
     },
     {
       "month": "2026-12",
-      "runs": 19,
-      "efficiency": 1.4733,
+      "runs": 20,
+      "efficiency": 1.4738,
       "pace_min_per_km": 4.9,
       "avg_hr": 137.0,
       "avg_temp_c": 11.4
@@ -1882,7 +1892,7 @@
     "from_month": "2026-01",
     "to_month": "2026-12",
     "from_efficiency": 1.3977,
-    "to_efficiency": 1.4733,
+    "to_efficiency": 1.4738,
     "change_pct": 5.4,
     "from_hr_at_pace": "142 bpm at 5.01 min/km",
     "to_hr_at_pace": "137 bpm at 4.90 min/km",

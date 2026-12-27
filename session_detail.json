@@ -8833,5 +8833,24 @@
     "avg_hr": 137.0,
     "aerobic_te": 3.5,
     "anaerobic_te": 0.6000000238418579
+  },
+  {
+    "date": "2026-12-27",
+    "activity_id": 25520916583,
+    "name": "Stroud Running",
+    "structured": true,
+    "lap_count": 24,
+    "reps": null,
+    "recoveries": null,
+    "volume": {
+      "warmup_km": null,
+      "cooldown_km": null,
+      "work_km": null,
+      "recovery_km": null,
+      "total_km": 23.01
+    },
+    "avg_hr": 128.0,
+    "aerobic_te": 3.9000000953674316,
+    "anaerobic_te": 0.0
   }
 ]
