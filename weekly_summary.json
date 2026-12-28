@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "next_race": {
     "name": "Provisional \u2014 Linda Franks 5 (club 5 mi record 29:12), ~13 km day with warm-up and cool-down",
     "date": "2027-01-17",
     "distance_km": 13,
-    "days_away": 21
+    "days_away": 20
   },
   "race_readiness": {
     "race": {
       "name": "Provisional \u2014 Linda Franks 5 (club 5 mi record 29:12), ~13 km day with warm-up and cool-down",
       "date": "2027-01-17",
       "distance_km": 13,
-      "days_away": 21
+      "days_away": 20
     },
-    "weeks_to_race": 3.0,
+    "weeks_to_race": 2.9,
     "taper_start": "2027-01-07",
     "remaining_key_sessions": {
       "tempo": 0,
@@ -23,142 +23,9 @@
     "goal_time": null,
     "goal_pace": null,
     "long_run_target_min": 95,
-    "longest_run_recent_min": 78
+    "longest_run_recent_min": 120
   },
   "weeks": [
-    {
-      "week_start": "2026-11-02",
-      "week_end": "2026-11-08",
-      "in_progress": false,
-      "km": 13.4,
-      "runs": 2,
-      "time_min": 70.0,
-      "elevation_m": 64.0,
-      "planned_sessions": 6,
-      "logged_sessions": 7,
-      "hard_sessions_planned": 0,
-      "quality_time_min": 0,
-      "easy_pct": 100,
-      "long_run_min": 36,
-      "long_run_km": 7.03,
-      "on_target_pct": 100,
-      "avg_rpe": 0.3,
-      "max_achilles": 0,
-      "avg_hrv": null,
-      "avg_rhr": null,
-      "avg_sleep_score": null,
-      "avg_sleep_hrs": null,
-      "easy_pace_min_km": 5.2,
-      "easy_avg_hr": 135.0,
-      "efficiency": 1.425,
-      "session_log": [
-        {
-          "date": "2026-11-02",
-          "temp_max_c": 12.1,
-          "heat_risk": "low",
-          "session_type": "rest",
-          "rpe": 0.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Sauna 20",
-          "km": null,
-          "pace": null,
-          "avg_hr": null,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-11-03",
-          "temp_max_c": 11.5,
-          "heat_risk": "low",
-          "session_type": "easy",
-          "rpe": 0.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Easy bike, massage gun and 20mins Finnish sauna",
-          "km": null,
-          "pace": null,
-          "avg_hr": null,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-11-04",
-          "temp_max_c": 10.9,
-          "heat_risk": "low",
-          "session_type": "rest",
-          "rpe": 0.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Daughters graduation",
-          "km": null,
-          "pace": null,
-          "avg_hr": null,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-11-05",
-          "temp_max_c": 9.4,
-          "heat_risk": "low",
-          "session_type": "rest",
-          "rpe": 0.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Daughters graduation.",
-          "km": null,
-          "pace": null,
-          "avg_hr": null,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-11-06",
-          "temp_max_c": 11.2,
-          "heat_risk": "low",
-          "session_type": "easy",
-          "rpe": 0.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "Ski erg 10\nChest\nLeg work.. No pain :)",
-          "km": null,
-          "pace": null,
-          "avg_hr": null,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-11-07",
-          "temp_max_c": 10.5,
-          "heat_risk": "low",
-          "session_type": "easy",
-          "rpe": 1.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "No pain at all.. Ignore HRV, had a Guinness last night",
-          "km": 6.4,
-          "pace": 5.25,
-          "avg_hr": 133,
-          "segments": null,
-          "fastest_segment": null
-        },
-        {
-          "date": "2026-11-08",
-          "temp_max_c": 10.1,
-          "heat_risk": "low",
-          "session_type": "easy",
-          "rpe": 1.0,
-          "on_target": true,
-          "achilles_score": 0,
-          "note": "No pains",
-          "km": 7.0,
-          "pace": 5.17,
-          "avg_hr": 137,
-          "segments": null,
-          "fastest_segment": null
-        }
-      ]
-    },
     {
       "week_start": "2026-11-09",
       "week_end": "2026-11-15",
@@ -996,7 +863,7 @@
     {
       "week_start": "2026-12-21",
       "week_end": "2026-12-27",
-      "in_progress": true,
+      "in_progress": false,
       "km": 85.1,
       "runs": 6,
       "time_min": 434.0,
@@ -1125,6 +992,33 @@
           "fastest_segment": null
         }
       ]
+    },
+    {
+      "week_start": "2026-12-28",
+      "week_end": "2027-01-03",
+      "in_progress": true,
+      "km": 0,
+      "runs": 0,
+      "time_min": 0,
+      "elevation_m": 0,
+      "planned_sessions": 6,
+      "logged_sessions": 0,
+      "hard_sessions_planned": 1,
+      "quality_time_min": 0,
+      "easy_pct": null,
+      "long_run_min": null,
+      "long_run_km": null,
+      "on_target_pct": null,
+      "avg_rpe": null,
+      "max_achilles": null,
+      "avg_hrv": 39,
+      "avg_rhr": 46,
+      "avg_sleep_score": 89,
+      "avg_sleep_hrs": 8.8,
+      "easy_pace_min_km": null,
+      "easy_avg_hr": null,
+      "efficiency": null,
+      "session_log": []
     }
   ]
 }
