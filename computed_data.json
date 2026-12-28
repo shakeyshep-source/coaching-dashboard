@@ -366,7 +366,7 @@
     "rpe": 0.0,
     "session_type_logged": "rest",
     "session_notes": "Just some strength chest and sauna",
-    "acwr": 0.99,
+    "acwr": 1.0,
     "acwr_status": null,
     "vo2max": null,
     "vo2max_date": null,
