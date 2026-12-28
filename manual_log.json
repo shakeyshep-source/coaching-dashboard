@@ -1158,5 +1158,13 @@
     "rpe": 1.0,
     "on_target": true,
     "session_notes": "Social memorial run for the founder of the club. Very easy run"
+  },
+  {
+    "date": "2026-12-28",
+    "achilles_score": 0,
+    "session_type": "rest",
+    "rpe": 0.0,
+    "on_target": true,
+    "session_notes": "Just some strength chest and sauna"
   }
 ]
