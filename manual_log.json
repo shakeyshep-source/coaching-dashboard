@@ -1166,5 +1166,13 @@
     "rpe": 0.0,
     "on_target": true,
     "session_notes": "Just some strength chest and sauna"
+  },
+  {
+    "date": "2026-12-29",
+    "achilles_score": 0,
+    "session_type": "easy",
+    "rpe": 2.0,
+    "on_target": true,
+    "session_notes": null
   }
 ]
