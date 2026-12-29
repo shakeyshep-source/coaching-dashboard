@@ -876,5 +876,14 @@
     "action_taken": "review_query_logged",
     "athlete_thoughts": "The gels were the SIS Go isotonic. 22grams. I also have the puresport but didn't use them that day.\nOh this Sunday's run you say it's two days after the relay but it's the following day",
     "changes_count": 0
+  },
+  {
+    "logged_at": "2026-12-29T22:42:45",
+    "proposal_id": "2026-12-29",
+    "response_timestamp": "29/12/2026 22:42:30",
+    "decision": "amend",
+    "action_taken": "amendment_requested",
+    "athlete_thoughts": "The puresport was in ref to their gels.. I am. Looking to get the precision fueling carb mix at some point",
+    "changes_count": 1
   }
 ]
