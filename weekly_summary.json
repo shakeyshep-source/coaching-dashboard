@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "next_race": {
     "name": "Provisional \u2014 Linda Franks 5 (club 5 mi record 29:12), ~13 km day with warm-up and cool-down",
     "date": "2027-01-17",
     "distance_km": 13,
-    "days_away": 20
+    "days_away": 19
   },
   "race_readiness": {
     "race": {
       "name": "Provisional \u2014 Linda Franks 5 (club 5 mi record 29:12), ~13 km day with warm-up and cool-down",
       "date": "2027-01-17",
       "distance_km": 13,
-      "days_away": 20
+      "days_away": 19
     },
-    "weeks_to_race": 2.9,
+    "weeks_to_race": 2.7,
     "taper_start": "2027-01-07",
     "remaining_key_sessions": {
       "tempo": 0,
@@ -727,10 +727,10 @@
       "on_target_pct": 100,
       "avg_rpe": 2.0,
       "max_achilles": 0,
-      "avg_hrv": 35,
-      "avg_rhr": 48.7,
-      "avg_sleep_score": 84.8,
-      "avg_sleep_hrs": 8.1,
+      "avg_hrv": 35.2,
+      "avg_rhr": 48.6,
+      "avg_sleep_score": 84.6,
+      "avg_sleep_hrs": 8.2,
       "easy_pace_min_km": 5.14,
       "easy_avg_hr": 139.2,
       "efficiency": 1.412,
@@ -1011,10 +1011,10 @@
       "on_target_pct": 100,
       "avg_rpe": 0.0,
       "max_achilles": 0,
-      "avg_hrv": 39,
-      "avg_rhr": 46,
-      "avg_sleep_score": 89,
-      "avg_sleep_hrs": 8.8,
+      "avg_hrv": 38,
+      "avg_rhr": 46.5,
+      "avg_sleep_score": 87.5,
+      "avg_sleep_hrs": 8.2,
       "easy_pace_min_km": null,
       "easy_avg_hr": null,
       "efficiency": null,
