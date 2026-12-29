@@ -39142,5 +39142,200 @@
         "elevation_gain_m": 0
       }
     ]
+  },
+  {
+    "activity_id": 25542549926,
+    "date": "2026-12-29",
+    "type": "running",
+    "name": "Tewkesbury Running",
+    "laps": [
+      {
+        "index": 1,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 315.3,
+        "pace_min_per_km": 5.26,
+        "avg_hr": 142,
+        "max_hr": 156,
+        "cadence": 167.2,
+        "elevation_gain_m": 5
+      },
+      {
+        "index": 2,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 297.0,
+        "pace_min_per_km": 4.95,
+        "avg_hr": 159,
+        "max_hr": 168,
+        "cadence": 168,
+        "elevation_gain_m": 13
+      },
+      {
+        "index": 3,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 303.4,
+        "pace_min_per_km": 5.06,
+        "avg_hr": 163,
+        "max_hr": 171,
+        "cadence": 163.8,
+        "elevation_gain_m": 12
+      },
+      {
+        "index": 4,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 280.6,
+        "pace_min_per_km": 4.68,
+        "avg_hr": 155,
+        "max_hr": 161,
+        "cadence": 169.7,
+        "elevation_gain_m": 2
+      },
+      {
+        "index": 5,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 281.6,
+        "pace_min_per_km": 4.69,
+        "avg_hr": 142,
+        "max_hr": 148,
+        "cadence": 170.0,
+        "elevation_gain_m": 5
+      },
+      {
+        "index": 6,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 274.4,
+        "pace_min_per_km": 4.57,
+        "avg_hr": 142,
+        "max_hr": 147,
+        "cadence": 169.8,
+        "elevation_gain_m": 1
+      },
+      {
+        "index": 7,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 280.8,
+        "pace_min_per_km": 4.68,
+        "avg_hr": 144,
+        "max_hr": 147,
+        "cadence": 168.9,
+        "elevation_gain_m": 4
+      },
+      {
+        "index": 8,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 279.3,
+        "pace_min_per_km": 4.66,
+        "avg_hr": 144,
+        "max_hr": 148,
+        "cadence": 164.8,
+        "elevation_gain_m": 0
+      },
+      {
+        "index": 9,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 278.4,
+        "pace_min_per_km": 4.64,
+        "avg_hr": 143,
+        "max_hr": 146,
+        "cadence": 171.7,
+        "elevation_gain_m": 1
+      },
+      {
+        "index": 10,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 289.7,
+        "pace_min_per_km": 4.83,
+        "avg_hr": 146,
+        "max_hr": 153,
+        "cadence": 172.6,
+        "elevation_gain_m": 13
+      },
+      {
+        "index": 11,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 283.2,
+        "pace_min_per_km": 4.72,
+        "avg_hr": 146,
+        "max_hr": 153,
+        "cadence": 174.0,
+        "elevation_gain_m": 5
+      },
+      {
+        "index": 12,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 286.4,
+        "pace_min_per_km": 4.77,
+        "avg_hr": 147,
+        "max_hr": 150,
+        "cadence": 173.0,
+        "elevation_gain_m": 6
+      },
+      {
+        "index": 13,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 286.2,
+        "pace_min_per_km": 4.77,
+        "avg_hr": 145,
+        "max_hr": 148,
+        "cadence": 171.7,
+        "elevation_gain_m": 5
+      },
+      {
+        "index": 14,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 282.8,
+        "pace_min_per_km": 4.71,
+        "avg_hr": 144,
+        "max_hr": 149,
+        "cadence": 172.3,
+        "elevation_gain_m": 5
+      },
+      {
+        "index": 15,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 277.1,
+        "pace_min_per_km": 4.62,
+        "avg_hr": 143,
+        "max_hr": 147,
+        "cadence": 171.8,
+        "elevation_gain_m": 3
+      },
+      {
+        "index": 16,
+        "intensity_type": "INTERVAL",
+        "distance_km": 1.0,
+        "duration_sec": 274.2,
+        "pace_min_per_km": 4.57,
+        "avg_hr": 143,
+        "max_hr": 149,
+        "cadence": 173.6,
+        "elevation_gain_m": 2
+      },
+      {
+        "index": 17,
+        "intensity_type": "INTERVAL",
+        "distance_km": 0.074,
+        "duration_sec": 19.8,
+        "pace_min_per_km": 4.47,
+        "avg_hr": 145,
+        "max_hr": 145,
+        "cadence": 173.6,
+        "elevation_gain_m": 0
+      }
+    ]
   }
 ]
