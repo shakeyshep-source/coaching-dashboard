@@ -866,5 +866,15 @@
     "action_taken": "review_query_logged",
     "athlete_thoughts": "4 gels taken today at the times noted. No issues",
     "changes_count": 0
+  },
+  {
+    "logged_at": "2026-12-29T22:36:33",
+    "proposal_id": null,
+    "review_date": "2026-12-27",
+    "response_timestamp": "29/12/2026 22:36:16",
+    "decision": "amend",
+    "action_taken": "review_query_logged",
+    "athlete_thoughts": "The gels were the SIS Go isotonic. 22grams. I also have the puresport but didn't use them that day.\nOh this Sunday's run you say it's two days after the relay but it's the following day",
+    "changes_count": 0
   }
 ]
