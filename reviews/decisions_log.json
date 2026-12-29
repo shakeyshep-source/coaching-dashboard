@@ -894,5 +894,15 @@
     "action_taken": "plan_updated",
     "athlete_thoughts": null,
     "changes_count": 1
+  },
+  {
+    "logged_at": "2026-12-29T22:48:47",
+    "proposal_id": null,
+    "review_date": "2026-12-27",
+    "response_timestamp": "29/12/2026 22:48:28",
+    "decision": "amend",
+    "action_taken": "review_query_logged",
+    "athlete_thoughts": "Puresport gels are 30g.\nSis beta are 40g\nSis go, I'm using as alot cheaper to use whilst training",
+    "changes_count": 0
   }
 ]
