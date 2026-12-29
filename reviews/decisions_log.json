@@ -885,5 +885,14 @@
     "action_taken": "amendment_requested",
     "athlete_thoughts": "The puresport was in ref to their gels.. I am. Looking to get the precision fueling carb mix at some point",
     "changes_count": 1
+  },
+  {
+    "logged_at": "2026-12-29T22:46:58",
+    "proposal_id": "2026-12-29",
+    "response_timestamp": "29/12/2026 22:46:34",
+    "decision": "approve",
+    "action_taken": "plan_updated",
+    "athlete_thoughts": null,
+    "changes_count": 1
   }
 ]
