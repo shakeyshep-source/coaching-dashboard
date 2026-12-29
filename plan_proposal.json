@@ -1,15 +1,15 @@
 {
   "id": "2026-12-29",
   "created": "2026-12-29T22:45:00",
-  "status": "amend_requested",
-  "rationale": "Correcting a wrong note, nothing else. The Sun 3 Jan long run said \"two days after the relay\"; the relay is Sat 2 Jan, so it is the next day, as you said. The distance stays 18 km, and the reason is firmer now: a day-after run on legs that have raced ~11 min and stood in the cold should stay easy and short of 20. Gel plan moves from 3 to 4 gels (about 20, 45, 70 and 95 min), since you tolerated 4 on 23 km. All other sessions unchanged.",
+  "status": "pending",
+  "rationale": "Your 22:42 note (PureSport gels, Precision Fuel carb mix later) changes no session, so the changes below are as before. Earlier: corrected the Sun 3 Jan note, since the relay is Sat 2 Jan and the run is the next day. Distance stays 18 km, and the gel plan goes to 4 gels (about 20, 45, 70 and 95 min) after the 4 you tolerated on 27 Dec. All other sessions unchanged.",
   "changes": [
     {
       "date": "2027-01-03",
       "session_type": "long",
       "target_distance_km": 18,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 18 km long run, HR ~135\u2013140, the day after the relay: hold at 18, not 20, so the week stays ~73. If the calf is not silent in the first few minutes, cut it short. Fuelling: 4 SiS Go isotonic gels (22 g) at about 20, 45, 70 and 95 min, ~50 g/h, as on 27 Dec (4 gels, no issues). Record-pace session for Linda Franks follows in the week of 4 Jan.",
+      "notes": "Provisional — Easy 18 km long run, HR ~135–140, the day after the relay: hold at 18, not 20, so the week stays ~73. If the calf is not silent in the first few minutes, cut it short. Fuelling: 4 SiS Go isotonic gels (22 g) at about 20, 45, 70 and 95 min, ~50 g/h, as on 27 Dec (4 gels, no issues). Record-pace session for Linda Franks follows in the week of 4 Jan.",
       "shoe": "Vomero"
     }
   ],
