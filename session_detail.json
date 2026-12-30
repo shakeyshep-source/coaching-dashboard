@@ -8871,5 +8871,70 @@
     "avg_hr": 147.0,
     "aerobic_te": 4.099999904632568,
     "anaerobic_te": 0.10000000149011612
+  },
+  {
+    "date": "2026-12-30",
+    "activity_id": 25554350894,
+    "name": "Gloucester - WU, 3*10 (2), WD",
+    "structured": true,
+    "lap_count": 20,
+    "reps": {
+      "count": 3,
+      "even_reps": true,
+      "distance_km_each": [
+        2.576,
+        2.586,
+        2.575
+      ],
+      "pace_sec_per_km": [
+        232.9,
+        232.0,
+        233.0
+      ],
+      "pace_fmt": [
+        "3:53",
+        "3:52",
+        "3:53"
+      ],
+      "duration_sec": [
+        600.0,
+        600.0,
+        600.0
+      ],
+      "mean_pace_sec_per_km": 232.6,
+      "mean_pace_fmt": "3:53",
+      "fastest_pace_fmt": "3:52",
+      "slowest_pace_fmt": "3:53",
+      "spread_sec_per_km": 1.0,
+      "fastest_rep": 2,
+      "slowest_rep": 3,
+      "finished_fastest": false,
+      "drift_sec_per_km": 0.1,
+      "mean_hr": 158.1,
+      "max_hr": 168
+    },
+    "recoveries": {
+      "count": 2,
+      "duration_sec": [
+        120.0,
+        120.0
+      ],
+      "distance_km": [
+        0.329,
+        0.326
+      ],
+      "mean_duration_sec": 120.0,
+      "mean_pace_fmt": "6:06"
+    },
+    "volume": {
+      "warmup_km": 3.26,
+      "cooldown_km": 3.36,
+      "work_km": 7.74,
+      "recovery_km": 0.66,
+      "total_km": 15.01
+    },
+    "avg_hr": 146.0,
+    "aerobic_te": 4.5,
+    "anaerobic_te": 2.0
   }
 ]
