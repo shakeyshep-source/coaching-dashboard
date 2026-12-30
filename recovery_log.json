@@ -404,7 +404,17 @@
       "note": "Felt really relaxed, maybe close to a 5/10. 14mph winds, gusts upto 27mph. Must be the shoes helping a bit"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "date": "2026-12-30",
+      "session_type": "intervals",
+      "days_since": 0,
+      "hrv_back": null,
+      "rhr_back": null,
+      "hrv_reference": 37,
+      "rhr_reference": 48
+    }
+  ],
   "trend": {
     "recent_avg_days": 3,
     "prior_avg_days": 2.3,
