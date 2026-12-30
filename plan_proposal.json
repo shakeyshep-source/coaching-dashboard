@@ -1,23 +1,16 @@
 {
-  "id": "2026-12-29",
-  "created": "2026-12-29T22:45:00",
-  "status": "applied",
-  "rationale": "Your 22:42 note (PureSport gels, Precision Fuel carb mix later) changes no session, so the changes below are as before. Earlier: corrected the Sun 3 Jan note, since the relay is Sat 2 Jan and the run is the next day. Distance stays 18 km, and the gel plan goes to 4 gels (about 20, 45, 70 and 95 min) after the 4 you tolerated on 27 Dec. All other sessions unchanged.",
+  "id": "2026-12-30",
+  "created": "2026-12-30T18:19:50",
+  "status": "pending",
+  "rationale": "Your call, and the evidence backs it: Sunday 3 Jan goes from 18 to 20\u201322 km. The relay is ~11 min of racing, so it does not need a recovery day, and 22 is no further than the 23 you ran easily on 27 Dec. The week lands ~77 km, still below last week's 85, so it settles rather than climbs. What it depends on is the relay, not the long run: if the calf is anything but silent on Sunday morning or in the first few km, it is 18 or less. Nothing else changes; the 10 Jan long run is re-set at Sunday's review.",
   "changes": [
     {
       "date": "2027-01-03",
       "session_type": "long",
-      "target_distance_km": 18,
+      "target_distance_km": 22,
       "target_pace": null,
-      "notes": "Provisional \u2014 Easy 18 km long run, HR ~135\u2013140, the day after the relay: hold at 18, not 20, so the week stays ~73. If the calf is not silent in the first few minutes, cut it short. Fuelling: 4 SiS Go isotonic gels (22 g) at about 20, 45, 70 and 95 min, ~50 g/h, as on 27 Dec (4 gels, no issues). Record-pace session for Linda Franks follows in the week of 4 Jan.",
-      "shoe": "Vomero"
+      "shoe": "Vomero",
+      "notes": "Provisional \u2014 Easy 20\u201322 km long run the day after the relay, HR ~135\u2013140, flat, Vomeros. Your call: the relay is ~11 min of racing, so this is a normal long run, and 22 is no further than the 23 you ran easily on 27 Dec. GATE: calf and achilles 0 on Sunday morning and silent in the first 2\u20133 km; if not, 18 km or less. Stop at 20 if the legs are heavy from the relay \u2014 the extra 2 km are optional, not the point. ~1 h 50: gels at ~20, 45, 70 and 95 min (~45\u201350 g/h). Week ~77 km."
     }
-  ],
-  "athlete_response": {
-    "timestamp": "29/12/2026 22:46:34",
-    "review_date": "2026-12-29",
-    "decision": "approve",
-    "thoughts": null
-  },
-  "applied_at": "2026-12-29T22:46:58"
+  ]
 }
