@@ -1,7 +1,7 @@
 {
   "id": "2026-12-30",
   "created": "2026-12-30T18:19:50",
-  "status": "pending",
+  "status": "applied",
   "rationale": "Your call, and the evidence backs it: Sunday 3 Jan goes from 18 to 20\u201322 km. The relay is ~11 min of racing, so it does not need a recovery day, and 22 is no further than the 23 you ran easily on 27 Dec. The week lands ~77 km, still below last week's 85, so it settles rather than climbs. What it depends on is the relay, not the long run: if the calf is anything but silent on Sunday morning or in the first few km, it is 18 or less. Nothing else changes; the 10 Jan long run is re-set at Sunday's review.",
   "changes": [
     {
@@ -12,5 +12,12 @@
       "shoe": "Vomero",
       "notes": "Provisional \u2014 Easy 20\u201322 km long run the day after the relay, HR ~135\u2013140, flat, Vomeros. Your call: the relay is ~11 min of racing, so this is a normal long run, and 22 is no further than the 23 you ran easily on 27 Dec. GATE: calf and achilles 0 on Sunday morning and silent in the first 2\u20133 km; if not, 18 km or less. Stop at 20 if the legs are heavy from the relay \u2014 the extra 2 km are optional, not the point. ~1 h 50: gels at ~20, 45, 70 and 95 min (~45\u201350 g/h). Week ~77 km."
     }
-  ]
+  ],
+  "athlete_response": {
+    "timestamp": "30/12/2026 18:21:19",
+    "review_date": "2026-12-30",
+    "decision": "approve",
+    "thoughts": null
+  },
+  "applied_at": "2026-12-30T18:21:37"
 }
