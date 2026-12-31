@@ -1719,6 +1719,16 @@
       "avg_hr": 147.0,
       "efficiency": 1.4291,
       "gradient_m_per_km": 5.1
+    },
+    {
+      "date": "2026-12-31",
+      "activity_id": 25567887345,
+      "name": "Tewkesbury Running",
+      "distance_km": 8.04,
+      "pace_min_per_km": 4.78,
+      "avg_hr": 141.0,
+      "efficiency": 1.4837,
+      "gradient_m_per_km": 5.5
     }
   ],
   "excluded": [
@@ -1891,18 +1901,18 @@
     },
     {
       "month": "2026-12",
-      "runs": 21,
-      "efficiency": 1.4733,
+      "runs": 22,
+      "efficiency": 1.4738,
       "pace_min_per_km": 4.9,
       "avg_hr": 137.0,
-      "avg_temp_c": 11.4
+      "avg_temp_c": 11.2
     }
   ],
   "summary": {
     "from_month": "2026-01",
     "to_month": "2026-12",
     "from_efficiency": 1.3977,
-    "to_efficiency": 1.4733,
+    "to_efficiency": 1.4738,
     "change_pct": 5.4,
     "from_hr_at_pace": "142 bpm at 5.01 min/km",
     "to_hr_at_pace": "137 bpm at 4.90 min/km",
