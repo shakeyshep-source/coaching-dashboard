@@ -600,7 +600,9 @@ preventer itself is a prescribing decision for his GP or asthma nurse.
   - **Fission 20, Sun 14 March 2027, 9:00 — possible, a
     rehearsal.** **Date now under review, provisionally Sun 21 Mar
     (Rogue Runs page, 1 Jan 2027); 20 mile only, no half; entry link
-    not yet live on 1 Jan — `fixtures.json` carries 21 Mar.** If 21 Mar
+    not yet live on 1 Jan — `fixtures.json` carries 21 Mar.** **By 19:00 on 1 Jan the page was gone and Rogue Runs
+    listed Fission as 'not being planned for this year' — in doubt until
+    he confirms with them.** If 21 Mar
     holds it is 4 weeks out and replaces the ~21 Mar biggest long run. Flat 20 miles at Berkeley, 5 weeks before
     Manchester: the 32 km long run with a race around it. Run as 10
     miles steady ~4:30/km then 10 at goal MP, fuelling 60–90 g/h —
