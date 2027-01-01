@@ -598,7 +598,10 @@ preventer itself is a prescribing decision for his GP or asthma nurse.
     if 3:38 reps feel controlled, go even at 5:50/mile; if not, race it
     for a good time and let Boddington be the next record shot.
   - **Fission 20, Sun 14 March 2027, 9:00 — possible, a
-    rehearsal.** Flat 20 miles at Berkeley, 5 weeks before
+    rehearsal.** **Date now under review, provisionally Sun 21 Mar
+    (Rogue Runs page, 1 Jan 2027); 20 mile only, no half; entry link
+    not yet live on 1 Jan — `fixtures.json` carries 21 Mar.** If 21 Mar
+    holds it is 4 weeks out and replaces the ~21 Mar biggest long run. Flat 20 miles at Berkeley, 5 weeks before
     Manchester: the 32 km long run with a race around it. Run as 10
     miles steady ~4:30/km then 10 at goal MP, fuelling 60–90 g/h —
     not raced. Club record 2:23:06; that pacing gives ~2:21, so the
