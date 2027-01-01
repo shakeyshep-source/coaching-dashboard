@@ -9124,5 +9124,21 @@
     "aerobic_te": 0.4000000059604645,
     "anaerobic_te": 0.4000000059604645,
     "training_load": 11.633529663085938
+  },
+  {
+    "date": "2027-01-01",
+    "activity_id": 25578236098,
+    "name": "Tewkesbury Running",
+    "type": "running",
+    "distance_km": 8.45,
+    "duration_min": 47.0,
+    "avg_pace_min_per_km": 5.56,
+    "avg_hr": 131.0,
+    "max_hr": 151.0,
+    "elevation_gain_m": 33.0,
+    "cadence": 166.703125,
+    "aerobic_te": 3.0999999046325684,
+    "anaerobic_te": 0.0,
+    "training_load": 96.72929382324219
   }
 ]

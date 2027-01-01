@@ -1729,6 +1729,16 @@
       "avg_hr": 141.0,
       "efficiency": 1.4837,
       "gradient_m_per_km": 5.5
+    },
+    {
+      "date": "2027-01-01",
+      "activity_id": 25578236098,
+      "name": "Tewkesbury Running",
+      "distance_km": 8.45,
+      "pace_min_per_km": 5.56,
+      "avg_hr": 131.0,
+      "efficiency": 1.3729,
+      "gradient_m_per_km": 3.9
     }
   ],
   "excluded": [
