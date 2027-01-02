@@ -1198,5 +1198,13 @@
     "rpe": 1.0,
     "on_target": true,
     "session_notes": "Easy with Alice"
+  },
+  {
+    "date": "2027-01-02",
+    "achilles_score": 0,
+    "session_type": "race",
+    "rpe": 8.0,
+    "on_target": true,
+    "session_notes": "Snow, ice, slush, boggy and a water dip!"
   }
 ]

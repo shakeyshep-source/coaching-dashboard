@@ -413,12 +413,22 @@
       "rhr_recovery_days": 3,
       "recovery_days": 3,
       "recovered": true,
-      "interrupted_by_next_session": false,
+      "interrupted_by_next_session": true,
       "temp_max_c": 10.2,
       "note": "Fine, a bit chilly so had tights on. Although ditched the long sleeve top on the last rep. Last 2mins of session prob 8/10 but then realised I was 3:40 so eased back off"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "date": "2027-01-02",
+      "session_type": "race",
+      "days_since": 0,
+      "hrv_back": null,
+      "rhr_back": null,
+      "hrv_reference": 35.9,
+      "rhr_reference": 48.1
+    }
+  ],
   "trend": {
     "recent_avg_days": 2.7,
     "prior_avg_days": 3,
