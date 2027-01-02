@@ -8974,5 +8974,43 @@
     "avg_hr": 131.0,
     "aerobic_te": 3.0999999046325684,
     "anaerobic_te": 0.0
+  },
+  {
+    "date": "2027-01-02",
+    "activity_id": 25586586996,
+    "name": "Gloucester Running",
+    "structured": true,
+    "lap_count": 4,
+    "reps": null,
+    "recoveries": null,
+    "volume": {
+      "warmup_km": null,
+      "cooldown_km": null,
+      "work_km": null,
+      "recovery_km": null,
+      "total_km": 3.38
+    },
+    "avg_hr": 137.0,
+    "aerobic_te": 2.4000000953674316,
+    "anaerobic_te": 0.4000000059604645
+  },
+  {
+    "date": "2027-01-02",
+    "activity_id": 25586939942,
+    "name": "Gloucester Running",
+    "structured": true,
+    "lap_count": 3,
+    "reps": null,
+    "recoveries": null,
+    "volume": {
+      "warmup_km": null,
+      "cooldown_km": null,
+      "work_km": null,
+      "recovery_km": null,
+      "total_km": 2.94
+    },
+    "avg_hr": 159.0,
+    "aerobic_te": 2.9000000953674316,
+    "anaerobic_te": 2.5999999046325684
   }
 ]
