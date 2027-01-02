@@ -597,6 +597,11 @@ preventer itself is a prescribing decision for his GP or asthma nurse.
     Decide record attempt or not off that 4 Jan session, not before:
     if 3:38 reps feel controlled, go even at 5:50/mile; if not, race it
     for a good time and let Boddington be the next record shot.
+  - ~~**Fission 20**~~ — **off for 2027 (he confirmed the listing was
+    removed, 2 Jan 2027); dropped from `fixtures.json`.** The 32 km
+    rehearsal (10 mi steady ~4:30, 10 at 4:16, 60–90 g/h) still happens
+    solo on the ~21 Mar biggest-long-run weekend. Glos AAA set is now
+    exactly eight with no spare — find a ninth. Old notes below.
   - **Fission 20, Sun 14 March 2027, 9:00 — possible, a
     rehearsal.** **Date now under review, provisionally Sun 21 Mar
     (Rogue Runs page, 1 Jan 2027); 20 mile only, no half; entry link
